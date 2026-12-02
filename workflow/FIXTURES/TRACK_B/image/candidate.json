@@ -1,0 +1,35 @@
+{
+  "entry_id": "PLACE-0001",
+  "page": "01-Destination/Test-Place.md",
+  "image_url": "https://example.invalid/photo.jpg",
+  "alt": "תמונה סינתטית",
+  "creator": "Synthetic creator",
+  "source_url": "https://example.invalid/file",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "verification_date": "2026-12-02",
+  "reviewer": "Synthetic reviewer",
+  "q2_status": "approved",
+  "page_sha256": "92762c134599fa1541f763478c754141944a136b954c859bee22db8005762f1a",
+  "media_type": "photo",
+  "evidence": {
+    "availability": {
+      "path": "content-planning/evidence/availability.txt",
+      "sha256": "f7db97b370a15640454ab234793dc6b07327ca0de14d934ba34d04f0dac26d80",
+      "summary": "Synthetic availability evidence, for automated tests only.",
+      "source_http": 200,
+      "image_http": 200,
+      "content_type": "image/jpeg"
+    },
+    "identification": {
+      "path": "content-planning/evidence/identification.txt",
+      "sha256": "c638207bef038ab6edf0fed63f2544379b5b64fe5868c3d233c3c0835bd94add",
+      "summary": "Synthetic identification evidence, for automated tests only."
+    },
+    "license": {
+      "path": "content-planning/evidence/license.txt",
+      "sha256": "c44832333301e9d345968763d60fa99e7f3c1fb873caa1844435e09d3502a906",
+      "summary": "Synthetic license evidence, for automated tests only."
+    }
+  }
+}

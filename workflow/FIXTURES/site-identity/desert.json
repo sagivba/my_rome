@@ -1,0 +1,47 @@
+{
+  "$schema": "./site.config.schema.json",
+  "siteTitle": "יומן המדבר",
+  "branding": {
+    "logo": { "path": "assets/images/Synthetic-Desert.png", "showTitle": false },
+    "favicon": "assets/images/Synthetic-Desert.png",
+    "titleSuffix": " · מדריך מדברי"
+  },
+  "theme": {
+    "fontOrigin": "local",
+    "typography": { "title": "Georgia", "header": "Georgia", "body": "Georgia" },
+    "colors": {
+      "lightMode": {
+        "light": "#fff3df", "lightgray": "#d9b391", "gray": "#845638",
+        "darkgray": "#543822", "dark": "#3e2413", "secondary": "#813b20",
+        "tertiary": "#76371c", "highlight": "#f6d7b2", "textHighlight": "#f8ce9d"
+      },
+      "darkMode": {
+        "light": "#302115", "lightgray": "#503d29", "gray": "#c4a386",
+        "darkgray": "#f0d3b5", "dark": "#fff3df", "secondary": "#ffd3a2",
+        "tertiary": "#ffd3a2", "highlight": "#69503a", "textHighlight": "#715039"
+      }
+    }
+  },
+  "navigation": [
+    { "label": "יומן", "slug": "index" },
+    { "label": "טיולי יום", "slug": "00-Index/Day-Trips" },
+    { "label": "מסלולים", "slug": "00-Index/Routes" }
+  ],
+  "home": {
+    "markdownPath": "00-Index/Synthetic-Desert-Home.md",
+    "sections": ["quickLinks", "content"],
+    "quickLinks": {
+      "heading": "פתחו את היומן",
+      "style": "list",
+      "items": [
+        { "label": "מסלולים לפי סדר הביקור", "slug": "00-Index/Routes" },
+        { "label": "טיולי יום לבחירה", "slug": "00-Index/Day-Trips" }
+      ]
+    }
+  },
+  "components": {
+    "backlinks": false, "graph": false, "search": false, "explorer": false,
+    "routeMap": false, "visitStatus": false, "breadcrumbs": false,
+    "contentMeta": false, "tagList": false
+  }
+}

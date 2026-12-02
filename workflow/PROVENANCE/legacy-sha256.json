@@ -1,0 +1,49 @@
+{
+  "artifacts": {
+    "my_jerusalem_elevation.zip": "3f784cb9fe9bf598e7c3fefef4d8a2d40a18a8aae8d16ba2cd36407398e159ca",
+    "my_jerusalem_walking_route_measurement.zip": "b9d98850abe007d17d2367ca9aa4b4f3a6eb228ece7b8a281000df2825889fee",
+    "audit_internal_links.py": "820121c2206fc11b286defa5dd05c02205c571e54c788f5e5dd09cc8049dd0c3",
+    "my_jerusalem_walking_route_tool.zip": "28bd377de63f65c492cabc5a2022e1f45d09d3a795ab34ad479c1452406a252c",
+    "my_jerusalem_integrated_poc.zip": "49a6d2c13035c93ca28349d970815dea210a3aef02314f7ef123b7deb844f599",
+    "MY_JERUSALEM_TASK-13_WORK.zip": "22713a78abf9224524e09d36f06bc02c107118d25f56cdc36db55ce793566628"
+  },
+  "integrated_poc_sources": {
+    "coordinates/build_baseline.py": "e10463026e99a9b871f0410d9299e9b977b203e4fa059562ac05e786b6749230",
+    "coordinates/build_coordinates.py": "0bee1b0276e1de6ee140f26f6490f50e4dbce6c759bd4ccfe8d839da09a30f70",
+    "elevation/elevation.py": "03afcd674e27a54a9ae2969eff9bdb198e73e09695720885062b1c5e24a448d3",
+    "elevation/tests/test_elevation.py": "3ee68a1e554209e2c9cbdba43d98482e448b5fa6dbea4dc3dbe7c82ff806ef0c",
+    "integrate.py": "171a049943f3aced69026349d69c49d8a7a46a108d38e6702f00e3c76908ae4f",
+    "routing/fixtures/build_fixture.py": "ebf80f90396a2e3e18948d5904b325d1a6be49b770a93a7e239e3051f66ddf69",
+    "routing/tests/test_routing.py": "d9903c4b40421412f0d13328f5b1a06d4457625b236f7fd10cb4d3f085c171a0",
+    "routing/walking_routes/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "routing/walking_routes/__main__.py": "6e3bced6acb01f92c6e5259da5f162dfc6d0851f222d3b5e4aef71b865ad48a6",
+    "routing/walking_routes/model.py": "c0a1443a6167510ed0fbb13d3182b45705852835d80507bd0c96933eb677dc0a",
+    "routing/walking_routes/router.py": "69153ad8c5ec8b70cd679d76ba91948622c8bb963e536e89c62cdee58b7a3637",
+    "routing/walking_routes/service.py": "6d72d890acf4f62ecdc5d093bd0be85a40162239650f4684434e641b574dad86",
+    "tests/test_integration.py": "f1e261c5d0ef960b9ca2a1ec093b2e7617221e7790eeda7a611d8373a98cd44d"
+  },
+  "standalone_sources": {
+    "my_jerusalem_elevation.zip": {
+      "elevation.py": "03afcd674e27a54a9ae2969eff9bdb198e73e09695720885062b1c5e24a448d3",
+      "tests/test_elevation.py": "3ee68a1e554209e2c9cbdba43d98482e448b5fa6dbea4dc3dbe7c82ff806ef0c"
+    },
+    "my_jerusalem_walking_route_measurement.zip": {
+      "my_jerusalem_walking_route_measurement/fixtures/build_fixture.py": "ebf80f90396a2e3e18948d5904b325d1a6be49b770a93a7e239e3051f66ddf69",
+      "my_jerusalem_walking_route_measurement/tests/test_routing.py": "d9903c4b40421412f0d13328f5b1a06d4457625b236f7fd10cb4d3f085c171a0",
+      "my_jerusalem_walking_route_measurement/walking_routes/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "my_jerusalem_walking_route_measurement/walking_routes/__main__.py": "6e3bced6acb01f92c6e5259da5f162dfc6d0851f222d3b5e4aef71b865ad48a6",
+      "my_jerusalem_walking_route_measurement/walking_routes/model.py": "c0a1443a6167510ed0fbb13d3182b45705852835d80507bd0c96933eb677dc0a",
+      "my_jerusalem_walking_route_measurement/walking_routes/router.py": "69153ad8c5ec8b70cd679d76ba91948622c8bb963e536e89c62cdee58b7a3637",
+      "my_jerusalem_walking_route_measurement/walking_routes/service.py": "6d72d890acf4f62ecdc5d093bd0be85a40162239650f4684434e641b574dad86"
+    },
+    "my_jerusalem_walking_route_tool.zip": {
+      "walking_route_tool/tests/test_routes.py": "ad924b0073ae164b1f1c94f8c98a3be8f2e56dc4d65b1d2cdc0c09a961cfb7aa",
+      "walking_route_tool/walking_routes/__init__.py": "e203acdfc8b02f724e843b4e600cbf23248c8baaf8b31297c8454e9ec5eadcb1",
+      "walking_route_tool/walking_routes/__main__.py": "51a46759c0309f891faa7549c3b2db894b341b4f23d15a0d4ab151d44b16d3dd",
+      "walking_route_tool/walking_routes/model.py": "180ef4a0a732c8dd2b6f52472a154094f562787a77ed5c35cd54c4d67152f71d",
+      "walking_route_tool/walking_routes/replay.py": "b9105d1949cabb91678786767b85928d29c92e5e4d25ee96d4a76a62e5164e02",
+      "walking_route_tool/walking_routes/router.py": "93bec725eddcf3a0c45e31b910be0848464a6d422801c880e16a4edd4a4e012a",
+      "walking_route_tool/walking_routes/service.py": "23afcae7152807c4dc4edbcba82a1385b20be4c9774e18910b94d6ae1782cd0d"
+    }
+  }
+}

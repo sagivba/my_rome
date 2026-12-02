@@ -1,0 +1,38 @@
+[
+  {
+    "file": "my_jerusalem_integrated_poc.zip",
+    "sha256": "49a6d2c13035c93ca28349d970815dea210a3aef02314f7ef123b7deb844f599",
+    "availability": "RECOVERED",
+    "use": "OSRM parser and profile sampling adapted"
+  },
+  {
+    "file": "my_jerusalem_walking_route_measurement.zip",
+    "sha256": "b9d98850abe007d17d2367ca9aa4b4f3a6eb228ece7b8a281000df2825889fee",
+    "availability": "RECOVERED",
+    "use": "Inspected standalone companion"
+  },
+  {
+    "file": "my_jerusalem_walking_route_tool.zip",
+    "sha256": "28bd377de63f65c492cabc5a2022e1f45d09d3a795ab34ad479c1452406a252c",
+    "availability": "RECOVERED",
+    "use": "Inspected earlier routing variant"
+  },
+  {
+    "file": "my_jerusalem_elevation.zip",
+    "sha256": "3f784cb9fe9bf598e7c3fefef4d8a2d40a18a8aae8d16ba2cd36407398e159ca",
+    "availability": "RECOVERED",
+    "use": "Inspected standalone companion"
+  },
+  {
+    "file": "audit_internal_links.py",
+    "sha256": "820121c2206fc11b286defa5dd05c02205c571e54c788f5e5dd09cc8049dd0c3",
+    "availability": "RECOVERED",
+    "use": "Markdown parser adapted"
+  },
+  {
+    "file": "MY_JERUSALEM_TASK-13_WORK.zip",
+    "sha256": "22713a78abf9224524e09d36f06bc02c107118d25f56cdc36db55ce793566628",
+    "availability": "RECOVERED",
+    "use": "Historical audit data only"
+  }
+]

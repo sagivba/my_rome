@@ -1,0 +1,193 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "03_DESTINATION.schema.json",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "site_mode": {
+      "enum": [
+        "focused_trip",
+        "ongoing_guide"
+      ]
+    },
+    "destination": {
+      "type": "string",
+      "minLength": 1
+    },
+    "country": {
+      "type": "string",
+      "minLength": 1
+    },
+    "included_areas": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "excluded_areas": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "season": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "trip_days": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "public_base": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "interests": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "pace": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "accessibility_constraints": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "transport_modes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "languages": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "food_preferences": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "depth": {
+      "enum": [
+        "standard",
+        "deep"
+      ]
+    },
+    "route_policy": {
+      "type": "object",
+      "properties": {
+        "walking_min_m": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "walking_max_m": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "transit_check_above_m": {
+          "const": 500
+        },
+        "detour_threshold_m": {
+          "const": 200
+        }
+      },
+      "required": [
+        "walking_min_m",
+        "walking_max_m",
+        "transit_check_above_m",
+        "detour_threshold_m"
+      ],
+      "additionalProperties": false
+    },
+    "adult_content": {
+      "const": "public_collapsed_warning"
+    }
+  },
+  "required": [
+    "schema_version",
+    "site_mode",
+    "destination",
+    "country",
+    "included_areas",
+    "excluded_areas",
+    "season",
+    "trip_days",
+    "public_base",
+    "interests",
+    "pace",
+    "accessibility_constraints",
+    "transport_modes",
+    "languages",
+    "food_preferences",
+    "depth",
+    "route_policy",
+    "adult_content"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "site_mode": {
+            "const": "focused_trip"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "trip_days": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      }
+    }
+  ]
+}

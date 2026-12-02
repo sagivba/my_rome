@@ -1,0 +1,39 @@
+.site-brand {
+  direction: rtl;
+  min-inline-size: 0;
+  font-family: var(--titleFont);
+
+  &__home {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    min-block-size: 44px;
+    max-inline-size: 100%;
+
+    span {
+      overflow-wrap: anywhere;
+    }
+  }
+
+  img {
+    display: block;
+    flex: none;
+    inline-size: 44px;
+    block-size: 44px;
+    object-fit: contain;
+    border-radius: 0.35rem;
+    margin: 0;
+  }
+}
+
+@media (max-width: 800px) {
+  .page #quartz-body .site-brand {
+    overflow: visible;
+    margin-right: auto;
+    font-size: clamp(1rem, 4vw, 1.5rem);
+  }
+
+  .page #quartz-body .sidebar.left:has(.explorer) .site-brand {
+    padding-left: 2.75rem;
+  }
+}

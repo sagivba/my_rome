@@ -1,0 +1,34 @@
+"""Copy only publishable source files into Quartz's generated content directory."""
+from pathlib import Path
+import shutil
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'workflow/SCRIPTS'))
+
+from travel_track_b.common import frontmatter, is_private, require, safe_path, walk_files
+
+
+def stage_content():
+    content = ROOT / '.quartz-runtime/content'
+    public_paths = (ROOT / 'scripts/content-paths.txt').read_text(encoding='utf-8').splitlines()
+    if content.exists():
+        shutil.rmtree(content)
+    content.mkdir()
+    for folder in filter(None, public_paths):
+        source = safe_path(ROOT, folder)
+        require(source.is_dir(), f'Missing content directory: {folder}')
+        for relative, path in walk_files(ROOT, source):
+            if is_private(relative):
+                continue
+            if path.suffix.lower() == '.md':
+                meta, _ = frontmatter(path.read_text(encoding='utf-8-sig'))
+                if meta.get('draft') is True or is_private(relative, meta):
+                    continue
+            target = content / relative
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(path, target)
+
+
+if __name__ == '__main__':
+    stage_content()

@@ -1,0 +1,352 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Travel Template V2 site identity",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "siteTitle": {
+      "$ref": "#/$defs/text",
+      "default": "מדריך הטיול שלי"
+    },
+    "baseUrl": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9](?:[A-Za-z0-9_.-]*[A-Za-z0-9])?(?::[0-9]{1,5})?(?:/[A-Za-z0-9._~-]+)*/?$",
+      "default": "YOUR_GITHUB_USERNAME.github.io/YOUR_REPOSITORY_NAME"
+    },
+    "explorerTitle": {
+      "$ref": "#/$defs/text",
+      "default": "תוכן האתר"
+    },
+    "hiddenTopLevel": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9_-]+(?: [A-Za-z0-9_-]+)*$"
+      },
+      "uniqueItems": true,
+      "default": [
+        "Templates",
+        "assets",
+        "90-Reference"
+      ]
+    },
+    "navigation": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/link"
+      },
+      "maxItems": 12,
+      "default": [
+        {
+          "label": "בית",
+          "slug": "index"
+        },
+        {
+          "label": "היעד",
+          "slug": "00-Index/Destination"
+        },
+        {
+          "label": "טיולי יום",
+          "slug": "00-Index/Day-Trips"
+        },
+        {
+          "label": "מסלולים",
+          "slug": "00-Index/Routes"
+        },
+        {
+          "label": "אנשים",
+          "slug": "00-Index/People"
+        },
+        {
+          "label": "מידע מעשי",
+          "slug": "00-Index/Practical-Trip-Index"
+        }
+      ]
+    },
+    "branding": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "logo": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "path": {
+              "type": "string",
+              "pattern": "^assets/images/(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_-]+\\.(?:png|webp|jpe?g|avif)$"
+            },
+            "showTitle": {
+              "type": "boolean",
+              "default": true
+            }
+          },
+          "required": [
+            "path"
+          ]
+        },
+        "favicon": {
+          "type": "string",
+          "pattern": "^assets/images/(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_-]+\\.png$"
+        },
+        "titleSuffix": {
+          "type": "string",
+          "maxLength": 100
+        }
+      },
+      "default": {}
+    },
+    "theme": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "fontOrigin": {
+          "type": "string",
+          "enum": [
+            "googleFonts",
+            "local"
+          ]
+        },
+        "typography": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "$ref": "#/$defs/fontName"
+            },
+            "header": {
+              "$ref": "#/$defs/fontName"
+            },
+            "body": {
+              "$ref": "#/$defs/fontName"
+            },
+            "code": {
+              "$ref": "#/$defs/fontName"
+            }
+          }
+        },
+        "colors": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "lightMode": {
+              "$ref": "#/$defs/palette"
+            },
+            "darkMode": {
+              "$ref": "#/$defs/palette"
+            }
+          }
+        }
+      },
+      "default": {}
+    },
+    "home": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "sections": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "intro",
+              "quickLinks",
+              "content"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true,
+          "default": [
+            "content"
+          ]
+        },
+        "intro": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "heading": {
+              "$ref": "#/$defs/text"
+            },
+            "text": {
+              "$ref": "#/$defs/text"
+            }
+          },
+          "required": [
+            "heading"
+          ]
+        },
+        "quickLinks": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "heading": {
+              "$ref": "#/$defs/text"
+            },
+            "items": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/link"
+              },
+              "minItems": 1,
+              "maxItems": 12
+            },
+            "style": {
+              "type": "string",
+              "enum": [
+                "cards",
+                "list"
+              ],
+              "default": "cards"
+            }
+          },
+          "required": [
+            "heading",
+            "items"
+          ]
+        },
+        "markdownPath": {
+          "type": "string",
+          "pattern": "^00-Index/(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_-]+\\.md$",
+          "default": "00-Index/Home.md"
+        }
+      },
+      "default": {}
+    },
+    "components": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "navigation": {
+          "type": "boolean",
+          "default": true
+        },
+        "explorer": {
+          "type": "boolean",
+          "default": true
+        },
+        "routeMap": {
+          "type": "boolean",
+          "default": true
+        },
+        "visitStatus": {
+          "type": "boolean",
+          "default": true
+        },
+        "search": {
+          "type": "boolean",
+          "default": true
+        },
+        "darkMode": {
+          "type": "boolean",
+          "default": true
+        },
+        "graph": {
+          "type": "boolean",
+          "default": true
+        },
+        "backlinks": {
+          "type": "boolean",
+          "default": true
+        },
+        "tableOfContents": {
+          "type": "boolean",
+          "default": true
+        },
+        "breadcrumbs": {
+          "type": "boolean",
+          "default": true
+        },
+        "contentMeta": {
+          "type": "boolean",
+          "default": true
+        },
+        "tagList": {
+          "type": "boolean",
+          "default": true
+        },
+        "footer": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "default": {}
+    }
+  },
+  "$defs": {
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S",
+      "maxLength": 500
+    },
+    "link": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S",
+          "maxLength": 80
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+(?:[ /][A-Za-z0-9_-]+)*$"
+        }
+      },
+      "required": [
+        "label",
+        "slug"
+      ]
+    },
+    "palette": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "light": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "lightgray": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "gray": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "darkgray": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "dark": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "secondary": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "tertiary": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "highlight": {
+          "type": "string",
+          "pattern": "^#(?:[0-9A-Fa-f]{6}|[0-9A-Fa-f]{8})$"
+        },
+        "textHighlight": {
+          "type": "string",
+          "pattern": "^#(?:[0-9A-Fa-f]{6}|[0-9A-Fa-f]{8})$"
+        }
+      },
+      "description": "Use opaque colors for solid surfaces/text and alpha only for the two highlight tokens."
+    },
+    "fontName": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9 -]{0,63}$"
+    }
+  }
+}

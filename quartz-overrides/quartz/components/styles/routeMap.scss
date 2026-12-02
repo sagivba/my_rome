@@ -1,0 +1,17 @@
+.route-map {
+  border: 1px solid var(--lightgray);
+  border-radius: 0.75rem;
+  padding: 0.9rem 1rem;
+  margin: 1rem 0 1.5rem;
+}
+.route-map h2 { margin-top: 0; }
+.route-map__legend { padding-inline-start: 1.5rem; }
+.route-map__actions { display: flex; flex-wrap: wrap; gap: 0.55rem; }
+.route-map__button {
+  display: inline-block;
+  border: 1px solid var(--secondary);
+  border-radius: 0.45rem;
+  padding: 0.45rem 0.7rem;
+  text-decoration: none;
+}
+.route-map__note, .route-map__source { font-size: 0.9rem; color: var(--darkgray); }

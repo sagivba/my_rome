@@ -1,0 +1,11 @@
+node_modules/
+public/
+.quartz-runtime/
+.quartz-cache/
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+/.travel-private/
+/.work/
+/.travel-cli.lock
+/.travel-cli-image-journal.json

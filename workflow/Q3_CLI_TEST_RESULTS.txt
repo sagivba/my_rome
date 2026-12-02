@@ -1,0 +1,40 @@
+test_adult_policy (test_numbered_schemas.SchemaTests.test_adult_policy) ... ok
+test_both_site_modes (test_numbered_schemas.SchemaTests.test_both_site_modes) ... ok
+test_location_range (test_numbered_schemas.SchemaTests.test_location_range) ... ok
+test_partial_manifest_without_block (test_numbered_schemas.SchemaTests.test_partial_manifest_without_block) ... ok
+test_place_requires_location_and_source (test_numbered_schemas.SchemaTests.test_place_requires_location_and_source) ... ok
+test_private_field_rejected (test_numbered_schemas.SchemaTests.test_private_field_rejected) ... ok
+test_r1_unmeasured_draft (test_numbered_schemas.SchemaTests.test_r1_unmeasured_draft) ... ok
+test_r3_no_human_approval_required (test_numbered_schemas.SchemaTests.test_r3_no_human_approval_required) ... ok
+test_route_publication_gate (test_numbered_schemas.SchemaTests.test_route_publication_gate) ... ok
+test_schemas_and_fixtures (test_numbered_schemas.SchemaTests.test_schemas_and_fixtures) ... ok
+test_species_exception_requires_group_and_reason (test_numbered_schemas.SchemaTests.test_species_exception_requires_group_and_reason) ... ok
+test_stub_cannot_be_eligible (test_numbered_schemas.SchemaTests.test_stub_cannot_be_eligible) ... ok
+test_traversal (test_numbered_schemas.SchemaTests.test_traversal) ... ok
+test_verified_finding_requires_evidence_of_resolution (test_numbered_schemas.SchemaTests.test_verified_finding_requires_evidence_of_resolution) ... ok
+test_base_commit_mismatch (test_travel_cli.FileTests.test_base_commit_mismatch) ... ok
+test_draft_flag_and_duplicate_yaml (test_travel_cli.FileTests.test_draft_flag_and_duplicate_yaml) ... ok
+test_dry_run_and_apply_replay (test_travel_cli.FileTests.test_dry_run_and_apply_replay) ... ok
+test_import_and_replay (test_travel_cli.FileTests.test_import_and_replay) ... ok
+test_import_cli_dry_run_and_apply (test_travel_cli.FileTests.test_import_cli_dry_run_and_apply) ... ok
+test_lock_blocks_second_writer (test_travel_cli.FileTests.test_lock_blocks_second_writer) ... ok
+test_modified_stub_conflict (test_travel_cli.FileTests.test_modified_stub_conflict) ... ok
+test_preserve_existing_page_and_continue (test_travel_cli.FileTests.test_preserve_existing_page_and_continue) ... ok
+test_recover_interrupted_import (test_travel_cli.FileTests.test_recover_interrupted_import) ... ok
+test_recover_interrupted_stub (test_travel_cli.FileTests.test_recover_interrupted_stub) ... ok
+test_rollback_on_catalog_write_failure (test_travel_cli.FileTests.test_rollback_on_catalog_write_failure) ... ok
+test_symlink_and_case_collision (test_travel_cli.FileTests.test_symlink_and_case_collision) ... ok
+test_adult_markers_and_media (test_travel_cli.SemanticTests.test_adult_markers_and_media) ... ok
+test_bad_markers (test_travel_cli.SemanticTests.test_bad_markers) ... ok
+test_duplicate_ids_paths_sources (test_travel_cli.SemanticTests.test_duplicate_ids_paths_sources) ... ok
+test_exception_limit_per_group (test_travel_cli.SemanticTests.test_exception_limit_per_group) ... ok
+test_frozen_denominator (test_travel_cli.SemanticTests.test_frozen_denominator) ... ok
+test_route_rules (test_travel_cli.SemanticTests.test_route_rules) ... ok
+test_unknown_denominator (test_travel_cli.SemanticTests.test_unknown_denominator) ... ok
+test_valid_catalog_manifest (test_travel_cli.SemanticTests.test_valid_catalog_manifest) ... ok
+test_wrong_kind_and_unknown_source (test_travel_cli.SemanticTests.test_wrong_kind_and_unknown_source) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 14.913s
+
+OK

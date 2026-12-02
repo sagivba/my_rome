@@ -1,0 +1,64 @@
+.identity-home {
+  min-inline-size: 0;
+
+  > section {
+    margin-block: 1rem 1.75rem;
+  }
+
+  &__intro {
+    background: var(--highlight);
+    border-inline-start: 0.35rem solid var(--secondary);
+    border-radius: 0.7rem;
+    padding: clamp(1rem, 4vw, 2.25rem);
+
+    h2, p {
+      margin: 0;
+      overflow-wrap: anywhere;
+    }
+
+    p {
+      margin-block-start: 0.65rem;
+    }
+  }
+
+  &__links {
+    ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    a {
+      display: flex;
+      align-items: center;
+      min-block-size: 44px;
+      box-sizing: border-box;
+      padding: 0.55rem 0.8rem;
+      overflow-wrap: anywhere;
+      text-decoration: underline;
+      text-underline-offset: 0.15em;
+    }
+
+    &--cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+      gap: 0.55rem;
+
+      a {
+        height: 100%;
+        border: 1px solid var(--lightgray);
+        border-radius: 0.45rem;
+        background: var(--light);
+      }
+    }
+
+    &--list li {
+      border-block-end: 1px solid var(--lightgray);
+    }
+  }
+
+  a:focus-visible {
+    outline: 2px solid var(--secondary);
+    outline-offset: 2px;
+  }
+}

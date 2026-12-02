@@ -1,0 +1,11 @@
+.visit-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 999px;
+  padding: 0.2rem 0.55rem;
+  margin: 0.15rem 0 0.55rem;
+  font-size: 0.9rem;
+}
+.visit-status-icon { flex: 0 0 auto; }

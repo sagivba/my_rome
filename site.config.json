@@ -1,0 +1,45 @@
+{
+  "$schema": "./site.config.schema.json",
+  "siteTitle": "מדריך הטיול שלי",
+  "baseUrl": "YOUR_GITHUB_USERNAME.github.io/YOUR_REPOSITORY_NAME",
+  "explorerTitle": "תוכן האתר",
+  "hiddenTopLevel": [
+    "Templates",
+    "assets",
+    "90-Reference"
+  ],
+  "navigation": [
+    {
+      "label": "בית",
+      "slug": "index"
+    },
+    {
+      "label": "היעד",
+      "slug": "00-Index/Destination"
+    },
+    {
+      "label": "טיולי יום",
+      "slug": "00-Index/Day-Trips"
+    },
+    {
+      "label": "מסלולים",
+      "slug": "00-Index/Routes"
+    },
+    {
+      "label": "אנשים",
+      "slug": "00-Index/People"
+    },
+    {
+      "label": "מידע מעשי",
+      "slug": "00-Index/Practical-Trip-Index"
+    }
+  ],
+  "branding": {},
+  "theme": {},
+  "home": {
+    "sections": [
+      "content"
+    ]
+  },
+  "components": {}
+}

@@ -1,0 +1,444 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "05C_ROUTE.schema.json",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^ROUTE-[0-9]{4,}$"
+    },
+    "route_revision": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$"
+    },
+    "base_commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "stops": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "entry_id": {
+            "type": "string",
+            "pattern": "^(PLACE|TOPIC|PERSON|NATURE|ROUTE|DAYTRIP)-[0-9]{4,}$"
+          },
+          "point": {
+            "type": "object",
+            "properties": {
+              "lat": {
+                "type": "number",
+                "minimum": -90,
+                "maximum": 90
+              },
+              "lon": {
+                "type": "number",
+                "minimum": -180,
+                "maximum": 180
+              },
+              "point_type": {
+                "enum": [
+                  "location",
+                  "entrance",
+                  "viewpoint",
+                  "exit",
+                  "waypoint"
+                ]
+              },
+              "source_ref": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$"
+              },
+              "accuracy": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "lat",
+              "lon",
+              "point_type",
+              "source_ref",
+              "accuracy"
+            ],
+            "additionalProperties": false
+          },
+          "visit_minutes": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "entry_id",
+          "point",
+          "visit_minutes"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 2
+    },
+    "legs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "from_id": {
+            "type": "string",
+            "pattern": "^(PLACE|TOPIC|PERSON|NATURE|ROUTE|DAYTRIP)-[0-9]{4,}$"
+          },
+          "to_id": {
+            "type": "string",
+            "pattern": "^(PLACE|TOPIC|PERSON|NATURE|ROUTE|DAYTRIP)-[0-9]{4,}$"
+          },
+          "mode": {
+            "enum": [
+              "walking",
+              "transit"
+            ]
+          },
+          "distance_m": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "duration_s": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "source_ref": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$"
+          },
+          "checked_at": {
+            "type": "string",
+            "format": "date"
+          },
+          "geometry_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "access": {
+            "enum": [
+              "verified",
+              "uncertain",
+              "blocked"
+            ]
+          },
+          "transit_alternative": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "source_ref": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$"
+                  },
+                  "walk_m": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "wait_s": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "ride_s": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                },
+                "required": [
+                  "source_ref",
+                  "walk_m",
+                  "wait_s",
+                  "ride_s"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "transit_check": {
+            "enum": [
+              "not_required",
+              "alternative_found",
+              "no_practical_alternative",
+              "pending"
+            ]
+          },
+          "baseline_walk_m": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "detour_reason": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "from_id",
+          "to_id",
+          "mode",
+          "distance_m",
+          "duration_s",
+          "source_ref",
+          "checked_at",
+          "geometry_ref",
+          "access",
+          "transit_alternative",
+          "transit_check",
+          "baseline_walk_m",
+          "detour_reason"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https?://"
+          },
+          "checked_at": {
+            "type": "string",
+            "format": "date"
+          },
+          "verified_claim": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "url",
+          "checked_at",
+          "verified_claim"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "walking_total_m": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "walking_total_s": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "visit_total_minutes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "transit_total_s": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "route_summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "complexity": {
+      "enum": [
+        "ordinary",
+        "complex"
+      ]
+    },
+    "extended_checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "check": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "verified",
+              "pending",
+              "blocked"
+            ]
+          }
+        },
+        "required": [
+          "check",
+          "evidence_ref",
+          "status"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "material_blockers": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "recheck_before_visit": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "maturity": {
+      "enum": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ]
+    },
+    "independent_qa": {
+      "enum": [
+        "pending",
+        "passed",
+        "failed"
+      ]
+    },
+    "human_approval": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "verification_method": {
+      "const": "online"
+    },
+    "publication_status": {
+      "enum": [
+        "draft",
+        "eligible",
+        "published",
+        "withdrawn"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "route_revision",
+    "base_commit",
+    "stops",
+    "legs",
+    "sources",
+    "walking_total_m",
+    "walking_total_s",
+    "visit_total_minutes",
+    "transit_total_s",
+    "route_summary",
+    "complexity",
+    "extended_checks",
+    "material_blockers",
+    "recheck_before_visit",
+    "maturity",
+    "independent_qa",
+    "human_approval",
+    "verification_method",
+    "publication_status"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "publication_status": {
+            "enum": [
+              "eligible",
+              "published"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "maturity": {
+            "enum": [
+              "R3",
+              "R4"
+            ]
+          },
+          "independent_qa": {
+            "const": "passed"
+          },
+          "material_blockers": {
+            "maxItems": 0
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "maturity": {
+            "const": "R4"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "human_approval": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "maturity": {
+            "enum": [
+              "R2",
+              "R3",
+              "R4"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "legs": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

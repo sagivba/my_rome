@@ -1,0 +1,7 @@
+# synthetic legacy credit
+images:
+  - page: 60-Nature/Legacy.md
+    image_url: https://example.invalid/old.jpg
+    creator: Legacy attribution
+    # preserve comment
+metadata: untouched

@@ -1,0 +1,138 @@
+# yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
+# Theme defaults and plugin placement. Preparation applies site.config.json overrides to the runtime copy.
+configuration:
+  pageTitle: Travel Guide
+  pageTitleSuffix: ""
+  enableSPA: true
+  enablePopovers: true
+  analytics: null
+  locale: he-IL
+  fonts: false
+  ignorePatterns: [private, Templates, .obsidian]
+  defaultDateType: created
+  theme:
+    fontOrigin: googleFonts
+    cdnCaching: true
+    typography:
+      header: Schibsted Grotesk
+      body: Source Sans Pro
+      code: IBM Plex Mono
+    colors:
+      lightMode:
+        light: "#faf8f8"
+        lightgray: "#e5e5e5"
+        gray: "#b8b8b8"
+        darkgray: "#4e4e4e"
+        dark: "#2b2b2b"
+        secondary: "#284b63"
+        tertiary: "#84a59d"
+        highlight: "rgba(143, 159, 169, 0.15)"
+        textHighlight: "#fff23688"
+      darkMode:
+        light: "#161618"
+        lightgray: "#393639"
+        gray: "#646464"
+        darkgray: "#d4d4d4"
+        dark: "#ebebec"
+        secondary: "#7b97aa"
+        tertiary: "#84a59d"
+        highlight: "rgba(143, 159, 169, 0.15)"
+        textHighlight: "#b3aa0288"
+  links:
+    markdownLinkResolution: shortest
+  contentIndex:
+    enableSiteMap: true
+    enableRSS: true
+plugins:
+  - source: "@quartz-community/created-modified-date"
+    enabled: true
+    order: 10
+    options:
+      defaultDateType: created
+      priority: [frontmatter, filesystem]
+  - source: "@quartz-community/syntax-highlighting"
+    enabled: true
+    order: 20
+    options:
+      theme: { light: github-light, dark: github-dark }
+      keepBackground: false
+  - source: "@quartz-community/obsidian-flavored-markdown"
+    enabled: true
+    order: 30
+    options:
+      enableInHtmlEmbed: false
+      strictLineBreaks: true
+  - source: "@quartz-community/github-flavored-markdown"
+    enabled: true
+    order: 40
+  - source: "@quartz-community/table-of-contents"
+    enabled: true
+    order: 50
+    layout: { position: right, priority: 30, display: desktop-only }
+  - source: "@quartz-community/description"
+    enabled: true
+    order: 70
+  - source: "@quartz-community/latex"
+    enabled: true
+    order: 80
+    options: { renderEngine: katex }
+  - source: "@quartz-community/alias-redirects"
+    enabled: true
+  - source: "@quartz-community/favicon"
+    enabled: true
+  - source: "@quartz-community/content-page"
+    enabled: true
+  - source: "@quartz-community/folder-page"
+    enabled: true
+  - source: "@quartz-community/tag-page"
+    enabled: true
+  - source: "@quartz-community/graph"
+    enabled: true
+    layout: { position: right, priority: 10 }
+  - source: "@quartz-community/search"
+    enabled: true
+    layout: { position: left, priority: 20, group: toolbar, groupOptions: { grow: true } }
+  - source: "@quartz-community/backlinks"
+    enabled: true
+    layout: { position: right, priority: 50 }
+  - source: "@quartz-community/breadcrumbs"
+    enabled: true
+    options: { rootName: בית, spacerSymbol: "‹" }
+    layout: { position: beforeBody, priority: 5 }
+  - source: "@quartz-community/article-title"
+    enabled: true
+    layout: { position: beforeBody, priority: 10 }
+  - source: "@quartz-community/content-meta"
+    enabled: true
+    layout: { position: beforeBody, priority: 20 }
+  - source: "@quartz-community/tag-list"
+    enabled: true
+    layout: { position: beforeBody, priority: 30 }
+  - source: "@quartz-community/page-title"
+    enabled: true
+    layout: { position: left, priority: 10 }
+  - source: "@quartz-community/spacer"
+    enabled: true
+    layout: { position: left, priority: 25, display: mobile-only }
+  - source: "@quartz-community/darkmode"
+    enabled: true
+    layout: { position: left, priority: 30, group: toolbar }
+  - source: "@quartz-community/footer"
+    enabled: true
+    options:
+      links:
+        Quartz: https://quartz.jzhao.xyz/
+        GitHub: https://github.com/jackyzha0/quartz
+    layout: { position: footer, priority: 50 }
+layout:
+  groups:
+    toolbar: { priority: 35, direction: row }
+  byPageType:
+    "404":
+      positions: { beforeBody: [], left: [], right: [], header: [] }
+    folder:
+      exclude: [tag-list]
+      positions: { right: [] }
+    tag:
+      exclude: [tag-list]
+      positions: { right: [] }

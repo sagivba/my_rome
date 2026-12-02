@@ -1,0 +1,153 @@
+{
+  "description": "Historical archived extract preserved for adapter regression. Access and current routing are not verified.",
+  "source_archive": "my_jerusalem_integrated_poc.zip",
+  "source_path": "routing/fixtures/replay.json",
+  "source_sha256": "7c240b4aadd570377efdb4cd04ca2144cba9f3bb964fbe4cab4c28ca73ea60ab",
+  "checked_at": "2026-11-30",
+  "request": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/35.2137322,31.7823499;35.212463,31.7826169;35.2122599,31.7822778;35.2114945,31.7821414?steps=true&overview=full&geometries=geojson&annotations=nodes",
+  "response": {
+    "code": "Ok",
+    "data_version": null,
+    "waypoints": [
+      {
+        "location": [
+          35.213732,
+          31.78235
+        ],
+        "distance": 0
+      },
+      {
+        "location": [
+          35.212463,
+          31.782617
+        ],
+        "distance": 0
+      },
+      {
+        "location": [
+          35.21226,
+          31.782278
+        ],
+        "distance": 0
+      },
+      {
+        "location": [
+          35.211495,
+          31.782141
+        ],
+        "distance": 0
+      }
+    ],
+    "routes": [
+      {
+        "distance": 271.8,
+        "duration": 217.4,
+        "legs": [
+          {
+            "distance": 128.2,
+            "duration": 102.6,
+            "steps": [
+              {
+                "geometry": {
+                  "type": "LineString",
+                  "coordinates": [
+                    [
+                      35.213732,
+                      31.78235
+                    ],
+                    [
+                      35.213403,
+                      31.782338
+                    ],
+                    [
+                      35.213278,
+                      31.782325
+                    ],
+                    [
+                      35.213159,
+                      31.782318
+                    ],
+                    [
+                      35.21311,
+                      31.782334
+                    ],
+                    [
+                      35.212463,
+                      31.782617
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "distance": 42.3,
+            "duration": 33.8,
+            "steps": [
+              {
+                "geometry": {
+                  "type": "LineString",
+                  "coordinates": [
+                    [
+                      35.212463,
+                      31.782617
+                    ],
+                    [
+                      35.212391,
+                      31.782517
+                    ],
+                    [
+                      35.212354,
+                      31.782445
+                    ],
+                    [
+                      35.212293,
+                      31.78234
+                    ],
+                    [
+                      35.21226,
+                      31.782278
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "distance": 101.3,
+            "duration": 81,
+            "steps": [
+              {
+                "geometry": {
+                  "type": "LineString",
+                  "coordinates": [
+                    [
+                      35.21226,
+                      31.782278
+                    ],
+                    [
+                      35.211897,
+                      31.782409
+                    ],
+                    [
+                      35.211711,
+                      31.782493
+                    ],
+                    [
+                      35.211611,
+                      31.78233
+                    ],
+                    [
+                      35.211495,
+                      31.782141
+                    ]
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

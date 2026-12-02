@@ -1,0 +1,518 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "04_CATALOG.schema.json",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "scopes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$"
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "denominator_known": {
+            "type": "boolean"
+          },
+          "entry_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^(PLACE|TOPIC|PERSON|NATURE|ROUTE|DAYTRIP)-[0-9]{4,}$"
+            },
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "id",
+          "description",
+          "denominator_known",
+          "entry_ids"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https?://"
+          },
+          "checked_at": {
+            "type": "string",
+            "format": "date"
+          },
+          "verified_claim": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "url",
+          "checked_at",
+          "verified_claim"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^(PLACE|TOPIC|PERSON|NATURE|ROUTE|DAYTRIP)-[0-9]{4,}$"
+          },
+          "kind": {
+            "enum": [
+              "place",
+              "topic",
+              "person",
+              "species",
+              "route",
+              "day-trip"
+            ]
+          },
+          "name_he": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "name_local": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "aliases": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "area": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^(01-Destination|02-Day-Trips|60-Nature|70-People|80-Routes)/[A-Za-z0-9_-]+(?:/[A-Za-z0-9_-]+)*\\.md$"
+          },
+          "priority": {
+            "enum": [
+              "high",
+              "medium",
+              "low"
+            ]
+          },
+          "location": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "lat": {
+                    "type": "number",
+                    "minimum": -90,
+                    "maximum": 90
+                  },
+                  "lon": {
+                    "type": "number",
+                    "minimum": -180,
+                    "maximum": 180
+                  },
+                  "point_type": {
+                    "enum": [
+                      "location",
+                      "entrance",
+                      "viewpoint",
+                      "exit",
+                      "waypoint"
+                    ]
+                  },
+                  "source_ref": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$"
+                  },
+                  "accuracy": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "lat",
+                  "lon",
+                  "point_type",
+                  "source_ref",
+                  "accuracy"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "source_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$"
+            },
+            "uniqueItems": true
+          },
+          "scope_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$"
+          },
+          "research_status": {
+            "enum": [
+              "not_started",
+              "partial",
+              "reviewed",
+              "blocked"
+            ]
+          },
+          "implementation_status": {
+            "enum": [
+              "missing",
+              "stub",
+              "implemented"
+            ]
+          },
+          "maturity": {
+            "anyOf": [
+              {
+                "enum": [
+                  "L0",
+                  "L1",
+                  "L2",
+                  "L3",
+                  "R1",
+                  "R2",
+                  "R3",
+                  "R4"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "image_status": {
+            "enum": [
+              "not_searched",
+              "verified",
+              "unavailable",
+              "not_applicable",
+              "needs_review"
+            ]
+          },
+          "publication_status": {
+            "enum": [
+              "draft",
+              "eligible",
+              "published",
+              "withdrawn"
+            ]
+          },
+          "gaps": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "last_verified": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "species_group": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "exceptional_species": {
+            "type": "boolean"
+          },
+          "exception_reason": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "name_he",
+          "name",
+          "name_local",
+          "aliases",
+          "area",
+          "path",
+          "priority",
+          "location",
+          "source_refs",
+          "scope_id",
+          "research_status",
+          "implementation_status",
+          "maturity",
+          "image_status",
+          "publication_status",
+          "gaps",
+          "last_verified",
+          "species_group",
+          "exceptional_species",
+          "exception_reason"
+        ],
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "place"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "location": {
+                  "type": "object",
+                  "properties": {
+                    "lat": {
+                      "type": "number",
+                      "minimum": -90,
+                      "maximum": 90
+                    },
+                    "lon": {
+                      "type": "number",
+                      "minimum": -180,
+                      "maximum": 180
+                    },
+                    "point_type": {
+                      "enum": [
+                        "location",
+                        "entrance",
+                        "viewpoint",
+                        "exit",
+                        "waypoint"
+                      ]
+                    },
+                    "source_ref": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$"
+                    },
+                    "accuracy": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "lat",
+                    "lon",
+                    "point_type",
+                    "source_ref",
+                    "accuracy"
+                  ],
+                  "additionalProperties": false
+                },
+                "source_refs": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$"
+                  },
+                  "minItems": 1
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "species"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "species_group": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "species_group": {
+                  "type": "null"
+                },
+                "exceptional_species": {
+                  "const": false
+                },
+                "exception_reason": {
+                  "type": "null"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "exceptional_species": {
+                  "const": true
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "exception_reason": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "route"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "maturity": {
+                  "anyOf": [
+                    {
+                      "enum": [
+                        "R1",
+                        "R2",
+                        "R3",
+                        "R4"
+                      ]
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "maturity": {
+                  "anyOf": [
+                    {
+                      "enum": [
+                        "L0",
+                        "L1",
+                        "L2",
+                        "L3"
+                      ]
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "publication_status": {
+                  "enum": [
+                    "eligible",
+                    "published"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "implementation_status": {
+                  "const": "implemented"
+                },
+                "research_status": {
+                  "const": "reviewed"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "scopes",
+    "sources",
+    "entries"
+  ],
+  "additionalProperties": false
+}

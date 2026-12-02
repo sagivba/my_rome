@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "batch_id": "05B_TEST",
+  "research_type": "places",
+  "base_commit": "0000000000000000000000000000000000000000",
+  "scope_ids": [
+    "SCOPE1"
+  ],
+  "scope_entry_ids": [
+    "PLACE-0001",
+    "PLACE-0002"
+  ],
+  "results": [
+    {
+      "entry_id": "PLACE-0001",
+      "coverage": "complete",
+      "has_block": true,
+      "source_refs": [
+        "S1"
+      ],
+      "gaps": [],
+      "review_status": "approved",
+      "base_file_sha256": null
+    },
+    {
+      "entry_id": "PLACE-0002",
+      "coverage": "no_verified_findings",
+      "has_block": false,
+      "source_refs": [
+        "S1"
+      ],
+      "gaps": [
+        "Synthetic missing evidence"
+      ],
+      "review_status": "pending",
+      "base_file_sha256": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://example.invalid/source",
+      "checked_at": "2026-12-02",
+      "verified_claim": "Synthetic fixture, not evidence"
+    }
+  ],
+  "created_at": "2026-12-02T00:00:00Z"
+}

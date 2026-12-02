@@ -1,0 +1,19 @@
+test_adult_policy (test_numbered_schemas.SchemaTests.test_adult_policy) ... ok
+test_both_site_modes (test_numbered_schemas.SchemaTests.test_both_site_modes) ... ok
+test_location_range (test_numbered_schemas.SchemaTests.test_location_range) ... ok
+test_partial_manifest_without_block (test_numbered_schemas.SchemaTests.test_partial_manifest_without_block) ... ok
+test_place_requires_location_and_source (test_numbered_schemas.SchemaTests.test_place_requires_location_and_source) ... ok
+test_private_field_rejected (test_numbered_schemas.SchemaTests.test_private_field_rejected) ... ok
+test_r1_unmeasured_draft (test_numbered_schemas.SchemaTests.test_r1_unmeasured_draft) ... ok
+test_r3_no_human_approval_required (test_numbered_schemas.SchemaTests.test_r3_no_human_approval_required) ... ok
+test_route_publication_gate (test_numbered_schemas.SchemaTests.test_route_publication_gate) ... ok
+test_schemas_and_fixtures (test_numbered_schemas.SchemaTests.test_schemas_and_fixtures) ... ok
+test_species_exception_requires_group_and_reason (test_numbered_schemas.SchemaTests.test_species_exception_requires_group_and_reason) ... ok
+test_stub_cannot_be_eligible (test_numbered_schemas.SchemaTests.test_stub_cannot_be_eligible) ... ok
+test_traversal (test_numbered_schemas.SchemaTests.test_traversal) ... ok
+test_verified_finding_requires_evidence_of_resolution (test_numbered_schemas.SchemaTests.test_verified_finding_requires_evidence_of_resolution) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.059s
+
+OK

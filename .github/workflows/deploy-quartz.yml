@@ -1,0 +1,35 @@
+name: Check and deploy Quartz to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  quality:
+    permissions:
+      contents: read
+    uses: ./.github/workflows/quality-gates.yml
+    with:
+      upload_pages_artifact: ${{ github.ref == 'refs/heads/main' && vars.DEPLOY_PAGES == 'true' }}
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && vars.DEPLOY_PAGES == 'true'
+    needs: quality
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy verified GitHub Pages artifact
+        id: deployment
+        uses: actions/deploy-pages@v4

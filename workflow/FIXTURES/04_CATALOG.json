@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "scopes": [
+    {
+      "id": "SCOPE1",
+      "description": "Synthetic scope",
+      "denominator_known": true,
+      "entry_ids": [
+        "PLACE-0001",
+        "PLACE-0002"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://example.invalid/source",
+      "checked_at": "2026-12-02",
+      "verified_claim": "Synthetic fixture, not evidence"
+    }
+  ],
+  "entries": [
+    {
+      "id": "PLACE-0001",
+      "kind": "place",
+      "name_he": "מקום בדיקה",
+      "name": "Test place",
+      "name_local": null,
+      "aliases": [],
+      "area": "Test area",
+      "path": "01-Destination/Test-Place.md",
+      "priority": "medium",
+      "location": {
+        "lat": 0,
+        "lon": 0,
+        "point_type": "entrance",
+        "source_ref": "S1",
+        "accuracy": "synthetic"
+      },
+      "source_refs": [
+        "S1"
+      ],
+      "scope_id": "SCOPE1",
+      "research_status": "not_started",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [],
+      "last_verified": null,
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "PLACE-0002",
+      "kind": "place",
+      "name_he": "מקום שני",
+      "name": "Test place",
+      "name_local": null,
+      "aliases": [],
+      "area": "Test area",
+      "path": "01-Destination/Test-Place-2.md",
+      "priority": "medium",
+      "location": {
+        "lat": 0,
+        "lon": 0.01,
+        "point_type": "entrance",
+        "source_ref": "S1",
+        "accuracy": "synthetic"
+      },
+      "source_refs": [
+        "S1"
+      ],
+      "scope_id": "SCOPE1",
+      "research_status": "not_started",
+      "implementation_status": "missing",
+      "maturity": null,
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [],
+      "last_verified": null,
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "status": "ok",
+  "leg": 1,
+  "route_sha256": "dd0189c71b3df2c7196ef3b61674a5bbdfa7ef75671112ff23c3b451c92388a7",
+  "units": {
+    "distance": "m",
+    "duration": "s"
+  },
+  "mode": "walking",
+  "checked_at": "2026-12-02",
+  "source_ref": "S1",
+  "provider": "Synthetic OSRM-foot replay",
+  "synthetic": true,
+  "chosen": {
+    "profile": "foot",
+    "requested_positions": [
+      [
+        0,
+        0
+      ],
+      [
+        0.01,
+        0
+      ]
+    ],
+    "response": {
+      "code": "Ok",
+      "data_version": "synthetic-v1",
+      "waypoints": [
+        {
+          "location": [
+            0,
+            0
+          ],
+          "distance": 0
+        },
+        {
+          "location": [
+            0.01,
+            0
+          ],
+          "distance": 0
+        }
+      ],
+      "routes": [
+        {
+          "distance": 1312,
+          "duration": 900,
+          "legs": [
+            {
+              "distance": 1312,
+              "duration": 900,
+              "steps": [
+                {
+                  "mode": "walking",
+                  "geometry": {
+                    "type": "LineString",
+                    "coordinates": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        0.005,
+                        0.00312
+                      ],
+                      [
+                        0.01,
+                        0
+                      ]
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "shortest": {
+    "profile": "foot",
+    "requested_positions": [
+      [
+        0,
+        0
+      ],
+      [
+        0.01,
+        0
+      ]
+    ],
+    "response": {
+      "code": "Ok",
+      "data_version": "synthetic-v1",
+      "waypoints": [
+        {
+          "location": [
+            0,
+            0
+          ],
+          "distance": 0
+        },
+        {
+          "location": [
+            0.01,
+            0
+          ],
+          "distance": 0
+        }
+      ],
+      "routes": [
+        {
+          "distance": 1112,
+          "duration": 750,
+          "legs": [
+            {
+              "distance": 1112,
+              "duration": 750,
+              "steps": [
+                {
+                  "mode": "walking",
+                  "geometry": {
+                    "type": "LineString",
+                    "coordinates": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        0.005,
+                        0
+                      ],
+                      [
+                        0.01,
+                        0
+                      ]
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "optimization": "distance",
+    "pedestrian_access": "verified",
+    "access_source_ref": "S1"
+  },
+  "transit_review": {
+    "status": "no_practical_alternative",
+    "source_ref": "S1",
+    "rationale": "Synthetic transit check"
+  },
+  "dataset": "synthetic-v1"
+}

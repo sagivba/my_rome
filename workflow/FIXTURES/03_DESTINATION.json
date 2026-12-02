@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "site_mode": "focused_trip",
+  "destination": "Synthetic destination",
+  "country": "Synthetic",
+  "included_areas": [
+    "Test area"
+  ],
+  "excluded_areas": [],
+  "season": null,
+  "trip_days": 3,
+  "public_base": null,
+  "interests": [
+    "history"
+  ],
+  "pace": null,
+  "accessibility_constraints": [],
+  "transport_modes": [
+    "walking"
+  ],
+  "languages": [],
+  "food_preferences": [],
+  "depth": "standard",
+  "route_policy": {
+    "walking_min_m": 2000,
+    "walking_max_m": 9000,
+    "transit_check_above_m": 500,
+    "detour_threshold_m": 200
+  },
+  "adult_content": "public_collapsed_warning"
+}

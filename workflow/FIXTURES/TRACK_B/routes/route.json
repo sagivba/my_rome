@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "ROUTE-0001",
+  "route_revision": "v1",
+  "base_commit": "0000000000000000000000000000000000000000",
+  "stops": [
+    {
+      "entry_id": "PLACE-0001",
+      "point": {
+        "lat": 0,
+        "lon": 0,
+        "point_type": "entrance",
+        "source_ref": "S1",
+        "accuracy": "synthetic"
+      },
+      "visit_minutes": 10
+    },
+    {
+      "entry_id": "PLACE-0002",
+      "point": {
+        "lat": 0,
+        "lon": 0.01,
+        "point_type": "entrance",
+        "source_ref": "S1",
+        "accuracy": "synthetic"
+      },
+      "visit_minutes": 10
+    }
+  ],
+  "legs": [
+    {
+      "from_id": "PLACE-0001",
+      "to_id": "PLACE-0002",
+      "mode": "walking",
+      "distance_m": 1312,
+      "duration_s": 900,
+      "source_ref": "S1",
+      "checked_at": "2026-12-02",
+      "geometry_ref": "leg-01.json",
+      "access": "verified",
+      "transit_alternative": null,
+      "transit_check": "no_practical_alternative",
+      "baseline_walk_m": 1112,
+      "detour_reason": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://example.invalid/source",
+      "checked_at": "2026-12-02",
+      "verified_claim": "Synthetic fixture, not evidence"
+    }
+  ],
+  "walking_total_m": 1312,
+  "walking_total_s": 900,
+  "visit_total_minutes": 20,
+  "transit_total_s": 0,
+  "route_summary": "Synthetic route, not real navigation",
+  "complexity": "ordinary",
+  "extended_checks": [],
+  "material_blockers": [],
+  "recheck_before_visit": [],
+  "maturity": "R3",
+  "independent_qa": "passed",
+  "human_approval": null,
+  "verification_method": "online",
+  "publication_status": "eligible"
+}

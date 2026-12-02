@@ -1,0 +1,47 @@
+{
+  "$schema": "./site.config.schema.json",
+  "siteTitle": "שבילי החוף",
+  "explorerTitle": "מפת המדריך",
+  "branding": {
+    "logo": { "path": "assets/images/Synthetic-Coast.png" },
+    "favicon": "assets/images/Synthetic-Coast.png",
+    "titleSuffix": " · מדריך חופים"
+  },
+  "theme": {
+    "fontOrigin": "local",
+    "typography": { "body": "Arial", "header": "Arial" },
+    "colors": {
+      "lightMode": {
+        "light": "#ebf8f7", "lightgray": "#bad8d5", "gray": "#477370",
+        "darkgray": "#234846", "dark": "#113333", "secondary": "#146366",
+        "tertiary": "#1a6264", "highlight": "#c7eeea", "textHighlight": "#a9dfda"
+      },
+      "darkMode": {
+        "light": "#0e2b2c", "lightgray": "#285254", "gray": "#94c0bf",
+        "darkgray": "#b9deda", "dark": "#edf9f8", "secondary": "#98dfd4",
+        "tertiary": "#a3e5e0", "highlight": "#244e50", "textHighlight": "#2b5354"
+      }
+    }
+  },
+  "navigation": [
+    { "label": "בית", "slug": "index" },
+    { "label": "מסלולי חוף", "slug": "00-Index/Routes" },
+    { "label": "מידע למטייל", "slug": "00-Index/Practical-Trip-Index" }
+  ],
+  "home": {
+    "sections": ["intro", "quickLinks"],
+    "intro": {
+      "heading": "טיול בין גלים ושבילים",
+      "text": "מדריך סינתטי לבדיקת תצורה. מצאו מסלול, קראו על היעד ובדקו את הפרטים לפני היציאה."
+    },
+    "quickLinks": {
+      "heading": "מה תרצו לתכנן?",
+      "items": [
+        { "label": "בחירת מסלול", "slug": "00-Index/Routes" },
+        { "label": "היכרות עם היעד", "slug": "00-Index/Destination" },
+        { "label": "פרטים לפני היציאה", "slug": "00-Index/Practical-Trip-Index" }
+      ]
+    }
+  },
+  "components": { "graph": false }
+}

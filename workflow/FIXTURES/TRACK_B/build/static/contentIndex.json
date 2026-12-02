@@ -1,0 +1,4 @@
+{
+  "index": {"title": "בית", "links": ["01-Destination/Test-Place"], "content": "תוכן בדיקה"},
+  "01-Destination/Test-Place": {"title": "מקום בדיקה", "links": ["index"], "content": "מסלול נגיש"}
+}
