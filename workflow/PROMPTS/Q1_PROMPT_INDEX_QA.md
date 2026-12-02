@@ -4,4 +4,6 @@ Read `AGENTS.md` in the target repository, `00-08_WORKFLOW.md`, `00_QUESTIONS.md
 
 Stage contract: `../STAGES/Q1_INDEX_QA.md`.
 
-Independently inspect the 04 catalog against profile and sources. Check coverage, duplicate names/coordinates, category, path and source accuracy; run CLI validate. Save findings using Q1-Q5 schema, severity and evidence. Do not equate structural validity with verified research. Freeze the batch scope only after resolving material findings.
+Independently inspect the 04 catalog against profile and sources. Check coverage, duplicate names/coordinates, category, path and source accuracy; run CLI validate. Save findings using Q1-Q5 schema, severity and evidence. Do not equate structural validity with verified research. Freeze the batch scope before assessing units. Reuse recorded evidence where it supports the Q1 criteria. Record per-ID decisions, dependencies and systemic failures, then run evaluate-gate and save its inventory and backlog.
+
+יש להחיל את [מדיניות האישור החלקי](../Q1-Q5_PARTIAL_APPROVAL.md) על סבבי יחידות עצמאיות ולצרוך רק את מלאי האישורים של השערים הנדרשים לשלב.

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "site_mode": "ongoing_guide",
+  "destination": "Rome and surroundings",
+  "country": "Italy",
+  "included_areas": [
+    "Roma Capitale",
+    "Vatican City (separate sovereign state, contextual coverage)",
+    "Ostia and Fiumicino",
+    "Metropolitan Rome and relevant Lazio day-trip destinations"
+  ],
+  "excluded_areas": [],
+  "season": null,
+  "trip_days": null,
+  "public_base": null,
+  "interests": [
+    "היסטוריה וארכאולוגיה",
+    "אדריכלות, הנדסה וטכנולוגיה עתיקה",
+    "שכונות, רחובות וכיכרות",
+    "מוזיאונים, אמנות ותרבות",
+    "אישים היסטוריים",
+    "מיתולוגיה, אגדות ופולקלור",
+    "טבע, חי וצומח",
+    "מסלולי הליכה וטיולי יום",
+    "אוכל כשר, חלופות טבעוניות, תחבורה ומידע מעשי",
+    "יהדות והיסטוריה יהודית"
+  ],
+  "pace": null,
+  "accessibility_constraints": [],
+  "transport_modes": [
+    "walking",
+    "public_transport",
+    "regional_rail"
+  ],
+  "languages": [
+    "he",
+    "it",
+    "en"
+  ],
+  "food_preferences": [
+    "Verified kosher certification preferred",
+    "Vegan alternative explicitly labeled non-kosher unless certified"
+  ],
+  "depth": "deep",
+  "route_policy": {
+    "walking_min_m": 2000,
+    "walking_max_m": 9000,
+    "transit_check_above_m": 500,
+    "detour_threshold_m": 200
+  },
+  "adult_content": "public_collapsed_warning"
+}

@@ -28,6 +28,7 @@ from travel_track_b.images import JOURNAL, import_image, recover_images
 from travel_track_b.indexes import write_index
 from travel_track_b.links import audit_links
 from travel_track_b.markdown import parse as parse_note
+from travel_track_b.quality import catalog_fingerprint, evaluate, fingerprint
 from travel_track_b.routes import RecordedProvider, measure
 
 PREFIX = {'place':'PLACE','topic':'TOPIC','person':'PERSON','species':'NATURE','route':'ROUTE','day-trip':'DAYTRIP'}
@@ -245,12 +246,14 @@ def commit_unit(catalog_path,page_path,new_page,new_catalog):
         if catalog_path.read_bytes()!=old_catalog: atomic_write(catalog_path,old_catalog)
         raise
 
-def mutate(root,catalog_path,catalog,apply,manifest=None,blocks=None,routes=None,evidence_root=None):
+def mutate(root,catalog_path,catalog,apply,manifest=None,blocks=None,routes=None,evidence_root=None,approved_ids=None):
     entries,_,_=catalog_check(catalog,root)
     results,sources=manifest_check(manifest,blocks,catalog) if manifest else ({},{})
     routes=routes or {}
     actions=[]
     for eid in (results if manifest else entries):
+        if approved_ids is not None and eid not in approved_ids:
+            continue
         entry=entries[eid]; path=safe_path(root,entry['path'])
         old=path.read_bytes() if path.is_file() else None
         try:
@@ -379,12 +382,35 @@ def uses_recorded_evidence(route, evidence_root):
     return False
 
 
+def review_inputs(review, catalog, manifest_path, markdown_path):
+    scope = set(review['scope_ids'])
+    if review['stage'] != 'Q2':
+        return catalog_fingerprint(catalog, scope), None, None
+
+    require(manifest_path and markdown_path, 'Q2 review requires manifest and Markdown')
+    manifest = load(manifest_path, '05B-07_RESEARCH_MANIFEST')
+    markdown = Path(markdown_path).read_text(encoding='utf-8')
+    blocks = parse_blocks(markdown)
+    results, _ = manifest_check(manifest, blocks, catalog)
+    require(scope == results.keys(), 'Q2 scope differs from manifest')
+    usable = {eid for eid, row in results.items()
+              if row['has_block'] and row['review_status'] == 'approved'}
+    passing = {row['entry_id'] for row in review['results'] if row['status'] == 'pass'}
+    require(passing <= usable, 'Q2 pass requires approved manifest content')
+    return fingerprint([manifest, markdown]), manifest, blocks
+
+
 def main(argv=None):
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root',type=Path,required=True)
     parser.add_argument('--catalog',required=True,help='relative private catalog path')
     sub=parser.add_subparsers(dest='command',required=True)
     v=sub.add_parser('validate'); v.add_argument('--profile'); v.add_argument('--manifest'); v.add_argument('--markdown'); v.add_argument('--route',action='append',default=[]); v.add_argument('--findings'); v.add_argument('--pages',action='store_true'); v.add_argument('--links',action='store_true'); v.add_argument('--registry',action='store_true'); v.add_argument('--evidence-root',type=Path)
+    gate = sub.add_parser('evaluate-gate')
+    gate.add_argument('--review', required=True)
+    gate.add_argument('--show-input-sha256', action='store_true')
+    gate.add_argument('--manifest')
+    gate.add_argument('--markdown')
     sub.add_parser('report'); sub.add_parser('index-preview')
     links = sub.add_parser('audit-links')
     links.add_argument('--include-drafts', action='store_true')
@@ -398,6 +424,10 @@ def main(argv=None):
     build.add_argument('--private-canary', action='append', required=True)
     for cmd in ('stubs','import','import-image','recover-images','write-index'):
         p=sub.add_parser(cmd); mode=p.add_mutually_exclusive_group(); mode.add_argument('--dry-run',action='store_true'); mode.add_argument('--apply',action='store_true')
+        if cmd in ('stubs', 'import'):
+            p.add_argument('--review', required=True)
+        if cmd == 'write-index':
+            p.add_argument('--review', help='Q1 review for a draft index of approved units')
         if cmd == 'import-image':
             p.add_argument('--candidate', required=True, help='candidate JSON relative to --root')
         if cmd == 'write-index':
@@ -412,7 +442,7 @@ def main(argv=None):
         require(PurePosixPath(a.catalog).parts[0].casefold() not in
                 ('.git','.travel-cli.lock',JOURNAL),'reserved catalog path')
         with writer_lock(root,getattr(a,'apply',False)):
-            catalog=load(cp,'04_CATALOG'); catalog_check(catalog,root)
+            catalog=load(cp,'04_CATALOG'); entries,_,_=catalog_check(catalog,root)
             if getattr(a, 'apply', False) and a.command != 'recover-images':
                 require(not safe_path(root, JOURNAL).exists(),
                         'pending image transaction; use recover-images --apply')
@@ -421,8 +451,44 @@ def main(argv=None):
                 output = import_image(root, cp, catalog, read_json(safe_path(root, a.candidate)), a.apply)
             elif a.command == 'recover-images':
                 output = recover_images(root, cp, a.apply)
-            elif a.command == 'write-index':
-                output = write_index(root, catalog, a.output, a.apply)
+            elif a.command in ('evaluate-gate', 'stubs', 'write-index', 'import'):
+                review = load(safe_path(root, a.review), 'Q1-Q5_REVIEW') if a.review else None
+                manifest = blocks = None
+                routes = {}
+                approved = None
+                if review is not None:
+                    stage = review['stage']
+                    if a.command in ('stubs', 'write-index'):
+                        require(stage == 'Q1', 'Q1 review required')
+                    if a.command == 'import':
+                        require(stage == 'Q2', 'Q2 review required')
+                    decision = evaluate(review, entries.keys())
+                    digest, manifest, blocks = review_inputs(
+                        review, catalog, getattr(a, 'manifest', None), getattr(a, 'markdown', None))
+                    if getattr(a, 'show_input_sha256', False):
+                        print(digest)
+                        return 0
+                    require(review['input_sha256'] == digest, 'review input changed')
+                    approved = set(decision['approved_ids'])
+                    if a.command != 'evaluate-gate':
+                        require(decision['status'] != 'blocked', 'stage blocked; see evaluate-gate')
+                if a.command == 'evaluate-gate':
+                    output = decision
+                elif a.command == 'write-index':
+                    output = write_index(root, catalog, a.output, a.apply, approved)
+                else:
+                    if manifest:
+                        require(manifest['base_commit']==a.base_commit,'manifest base commit mismatch')
+                        if (root/'.git').exists():
+                            head=subprocess.run(['git','-C',str(root),'rev-parse','HEAD'],check=True,capture_output=True,text=True).stdout.strip()
+                            require(head==a.base_commit,'repository HEAD differs from base commit; reconcile manually')
+                        routes=unique([load(p,'05C_ROUTE') for p in a.route],'id','route inputs')
+                        require(set(routes)<={r['entry_id'] for r in manifest['results']},'route outside manifest')
+                    actions = mutate(root, cp, catalog, a.apply, manifest, blocks, routes,
+                                     getattr(a, 'evidence_root', None), approved)
+                    output = dict(mode='apply' if a.apply else 'dry-run', actions=actions)
+                    if any(action['action'] == 'conflict' for action in actions):
+                        output['status'] = 'fail'
             elif a.command == 'audit-links':
                 output = audit_links(root, catalog, PUBLIC, a.include_drafts)
             elif a.command == 'check-build':
@@ -454,21 +520,6 @@ def main(argv=None):
                 output=dict(status='valid',warnings=warnings,external_verification=False)
                 if a.links: output['links'] = check_wikilinks(root,catalog)
                 if a.registry: output['registry']=check_registry(root,catalog)
-            else:
-                manifest=blocks=None; routes={}
-                if a.command=='import':
-                    manifest=load(a.manifest,'05B-07_RESEARCH_MANIFEST')
-                    require(manifest['base_commit']==a.base_commit,'manifest base commit mismatch')
-                    if (root/'.git').exists():
-                        head=subprocess.run(['git','-C',str(root),'rev-parse','HEAD'],check=True,capture_output=True,text=True).stdout.strip()
-                        require(head==a.base_commit,'repository HEAD differs from base commit; reconcile manually')
-                    blocks=parse_blocks(Path(a.markdown).read_text(encoding='utf-8'))
-                    routes=unique([load(p,'05C_ROUTE') for p in a.route],'id','route inputs')
-                    require(set(routes)<={r['entry_id'] for r in manifest['results']},'route outside manifest')
-                actions=mutate(root,cp,catalog,a.apply,manifest,blocks,routes,getattr(a,'evidence_root',None))
-                output=dict(mode='apply' if a.apply else 'dry-run',actions=actions)
-                print(json.dumps(output,ensure_ascii=False,indent=2))
-                return 2 if any(x['action']=='conflict' for x in actions) else 0
         print(json.dumps(output,ensure_ascii=False,indent=2))
         return 2 if isinstance(output, dict) and output.get('status') in {'fail', 'blocked'} else 0
     except (OSError,ValueError,yaml.YAMLError,subprocess.CalledProcessError) as exc:
