@@ -45,6 +45,12 @@ class SiteIdentityTests(unittest.TestCase):
 
     def test_default_and_legacy_config(self):
         full = json.loads((ROOT / 'site.config.json').read_text(encoding='utf-8'))
+        self.validator.validate(full)
+        branding = full.get('branding', {})
+        for file in {branding.get('logo', {}).get('path'), branding.get('favicon')} - {None}:
+            target = self.root / file
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(ROOT / file, target)
         legacy = {key: full[key] for key in ('siteTitle', 'baseUrl', 'explorerTitle', 'hiddenTopLevel', 'navigation')}
         for cfg in ({}, full, legacy):
             with self.subTest(config=cfg):

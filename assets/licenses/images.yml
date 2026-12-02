@@ -1,1 +1,17 @@
-images: []
+images:
+- path: assets/images/rome-brand/rome-colosseum-logo.png
+  role: logo
+  source: Original geometric artwork created for My Rome with OpenAI Codex. No third-party
+    imagery or fonts are embedded.
+  creator: My Rome (created with OpenAI Codex)
+  license: Original project artwork, cleared for use in My Rome; no third-party attribution
+    required.
+  verification_date: '2026-12-02'
+- path: assets/images/rome-brand/rome-colosseum-favicon.png
+  role: favicon
+  source: Original geometric artwork created for My Rome with OpenAI Codex. No third-party
+    imagery or fonts are embedded.
+  creator: My Rome (created with OpenAI Codex)
+  license: Original project artwork, cleared for use in My Rome; no third-party attribution
+    required.
+  verification_date: '2026-12-02'

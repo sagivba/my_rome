@@ -1,7 +1,7 @@
 {
   "$schema": "./site.config.schema.json",
-  "siteTitle": "מדריך הטיול שלי",
-  "baseUrl": "YOUR_GITHUB_USERNAME.github.io/YOUR_REPOSITORY_NAME",
+  "siteTitle": "רומא",
+  "baseUrl": "sagivba.github.io/my_rome",
   "explorerTitle": "תוכן האתר",
   "hiddenTopLevel": [
     "Templates",
@@ -14,7 +14,7 @@
       "slug": "index"
     },
     {
-      "label": "היעד",
+      "label": "העיר וסביבתה",
       "slug": "00-Index/Destination"
     },
     {
@@ -34,12 +34,54 @@
       "slug": "00-Index/Practical-Trip-Index"
     }
   ],
-  "branding": {},
-  "theme": {},
+  "branding": {
+    "logo": {
+      "path": "assets/images/rome-brand/rome-colosseum-logo.png",
+      "showTitle": true
+    },
+    "favicon": "assets/images/rome-brand/rome-colosseum-favicon.png"
+  },
+  "theme": {
+    "fontOrigin": "local",
+    "typography": {
+      "title": "Arial",
+      "header": "Arial",
+      "body": "Arial"
+    },
+    "colors": {
+      "lightMode": {
+        "light": "#F8F3E9",
+        "lightgray": "#D6C7B7",
+        "gray": "#61544A",
+        "darkgray": "#493A33",
+        "dark": "#2B201B",
+        "secondary": "#803D2C",
+        "tertiary": "#3C5B4D",
+        "highlight": "#9F55301E",
+        "textHighlight": "#F4D8AC"
+      },
+      "darkMode": {
+        "light": "#211A17",
+        "lightgray": "#554236",
+        "gray": "#AF9A8C",
+        "darkgray": "#E3D1C1",
+        "dark": "#F8EDDF",
+        "secondary": "#F1AD8C",
+        "tertiary": "#B8D0B8",
+        "highlight": "#F1AD8C24",
+        "textHighlight": "#483327"
+      }
+    }
+  },
   "home": {
     "sections": [
+      "intro",
       "content"
-    ]
+    ],
+    "intro": {
+      "heading": "עיר של שכבות",
+      "text": "רומא וסביבתה דרך האתרים, הרחובות והאנשים שעיצבו את העיר. היסטוריה, ארכאולוגיה, אדריכלות, הנדסה ותרבות."
+    }
   },
   "components": {}
 }
