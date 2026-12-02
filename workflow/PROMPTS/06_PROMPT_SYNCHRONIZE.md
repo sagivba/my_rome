@@ -5,3 +5,5 @@ Read `AGENTS.md` in the target repository, `00-08_WORKFLOW.md`, `00_QUESTIONS.md
 Stage contract: `../STAGES/06_SYNCHRONIZE.md`.
 
 Reconcile parallel research with the catalog. Send new IDs through Q1 and create missing stubs. Preserve each batch frozen denominator and base revision. Reconcile changed IDs or source conflicts explicitly; do not change a batch silently. Accept independent handoffs without waiting for unrelated blocked items. Record remaining gaps and run Q2 per batch.
+
+יש להחיל את [מדיניות האישור החלקי](../Q1-Q5_PARTIAL_APPROVAL.md) על סבבי יחידות עצמאיות ולצרוך רק את מלאי האישורים של השערים הנדרשים לשלב.

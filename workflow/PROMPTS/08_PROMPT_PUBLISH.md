@@ -9,3 +9,5 @@ Confirm Q3/Q4/Q5 evidence for each candidate, no material blocker, R3 or R4 for 
 Reconcile the catalog publication status, actual page `draft` flag, route evidence and Q4/Q5 findings before regenerating the index. Rebuild and re-run Q3 on the exact release candidate; a previous draft Build is insufficient.
 
 Use the same Node and Quartz pins validated in Q3 and the documented build wrapper. Check the actual repository base path in the generated sitemap and confirm the GitHub Pages artifact contains the expected canonical URLs.
+
+יש להחיל את [מדיניות האישור החלקי](../Q1-Q5_PARTIAL_APPROVAL.md) על סבבי יחידות עצמאיות ולצרוך רק את מלאי האישורים של השערים הנדרשים לשלב.

@@ -5,3 +5,5 @@ Read `AGENTS.md` in the target repository, `00-08_WORKFLOW.md`, `00_QUESTIONS.md
 Stage contract: `../STAGES/Q4_INDEPENDENT_QA.md`.
 
 Independently review implemented content and rendered site against README, catalog, approved research and source evidence. Check all in-scope IDs, route revision/evidence, safety/access, licensing and practical usefulness. Record stable finding IDs, severity, evidence, expected and observed. Do not modify content in this review.
+
+יש להחיל את [מדיניות האישור החלקי](../Q1-Q5_PARTIAL_APPROVAL.md) על סבבי יחידות עצמאיות ולצרוך רק את מלאי האישורים של השערים הנדרשים לשלב.

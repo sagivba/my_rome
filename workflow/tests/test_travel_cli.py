@@ -66,7 +66,19 @@ class FileTests(unittest.TestCase):
         self.root=Path(self.tmp.name); self.cp=self.root/'catalog.json'; self.cp.write_bytes(cli.json_bytes(fixture('04_CATALOG')))
         self.manifest=fixture('05B-07_RESEARCH_MANIFEST'); self.blocks=cli.parse_blocks((ROOT/'FIXTURES/05B_PLACE_RESEARCH.md').read_text())
         self.page=self.root/'01-Destination/Test-Place.md'
+        catalog = fixture('04_CATALOG')
+        ids = [row['id'] for row in catalog['entries']]
+        self.write_review('Q1', ids, cli.catalog_fingerprint(catalog, set(ids)))
+
+    def write_review(self, stage, ids, digest):
+        review = dict(schema_version=1, stage=stage, input_sha256=digest,
+                      scope_ids=ids, systemic_findings=[],
+                      results=[dict(entry_id=eid, status='pass', evidence='synthetic fixture')
+                               for eid in ids])
+        (self.root / f'{stage}.json').write_bytes(cli.json_bytes(review))
     def run_cli(self,*args):
+        if args[0] == 'stubs':
+            args = (*args, '--review', 'Q1.json')
         return subprocess.run([sys.executable,str(SCRIPT),'--root',str(self.root),'--catalog','catalog.json',*args],capture_output=True,text=True)
     def stubs(self):
         return cli.mutate(self.root,self.cp,cli.load(self.cp,'04_CATALOG'),True)
@@ -82,15 +94,29 @@ class FileTests(unittest.TestCase):
         self.page.parent.mkdir(); self.page.write_text('existing content'); a=self.stubs(); self.assertEqual([x['action'] for x in a],['conflict','create_stub']); self.assertEqual(self.page.read_text(),'existing content')
     def test_import_cli_dry_run_and_apply(self):
         self.stubs(); before=self.page.read_bytes(),self.cp.read_bytes()
-        args=['import','--manifest',str(ROOT/'FIXTURES/05B-07_RESEARCH_MANIFEST.json'),'--markdown',str(ROOT/'FIXTURES/05B_PLACE_RESEARCH.md'),'--base-commit','0'*40]
+        manifest = copy.deepcopy(self.manifest)
+        manifest['results'].pop()
+        manifest['scope_entry_ids'].pop()
+        manifest_path = self.root / 'manifest.json'
+        manifest_path.write_bytes(cli.json_bytes(manifest))
+        markdown = ROOT / 'FIXTURES/05B_PLACE_RESEARCH.md'
+        self.write_review('Q2', manifest['scope_entry_ids'],
+                          cli.fingerprint([manifest, markdown.read_text(encoding='utf-8')]))
+        args = ['import', '--manifest', str(manifest_path), '--markdown', str(markdown),
+                '--review', 'Q2.json', '--base-commit', '0' * 40]
         r=self.run_cli(*args,'--dry-run'); self.assertEqual(r.returncode,0,r.stderr); self.assertIn('diff',json.loads(r.stdout)['actions'][0]); self.assertEqual(before,(self.page.read_bytes(),self.cp.read_bytes()))
+        mismatch = [*args[:-1], '1' * 40, '--apply']
+        r = self.run_cli(*mismatch)
+        self.assertEqual(r.returncode, 2)
+        self.assertIn('base commit mismatch', r.stderr)
         r=self.run_cli(*args,'--apply'); self.assertEqual(r.returncode,0,r.stderr); self.assertEqual(json.loads(r.stdout)['actions'][0]['action'],'import')
+        replay = self.run_cli(*args, '--apply')
+        self.assertEqual(replay.returncode, 0, replay.stderr)
+        self.assertEqual(json.loads(replay.stdout)['actions'][0]['action'], 'unchanged')
     def test_lock_blocks_second_writer(self):
         lock=self.root/'.travel-cli.lock'; lock.write_text('existing writer'); r=self.run_cli('stubs','--apply'); self.assertEqual(r.returncode,2); self.assertEqual(lock.read_text(),'existing writer'); self.assertFalse(self.page.exists())
     def test_modified_stub_conflict(self):
         self.stubs(); self.page.write_text('manual edit'); self.assertEqual(self.import_pages()[0]['action'],'conflict'); self.assertEqual(self.page.read_text(),'manual edit')
-    def test_base_commit_mismatch(self):
-        self.stubs(); r=self.run_cli('import','--manifest',str(ROOT/'FIXTURES/05B-07_RESEARCH_MANIFEST.json'),'--markdown',str(ROOT/'FIXTURES/05B_PLACE_RESEARCH.md'),'--base-commit','1'*40,'--apply'); self.assertEqual(r.returncode,2); self.assertIn('base commit mismatch',r.stderr)
     def test_symlink_and_case_collision(self):
         with tempfile.TemporaryDirectory() as outside:
             (self.root/'01-Destination').symlink_to(outside,target_is_directory=True); self.assertRaises(cli.Invalid,self.stubs); (self.root/'01-Destination').unlink()

@@ -1,0 +1,11 @@
+PASS original common.load: 03_DESTINATION
+PASS original common.load: 04_CATALOG
+PASS original route policy min/max check
+PASS original catalog_check: 207 entries, 20 scopes, 304 sources; root=standalone package only
+PASS original report() generated 04_ORIGINAL_REPORT.json
+external_verification=False; full CLI entrypoint not run: repo modules cannot be transferred into local runtime via direct Git; no Git writes.
+PASS Q1 findings against content-equivalent schema reconstructed from pinned connector result; all finding IDs unique and entry IDs valid.
+PASS inventory/catalog/pending reconciliation, case-insensitive paths, coordinate evidence exact match, regional bounds, source linkage, bounded source-list counts, draft/partial/missing states.
+Q1 same-author review only; full CLI and independent source validation not completed; gate NOT PASSED.
+
+Bounded repair: PASS original schema copies and standalone ID/path/source/scope/finding reconciliation; original CLI not run.

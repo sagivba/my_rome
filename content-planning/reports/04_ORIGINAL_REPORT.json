@@ -1,0 +1,422 @@
+[
+  {
+    "scope_id": "ancient",
+    "inventoried": 18,
+    "denominator": null,
+    "reviewed": 0,
+    "implemented": 0,
+    "published": 0,
+    "blocked": 0,
+    "research_status": {
+      "partial": 18
+    },
+    "implementation_status": {
+      "missing": 18
+    },
+    "publication_status": {
+      "draft": 18
+    },
+    "image_status": {
+      "not_searched": 18
+    }
+  },
+  {
+    "scope_id": "center",
+    "inventoried": 24,
+    "denominator": null,
+    "reviewed": 0,
+    "implemented": 0,
+    "published": 0,
+    "blocked": 0,
+    "research_status": {
+      "partial": 24
+    },
+    "implementation_status": {
+      "missing": 24
+    },
+    "publication_status": {
+      "draft": 24
+    },
+    "image_status": {
+      "not_searched": 24
+    }
+  },
+  {
+    "scope_id": "jewish",
+    "inventoried": 11,
+    "denominator": null,
+    "reviewed": 0,
+    "implemented": 0,
+    "published": 0,
+    "blocked": 0,
+    "research_status": {
+      "partial": 11
+    },
+    "implementation_status": {
+      "missing": 11
+    },
+    "publication_status": {
+      "draft": 11
+    },
+    "image_status": {
+      "not_searched": 11
+    }
+  },
+  {
+    "scope_id": "ostia",
+    "inventoried": 7,
+    "denominator": null,
+    "reviewed": 0,
+    "implemented": 0,
+    "published": 0,
+    "blocked": 0,
+    "research_status": {
+      "partial": 7
+    },
+    "implementation_status": {
+      "missing": 7
+    },
+    "publication_status": {
+      "draft": 7
+    },
+    "image_status": {
+      "not_searched": 7
+    }
+  },
+  {
+    "scope_id": "vatican",
+    "inventoried": 6,
+    "denominator": null,
+    "reviewed": 0,
+    "implemented": 0,
+    "published": 0,
+    "blocked": 0,
+    "research_status": {
+      "partial": 6
+    },
+    "implementation_status": {
+      "missing": 6
+    },
+    "publication_status": {
+      "draft": 6
+    },
+    "image_status": {
+      "not_searched": 6
+    }
+  },
+  {
+    "scope_id": "appia",
+    "inventoried": 14,
+    "denominator": null,
+    "reviewed": 0,
+    "implemented": 0,
+    "published": 0,
+    "blocked": 0,
+    "research_status": {
+      "partial": 14
+    },
+    "implementation_status": {
+      "missing": 14
+    },
+    "publication_status": {
+      "draft": 14
+    },
+    "image_status": {
+      "not_searched": 14
+    }
+  },
+  {
+    "scope_id": "south",
+    "inventoried": 17,
+    "denominator": null,
+    "reviewed": 0,
+    "implemented": 0,
+    "published": 0,
+    "blocked": 0,
+    "research_status": {
+      "partial": 17
+    },
+    "implementation_status": {
+      "missing": 17
+    },
+    "publication_status": {
+      "draft": 17
+    },
+    "image_status": {
+      "not_searched": 17
+    }
+  },
+  {
+    "scope_id": "west",
+    "inventoried": 6,
+    "denominator": null,
+    "reviewed": 0,
+    "implemented": 0,
+    "published": 0,
+    "blocked": 0,
+    "research_status": {
+      "partial": 6
+    },
+    "implementation_status": {
+      "missing": 6
+    },
+    "publication_status": {
+      "draft": 6
+    },
+    "image_status": {
+      "not_searched": 6
+    }
+  },
+  {
+    "scope_id": "east",
+    "inventoried": 17,
+    "denominator": null,
+    "reviewed": 0,
+    "implemented": 0,
+    "published": 0,
+    "blocked": 0,
+    "research_status": {
+      "partial": 17
+    },
+    "implementation_status": {
+      "missing": 17
+    },
+    "publication_status": {
+      "draft": 17
+    },
+    "image_status": {
+      "not_searched": 17
+    }
+  },
+  {
+    "scope_id": "north",
+    "inventoried": 14,
+    "denominator": null,
+    "reviewed": 0,
+    "implemented": 0,
+    "published": 0,
+    "blocked": 0,
+    "research_status": {
+      "partial": 14
+    },
+    "implementation_status": {
+      "missing": 14
+    },
+    "publication_status": {
+      "draft": 14
+    },
+    "image_status": {
+      "not_searched": 14
+    }
+  },
+  {
+    "scope_id": "museums",
+    "inventoried": 7,
+    "denominator": null,
+    "reviewed": 0,
+    "implemented": 0,
+    "published": 0,
+    "blocked": 0,
+    "research_status": {
+      "partial": 7
+    },
+    "implementation_status": {
+      "missing": 7
+    },
+    "publication_status": {
+      "draft": 7
+    },
+    "image_status": {
+      "not_searched": 7
+    }
+  },
+  {
+    "scope_id": "outskirts",
+    "inventoried": 9,
+    "denominator": null,
+    "reviewed": 0,
+    "implemented": 0,
+    "published": 0,
+    "blocked": 0,
+    "research_status": {
+      "partial": 9
+    },
+    "implementation_status": {
+      "missing": 9
+    },
+    "publication_status": {
+      "draft": 9
+    },
+    "image_status": {
+      "not_searched": 9
+    }
+  },
+  {
+    "scope_id": "regional",
+    "inventoried": 10,
+    "denominator": null,
+    "reviewed": 0,
+    "implemented": 0,
+    "published": 0,
+    "blocked": 0,
+    "research_status": {
+      "partial": 10
+    },
+    "implementation_status": {
+      "missing": 10
+    },
+    "publication_status": {
+      "draft": 10
+    },
+    "image_status": {
+      "not_searched": 10
+    }
+  },
+  {
+    "scope_id": "engineering",
+    "inventoried": 8,
+    "denominator": null,
+    "reviewed": 0,
+    "implemented": 0,
+    "published": 0,
+    "blocked": 0,
+    "research_status": {
+      "partial": 8
+    },
+    "implementation_status": {
+      "missing": 8
+    },
+    "publication_status": {
+      "draft": 8
+    },
+    "image_status": {
+      "not_searched": 8
+    }
+  },
+  {
+    "scope_id": "jewish_history",
+    "inventoried": 5,
+    "denominator": null,
+    "reviewed": 0,
+    "implemented": 0,
+    "published": 0,
+    "blocked": 0,
+    "research_status": {
+      "partial": 5
+    },
+    "implementation_status": {
+      "missing": 5
+    },
+    "publication_status": {
+      "draft": 5
+    },
+    "image_status": {
+      "not_searched": 5
+    }
+  },
+  {
+    "scope_id": "people",
+    "inventoried": 9,
+    "denominator": null,
+    "reviewed": 0,
+    "implemented": 0,
+    "published": 0,
+    "blocked": 0,
+    "research_status": {
+      "partial": 9
+    },
+    "implementation_status": {
+      "missing": 9
+    },
+    "publication_status": {
+      "draft": 9
+    },
+    "image_status": {
+      "not_searched": 9
+    }
+  },
+  {
+    "scope_id": "folklore",
+    "inventoried": 3,
+    "denominator": null,
+    "reviewed": 0,
+    "implemented": 0,
+    "published": 0,
+    "blocked": 0,
+    "research_status": {
+      "partial": 3
+    },
+    "implementation_status": {
+      "missing": 3
+    },
+    "publication_status": {
+      "draft": 3
+    },
+    "image_status": {
+      "not_searched": 3
+    }
+  },
+  {
+    "scope_id": "nature",
+    "inventoried": 11,
+    "denominator": null,
+    "reviewed": 0,
+    "implemented": 0,
+    "published": 0,
+    "blocked": 0,
+    "research_status": {
+      "partial": 11
+    },
+    "implementation_status": {
+      "missing": 11
+    },
+    "publication_status": {
+      "draft": 11
+    },
+    "image_status": {
+      "not_searched": 11
+    }
+  },
+  {
+    "scope_id": "practical",
+    "inventoried": 4,
+    "denominator": null,
+    "reviewed": 0,
+    "implemented": 0,
+    "published": 0,
+    "blocked": 0,
+    "research_status": {
+      "partial": 4
+    },
+    "implementation_status": {
+      "missing": 4
+    },
+    "publication_status": {
+      "draft": 4
+    },
+    "image_status": {
+      "not_searched": 4
+    }
+  },
+  {
+    "scope_id": "routes",
+    "inventoried": 7,
+    "denominator": null,
+    "reviewed": 0,
+    "implemented": 0,
+    "published": 0,
+    "blocked": 0,
+    "research_status": {
+      "partial": 7
+    },
+    "implementation_status": {
+      "missing": 7
+    },
+    "publication_status": {
+      "draft": 7
+    },
+    "image_status": {
+      "not_searched": 7
+    }
+  }
+]

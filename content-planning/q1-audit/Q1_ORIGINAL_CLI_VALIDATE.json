@@ -1,0 +1,20 @@
+{
+  "status": "valid",
+  "warnings": [],
+  "external_verification": false,
+  "links": {
+    "status": "pass",
+    "published_notes": 13,
+    "blockers": [],
+    "orphans": [
+      "90-Reference/Decision-Log.md",
+      "90-Reference/Naming-Conventions.md",
+      "90-Reference/Tag-Taxonomy.md"
+    ]
+  },
+  "registry": {
+    "managed_records": 0,
+    "external_verification": false,
+    "scope": "catalog pages, inline and reference-style remote Markdown images only"
+  }
+}

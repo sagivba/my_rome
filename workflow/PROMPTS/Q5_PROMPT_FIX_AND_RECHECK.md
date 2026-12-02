@@ -5,3 +5,5 @@ Read `AGENTS.md` in the target repository, `00-08_WORKFLOW.md`, `00_QUESTIONS.md
 Stage contract: `../STAGES/Q5_FIX_AND_RECHECK.md`.
 
 Fix open findings only, preserving unaffected content. Recheck each correction against evidence and rerun affected automated checks; widen scope for cross-cutting changes. Do not mark a finding verified without evidence. Keep material blockers draft; report unresolved IDs and reasons.
+
+יש להחיל את [מדיניות האישור החלקי](../Q1-Q5_PARTIAL_APPROVAL.md) על סבבי יחידות עצמאיות ולצרוך רק את מלאי האישורים של השערים הנדרשים לשלב.

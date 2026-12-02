@@ -9,6 +9,7 @@
 - `content-planning/research/05B_<batch-id>.md (או 05C/05D לפי סוג)`: חבילות מחקר מרכזיות, לא דפי האתר.
 - `content-planning/research/05B_<batch-id>.manifest.json (או 05C/05D לפי סוג)`: מלאי חבילה, נקודת ייחוס, תוצאות וראיות.
 - `content-planning/Q1-Q5_FINDINGS.json`: ממצאי ביקורת עם מזהה יציב ומצב.
+- קובצי Review ופלטי שער לכל סבב, לפי [מדיניות האישור החלקי](Q1-Q5_PARTIAL_APPROVAL.md).
 - `content-planning/reports/`: דוחות נגזרים, לא מקור אמת נוסף.
 - `content-planning/WORK_STATE.md` ו-`CHECKPOINTS.md`: מצב ביצוע והחלטות; לא שכפול ידני של סטטיסטיקות מלאי.
 - `assets/licenses/images.yml`: registry קיים, נשמר כמקור האמת לרישוי.

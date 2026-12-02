@@ -1,0 +1,1005 @@
+{
+  "mode": "apply",
+  "actions": [
+    {
+      "id": "PLACE-0002",
+      "action": "create_stub",
+      "path": "01-Destination/ancient/Roman-Forum-and-Palatine.md"
+    },
+    {
+      "id": "PLACE-0004",
+      "action": "create_stub",
+      "path": "01-Destination/ancient/Piazza-del-Campidoglio.md"
+    },
+    {
+      "id": "PLACE-0005",
+      "action": "create_stub",
+      "path": "01-Destination/museums/Capitoline-Museums.md"
+    },
+    {
+      "id": "PLACE-0006",
+      "action": "create_stub",
+      "path": "01-Destination/center/Piazza-Venezia.md"
+    },
+    {
+      "id": "PLACE-0007",
+      "action": "create_stub",
+      "path": "01-Destination/center/Trevi-Fountain.md"
+    },
+    {
+      "id": "PLACE-0008",
+      "action": "create_stub",
+      "path": "01-Destination/center/Piazza-di-Pietra.md"
+    },
+    {
+      "id": "PLACE-0009",
+      "action": "create_stub",
+      "path": "01-Destination/center/Pantheon.md"
+    },
+    {
+      "id": "PLACE-0010",
+      "action": "create_stub",
+      "path": "01-Destination/center/Piazza-di-Spagna.md"
+    },
+    {
+      "id": "PLACE-0011",
+      "action": "create_stub",
+      "path": "01-Destination/jewish/Turtle-Fountain.md"
+    },
+    {
+      "id": "PLACE-0012",
+      "action": "create_stub",
+      "path": "01-Destination/jewish/Theatre-of-Marcellus.md"
+    },
+    {
+      "id": "PLACE-0013",
+      "action": "create_stub",
+      "path": "01-Destination/jewish/Old-Jewish-Quarter.md"
+    },
+    {
+      "id": "PLACE-0014",
+      "action": "create_stub",
+      "path": "01-Destination/jewish/Portico-of-Octavia.md"
+    },
+    {
+      "id": "PLACE-0015",
+      "action": "create_stub",
+      "path": "01-Destination/jewish/Great-Synagogue.md"
+    },
+    {
+      "id": "PLACE-0017",
+      "action": "create_stub",
+      "path": "02-Day-Trips/ostia/Ostia-Roman-Theatre.md"
+    },
+    {
+      "id": "PLACE-0018",
+      "action": "create_stub",
+      "path": "02-Day-Trips/ostia/Castle-Julius-II-and-Borgo.md"
+    },
+    {
+      "id": "PLACE-0021",
+      "action": "create_stub",
+      "path": "01-Destination/ancient/Baths-of-Caracalla.md"
+    },
+    {
+      "id": "PLACE-0022",
+      "action": "create_stub",
+      "path": "01-Destination/ancient/Domus-Aurea.md"
+    },
+    {
+      "id": "PLACE-0023",
+      "action": "create_stub",
+      "path": "01-Destination/ancient/Basilica-of-Maxentius.md"
+    },
+    {
+      "id": "PLACE-0024",
+      "action": "create_stub",
+      "path": "01-Destination/ancient/Caracalla-Underground-Mithraeum.md"
+    },
+    {
+      "id": "PLACE-0025",
+      "action": "create_stub",
+      "path": "01-Destination/ancient/Circus-Maximus.md"
+    },
+    {
+      "id": "PLACE-0026",
+      "action": "create_stub",
+      "path": "02-Day-Trips/ostia/Roman-Ships-Museum.md"
+    },
+    {
+      "id": "PLACE-0027",
+      "action": "create_stub",
+      "path": "01-Destination/south/Emporium.md"
+    },
+    {
+      "id": "PLACE-0028",
+      "action": "create_stub",
+      "path": "01-Destination/museums/Trajans-Markets.md"
+    },
+    {
+      "id": "PLACE-0029",
+      "action": "create_stub",
+      "path": "01-Destination/center/Spanish-Steps.md"
+    },
+    {
+      "id": "PLACE-0030",
+      "action": "create_stub",
+      "path": "01-Destination/vatican/St-Peters-Basilica.md"
+    },
+    {
+      "id": "PLACE-0031",
+      "action": "create_stub",
+      "path": "01-Destination/vatican/Vatican-Museums.md"
+    },
+    {
+      "id": "PLACE-0032",
+      "action": "create_stub",
+      "path": "01-Destination/vatican/Castel-Sant-Angelo.md"
+    },
+    {
+      "id": "PLACE-0033",
+      "action": "create_stub",
+      "path": "01-Destination/center/Piazza-Navona.md"
+    },
+    {
+      "id": "PLACE-0034",
+      "action": "create_stub",
+      "path": "01-Destination/center/Stadium-of-Domitian.md"
+    },
+    {
+      "id": "PLACE-0035",
+      "action": "create_stub",
+      "path": "01-Destination/center/Fountain-of-Four-Rivers.md"
+    },
+    {
+      "id": "PLACE-0036",
+      "action": "create_stub",
+      "path": "01-Destination/center/Sant-Agnese-in-Agone.md"
+    },
+    {
+      "id": "PLACE-0037",
+      "action": "create_stub",
+      "path": "01-Destination/museums/Museo-di-Roma.md"
+    },
+    {
+      "id": "PLACE-0038",
+      "action": "create_stub",
+      "path": "01-Destination/museums/Museo-Barracco.md"
+    },
+    {
+      "id": "PLACE-0039",
+      "action": "create_stub",
+      "path": "01-Destination/center/Campo-de-Fiori.md"
+    },
+    {
+      "id": "PLACE-0040",
+      "action": "create_stub",
+      "path": "01-Destination/appia/Villa-of-Maxentius.md"
+    },
+    {
+      "id": "PLACE-0041",
+      "action": "create_stub",
+      "path": "01-Destination/appia/Park-of-the-Aqueducts.md"
+    },
+    {
+      "id": "PLACE-0042",
+      "action": "create_stub",
+      "path": "01-Destination/jewish/Jewish-Museum.md"
+    },
+    {
+      "id": "PLACE-0043",
+      "action": "create_stub",
+      "path": "01-Destination/jewish/Tiber-Island.md"
+    },
+    {
+      "id": "PLACE-0044",
+      "action": "create_stub",
+      "path": "01-Destination/north/Villa-Borghese.md"
+    },
+    {
+      "id": "PLACE-0045",
+      "action": "create_stub",
+      "path": "01-Destination/north/Borghese-Gallery.md"
+    },
+    {
+      "id": "PLACE-0046",
+      "action": "create_stub",
+      "path": "01-Destination/center/Piazza-del-Popolo.md"
+    },
+    {
+      "id": "PLACE-0047",
+      "action": "create_stub",
+      "path": "01-Destination/south/Rose-Garden.md"
+    },
+    {
+      "id": "PLACE-0048",
+      "action": "create_stub",
+      "path": "01-Destination/south/Orange-Garden.md"
+    },
+    {
+      "id": "PLACE-0049",
+      "action": "create_stub",
+      "path": "01-Destination/south/Santa-Sabina.md"
+    },
+    {
+      "id": "PLACE-0050",
+      "action": "create_stub",
+      "path": "01-Destination/south/Bonifacio-and-Alessio.md"
+    },
+    {
+      "id": "PLACE-0051",
+      "action": "create_stub",
+      "path": "01-Destination/south/Santa-Maria-del-Priorato.md"
+    },
+    {
+      "id": "PLACE-0052",
+      "action": "create_stub",
+      "path": "01-Destination/south/Pyramid-of-Cestius.md"
+    },
+    {
+      "id": "PLACE-0053",
+      "action": "create_stub",
+      "path": "01-Destination/south/Non-Catholic-Cemetery.md"
+    },
+    {
+      "id": "PLACE-0054",
+      "action": "create_stub",
+      "path": "01-Destination/south/Monte-Testaccio.md"
+    },
+    {
+      "id": "PLACE-0055",
+      "action": "create_stub",
+      "path": "01-Destination/west/Piazza-Santa-Maria-Trastevere.md"
+    },
+    {
+      "id": "PLACE-0056",
+      "action": "create_stub",
+      "path": "01-Destination/south/Centrale-Montemartini.md"
+    },
+    {
+      "id": "PLACE-0057",
+      "action": "create_stub",
+      "path": "01-Destination/east/San-Giovanni-Laterano.md"
+    },
+    {
+      "id": "PLACE-0058",
+      "action": "create_stub",
+      "path": "01-Destination/east/Piazza-San-Giovanni-Laterano.md"
+    },
+    {
+      "id": "TOPIC-0001",
+      "action": "create_stub",
+      "path": "01-Destination/engineering/Roman-Aqueducts.md"
+    },
+    {
+      "id": "TOPIC-0002",
+      "action": "create_stub",
+      "path": "01-Destination/engineering/Aqua-Claudia.md"
+    },
+    {
+      "id": "TOPIC-0003",
+      "action": "create_stub",
+      "path": "01-Destination/engineering/Anio-Novus.md"
+    },
+    {
+      "id": "TOPIC-0004",
+      "action": "create_stub",
+      "path": "01-Destination/engineering/Aqua-Marcia.md"
+    },
+    {
+      "id": "TOPIC-0005",
+      "action": "create_stub",
+      "path": "01-Destination/engineering/Acqua-Felice.md"
+    },
+    {
+      "id": "TOPIC-0006",
+      "action": "create_stub",
+      "path": "01-Destination/engineering/Industrial-Archaeology-Ostiense.md"
+    },
+    {
+      "id": "TOPIC-0007",
+      "action": "create_stub",
+      "path": "01-Destination/engineering/Renaissance-Garden-Hydraulics.md"
+    },
+    {
+      "id": "TOPIC-0008",
+      "action": "create_stub",
+      "path": "01-Destination/engineering/Roman-Amphorae-and-Waste.md"
+    },
+    {
+      "id": "TOPIC-0009",
+      "action": "create_stub",
+      "path": "01-Destination/jewish_history/Jewish-History-of-Rome.md"
+    },
+    {
+      "id": "TOPIC-0010",
+      "action": "create_stub",
+      "path": "01-Destination/jewish_history/History-of-Roman-Ghetto.md"
+    },
+    {
+      "id": "TOPIC-0011",
+      "action": "create_stub",
+      "path": "01-Destination/jewish_history/Jewish-Art-and-Heritage.md"
+    },
+    {
+      "id": "PERSON-0001",
+      "action": "create_stub",
+      "path": "70-People/people/Hadrian.md"
+    },
+    {
+      "id": "PERSON-0002",
+      "action": "create_stub",
+      "path": "70-People/people/Maxentius.md"
+    },
+    {
+      "id": "PERSON-0003",
+      "action": "create_stub",
+      "path": "70-People/people/Bernini.md"
+    },
+    {
+      "id": "PERSON-0004",
+      "action": "create_stub",
+      "path": "70-People/people/Pirro-Ligorio.md"
+    },
+    {
+      "id": "PERSON-0005",
+      "action": "create_stub",
+      "path": "70-People/people/Ippolito-II-dEste.md"
+    },
+    {
+      "id": "TOPIC-0012",
+      "action": "create_stub",
+      "path": "01-Destination/folklore/Vesta-and-Sacred-Hearth.md"
+    },
+    {
+      "id": "TOPIC-0013",
+      "action": "create_stub",
+      "path": "01-Destination/folklore/Romulus-and-Remus.md"
+    },
+    {
+      "id": "TOPIC-0014",
+      "action": "create_stub",
+      "path": "01-Destination/folklore/Hercules-Victor-Cult.md"
+    },
+    {
+      "id": "NATURE-0001",
+      "action": "create_stub",
+      "path": "60-Nature/nature/Psittacula-krameri.md"
+    },
+    {
+      "id": "NATURE-0002",
+      "action": "create_stub",
+      "path": "60-Nature/nature/Myiopsitta-monachus.md"
+    },
+    {
+      "id": "NATURE-0003",
+      "action": "create_stub",
+      "path": "60-Nature/nature/Vulpes-vulpes.md"
+    },
+    {
+      "id": "NATURE-0004",
+      "action": "create_stub",
+      "path": "60-Nature/nature/Ardea-cinerea.md"
+    },
+    {
+      "id": "NATURE-0005",
+      "action": "create_stub",
+      "path": "60-Nature/nature/Milvus-migrans.md"
+    },
+    {
+      "id": "NATURE-0006",
+      "action": "create_stub",
+      "path": "60-Nature/nature/Quercus-ilex.md"
+    },
+    {
+      "id": "NATURE-0007",
+      "action": "create_stub",
+      "path": "60-Nature/nature/Quercus-suber.md"
+    },
+    {
+      "id": "NATURE-0008",
+      "action": "create_stub",
+      "path": "60-Nature/nature/Pistacia-lentiscus.md"
+    },
+    {
+      "id": "NATURE-0009",
+      "action": "create_stub",
+      "path": "60-Nature/nature/Pistacia-terebinthus.md"
+    },
+    {
+      "id": "TOPIC-0015",
+      "action": "create_stub",
+      "path": "01-Destination/nature/Appian-Way-Geology.md"
+    },
+    {
+      "id": "TOPIC-0016",
+      "action": "create_stub",
+      "path": "01-Destination/nature/Appia-Habitats.md"
+    },
+    {
+      "id": "TOPIC-0017",
+      "action": "create_stub",
+      "path": "01-Destination/practical/Kosher-Restaurants.md"
+    },
+    {
+      "id": "TOPIC-0018",
+      "action": "create_stub",
+      "path": "01-Destination/practical/Kosher-Food-and-Services.md"
+    },
+    {
+      "id": "TOPIC-0019",
+      "action": "create_stub",
+      "path": "01-Destination/practical/Public-Transport.md"
+    },
+    {
+      "id": "TOPIC-0020",
+      "action": "create_stub",
+      "path": "01-Destination/practical/Tickets-and-Validation.md"
+    },
+    {
+      "id": "DAYTRIP-0001",
+      "action": "create_stub",
+      "path": "02-Day-Trips/regional/Tivoli-and-Villas.md"
+    },
+    {
+      "id": "DAYTRIP-0002",
+      "action": "create_stub",
+      "path": "02-Day-Trips/regional/Cerveteri.md"
+    },
+    {
+      "id": "DAYTRIP-0003",
+      "action": "create_stub",
+      "path": "02-Day-Trips/regional/Tarquinia.md"
+    },
+    {
+      "id": "ROUTE-0001",
+      "action": "create_stub",
+      "path": "80-Routes/routes/Forte-Bravetta.md"
+    },
+    {
+      "id": "ROUTE-0002",
+      "action": "create_stub",
+      "path": "80-Routes/routes/Esquilino-Heritage.md"
+    },
+    {
+      "id": "ROUTE-0003",
+      "action": "create_stub",
+      "path": "80-Routes/routes/Almone-Caffarella.md"
+    },
+    {
+      "id": "ROUTE-0004",
+      "action": "create_stub",
+      "path": "80-Routes/routes/Tor-Fiscale-Acquedotti.md"
+    },
+    {
+      "id": "ROUTE-0005",
+      "action": "create_stub",
+      "path": "80-Routes/routes/Tor-Marancia.md"
+    },
+    {
+      "id": "ROUTE-0006",
+      "action": "create_stub",
+      "path": "80-Routes/routes/Osa-Gabii.md"
+    },
+    {
+      "id": "ROUTE-0007",
+      "action": "create_stub",
+      "path": "80-Routes/routes/San-Vittorino-Gabii.md"
+    },
+    {
+      "id": "PLACE-1054",
+      "action": "create_stub",
+      "path": "02-Day-Trips/regional/Villa-Adriana.md"
+    },
+    {
+      "id": "PLACE-1055",
+      "action": "create_stub",
+      "path": "02-Day-Trips/regional/Villa-dEste.md"
+    },
+    {
+      "id": "PLACE-1060",
+      "action": "create_stub",
+      "path": "02-Day-Trips/regional/Banditaccia.md"
+    },
+    {
+      "id": "PLACE-1061",
+      "action": "create_stub",
+      "path": "02-Day-Trips/regional/Monterozzi.md"
+    },
+    {
+      "id": "PLACE-0059",
+      "action": "create_stub",
+      "path": "01-Destination/jewish/Sant-Angelo-in-Pescheria.md"
+    },
+    {
+      "id": "PLACE-0060",
+      "action": "create_stub",
+      "path": "02-Day-Trips/ostia/Ostia-Synagogue.md"
+    },
+    {
+      "id": "TOPIC-0021",
+      "action": "create_stub",
+      "path": "01-Destination/jewish_history/Jewish-Rome-Middle-Ages.md"
+    },
+    {
+      "id": "PERSON-0006",
+      "action": "create_stub",
+      "path": "70-People/people/Benjamin-of-Tudela.md"
+    },
+    {
+      "id": "PERSON-0007",
+      "action": "create_stub",
+      "path": "70-People/people/Abraham-Abulafia.md"
+    },
+    {
+      "id": "TOPIC-0022",
+      "action": "create_stub",
+      "path": "01-Destination/jewish_history/Roman-Jews-1943.md"
+    },
+    {
+      "id": "PERSON-0008",
+      "action": "create_stub",
+      "path": "70-People/people/Caravaggio.md"
+    },
+    {
+      "id": "PERSON-0009",
+      "action": "create_stub",
+      "path": "70-People/people/Raphael.md"
+    },
+    {
+      "id": "PLACE-1002",
+      "action": "create_stub",
+      "path": "01-Destination/appia/Tomb-of-the-Scipios.md"
+    },
+    {
+      "id": "PLACE-1003",
+      "action": "create_stub",
+      "path": "01-Destination/outskirts/Settecamini.md"
+    },
+    {
+      "id": "PLACE-1004",
+      "action": "create_stub",
+      "path": "01-Destination/ancient/Sant-Omobono.md"
+    },
+    {
+      "id": "PLACE-1006",
+      "action": "create_stub",
+      "path": "01-Destination/appia/Bastione-Ardeatino.md"
+    },
+    {
+      "id": "PLACE-1007",
+      "action": "create_stub",
+      "path": "01-Destination/ancient/Knights-of-Rhodes.md"
+    },
+    {
+      "id": "PLACE-1008",
+      "action": "create_stub",
+      "path": "01-Destination/appia/Casina-Bessarione.md"
+    },
+    {
+      "id": "PLACE-1009",
+      "action": "create_stub",
+      "path": "01-Destination/appia/Pomponius-Hylas.md"
+    },
+    {
+      "id": "PLACE-1010",
+      "action": "create_stub",
+      "path": "01-Destination/west/Fontana-Acqua-Paola.md"
+    },
+    {
+      "id": "PLACE-1011",
+      "action": "create_stub",
+      "path": "01-Destination/ancient/Insula-Ara-Coeli.md"
+    },
+    {
+      "id": "PLACE-1012",
+      "action": "create_stub",
+      "path": "01-Destination/center/Insula-San-Paolo-Regola.md"
+    },
+    {
+      "id": "PLACE-1013",
+      "action": "create_stub",
+      "path": "01-Destination/north/Via-Livenza-Hypogeum.md"
+    },
+    {
+      "id": "PLACE-1014",
+      "action": "create_stub",
+      "path": "01-Destination/ancient/Ludus-Magnus.md"
+    },
+    {
+      "id": "PLACE-1015",
+      "action": "create_stub",
+      "path": "01-Destination/east/Monte-del-Grano.md"
+    },
+    {
+      "id": "PLACE-1016",
+      "action": "create_stub",
+      "path": "01-Destination/west/Garibaldi-Ossuary.md"
+    },
+    {
+      "id": "PLACE-1017",
+      "action": "create_stub",
+      "path": "01-Destination/ancient/Circus-Maximus-Mithraeum.md"
+    },
+    {
+      "id": "PLACE-1019",
+      "action": "create_stub",
+      "path": "01-Destination/east/Walls-Viale-Pretoriano.md"
+    },
+    {
+      "id": "PLACE-1001",
+      "action": "create_stub",
+      "path": "01-Destination/ancient/Aqua-Virgo-Segment.md"
+    },
+    {
+      "id": "PLACE-1005",
+      "action": "create_stub",
+      "path": "01-Destination/east/Auditorium-of-Maecenas.md"
+    },
+    {
+      "id": "PLACE-1018",
+      "action": "create_stub",
+      "path": "01-Destination/north/Walls-Via-Campania.md"
+    },
+    {
+      "id": "PLACE-1020",
+      "action": "create_stub",
+      "path": "01-Destination/center/Teatro-Argentina-Museum.md"
+    },
+    {
+      "id": "PLACE-1021",
+      "action": "create_stub",
+      "path": "01-Destination/south/San-Paolo-Necropolis.md"
+    },
+    {
+      "id": "PLACE-1022",
+      "action": "create_stub",
+      "path": "01-Destination/ancient/Annibaldi-Nymphaeum.md"
+    },
+    {
+      "id": "PLACE-1023",
+      "action": "create_stub",
+      "path": "01-Destination/east/Porta-Asinaria.md"
+    },
+    {
+      "id": "PLACE-1024",
+      "action": "create_stub",
+      "path": "01-Destination/east/Via-Statilia-Tombs.md"
+    },
+    {
+      "id": "PLACE-1025",
+      "action": "create_stub",
+      "path": "01-Destination/east/Trofei-di-Mario.md"
+    },
+    {
+      "id": "PLACE-1026",
+      "action": "create_stub",
+      "path": "01-Destination/east/Porta-Magica.md"
+    },
+    {
+      "id": "PLACE-1027",
+      "action": "create_stub",
+      "path": "02-Day-Trips/ostia/Villa-di-Plinio.md"
+    },
+    {
+      "id": "PLACE-1028",
+      "action": "create_stub",
+      "path": "01-Destination/museums/Ara-Pacis.md"
+    },
+    {
+      "id": "PLACE-1029",
+      "action": "create_stub",
+      "path": "01-Destination/south/Museo-Civilta-Romana.md"
+    },
+    {
+      "id": "PLACE-1030",
+      "action": "create_stub",
+      "path": "01-Destination/appia/Museo-delle-Mura.md"
+    },
+    {
+      "id": "PLACE-1031",
+      "action": "create_stub",
+      "path": "01-Destination/outskirts/Casal-de-Pazzi.md"
+    },
+    {
+      "id": "PLACE-1032",
+      "action": "create_stub",
+      "path": "01-Destination/west/Roman-Republic-Museum.md"
+    },
+    {
+      "id": "PLACE-1033",
+      "action": "create_stub",
+      "path": "01-Destination/museums/Museo-Napoleonico.md"
+    },
+    {
+      "id": "PLACE-1034",
+      "action": "create_stub",
+      "path": "01-Destination/museums/Galleria-Arte-Moderna.md"
+    },
+    {
+      "id": "PLACE-1035",
+      "action": "create_stub",
+      "path": "01-Destination/north/Pietro-Canonica.md"
+    },
+    {
+      "id": "PLACE-1036",
+      "action": "create_stub",
+      "path": "01-Destination/west/Museo-di-Roma-Trastevere.md"
+    },
+    {
+      "id": "PLACE-1037",
+      "action": "create_stub",
+      "path": "01-Destination/north/Villa-Torlonia-Museums.md"
+    },
+    {
+      "id": "PLACE-1038",
+      "action": "create_stub",
+      "path": "01-Destination/north/Alberto-Moravia-Museum.md"
+    },
+    {
+      "id": "PLACE-1039",
+      "action": "create_stub",
+      "path": "01-Destination/north/Carlo-Bilotti.md"
+    },
+    {
+      "id": "PLACE-1040",
+      "action": "create_stub",
+      "path": "01-Destination/south/Planetario.md"
+    },
+    {
+      "id": "PLACE-1041",
+      "action": "create_stub",
+      "path": "01-Destination/north/Museo-Zoologia.md"
+    },
+    {
+      "id": "PLACE-1112",
+      "action": "create_stub",
+      "path": "01-Destination/center/Piazza-Farnese.md"
+    },
+    {
+      "id": "PLACE-1113",
+      "action": "create_stub",
+      "path": "01-Destination/center/San-Luigi-dei-Francesi.md"
+    },
+    {
+      "id": "PLACE-1114",
+      "action": "create_stub",
+      "path": "01-Destination/north/Via-Vittorio-Veneto.md"
+    },
+    {
+      "id": "PLACE-1115",
+      "action": "create_stub",
+      "path": "01-Destination/north/Santa-Maria-della-Vittoria.md"
+    },
+    {
+      "id": "PLACE-1116",
+      "action": "create_stub",
+      "path": "01-Destination/east/Piazza-della-Repubblica.md"
+    },
+    {
+      "id": "PLACE-1117",
+      "action": "create_stub",
+      "path": "01-Destination/vatican/Palazzo-di-Giustizia.md"
+    },
+    {
+      "id": "PLACE-1087",
+      "action": "create_stub",
+      "path": "01-Destination/east/Rione-I-Monti.md"
+    },
+    {
+      "id": "PLACE-1088",
+      "action": "create_stub",
+      "path": "01-Destination/center/Rione-II-Trevi.md"
+    },
+    {
+      "id": "PLACE-1090",
+      "action": "create_stub",
+      "path": "01-Destination/center/Rione-IV-Campo-Marzio.md"
+    },
+    {
+      "id": "PLACE-1092",
+      "action": "create_stub",
+      "path": "01-Destination/center/Rione-VI-Parione.md"
+    },
+    {
+      "id": "PLACE-1093",
+      "action": "create_stub",
+      "path": "01-Destination/center/Rione-VII-Regola.md"
+    },
+    {
+      "id": "PLACE-1094",
+      "action": "create_stub",
+      "path": "01-Destination/center/Rione-VIII-Sant-Eustachio.md"
+    },
+    {
+      "id": "PLACE-1095",
+      "action": "create_stub",
+      "path": "01-Destination/center/Rione-IX-Pigna.md"
+    },
+    {
+      "id": "PLACE-1096",
+      "action": "create_stub",
+      "path": "01-Destination/ancient/Rione-X-Campitelli.md"
+    },
+    {
+      "id": "PLACE-1097",
+      "action": "create_stub",
+      "path": "01-Destination/jewish/Rione-XI-Sant-Angelo.md"
+    },
+    {
+      "id": "PLACE-1098",
+      "action": "create_stub",
+      "path": "01-Destination/south/Rione-XII-Ripa.md"
+    },
+    {
+      "id": "PLACE-1099",
+      "action": "create_stub",
+      "path": "01-Destination/west/Rione-XIII-Trastevere.md"
+    },
+    {
+      "id": "PLACE-1100",
+      "action": "create_stub",
+      "path": "01-Destination/vatican/Rione-XIV-Borgo.md"
+    },
+    {
+      "id": "PLACE-1101",
+      "action": "create_stub",
+      "path": "01-Destination/east/Rione-XV-Esquilino.md"
+    },
+    {
+      "id": "PLACE-1102",
+      "action": "create_stub",
+      "path": "01-Destination/north/Rione-XVI-Ludovisi.md"
+    },
+    {
+      "id": "PLACE-1103",
+      "action": "create_stub",
+      "path": "01-Destination/north/Rione-XVII-Sallustiano.md"
+    },
+    {
+      "id": "PLACE-1104",
+      "action": "create_stub",
+      "path": "01-Destination/east/Rione-XVIII-Castro-Pretorio.md"
+    },
+    {
+      "id": "PLACE-1105",
+      "action": "create_stub",
+      "path": "01-Destination/ancient/Rione-XIX-Celio.md"
+    },
+    {
+      "id": "PLACE-1106",
+      "action": "create_stub",
+      "path": "01-Destination/south/Rione-XX-Testaccio.md"
+    },
+    {
+      "id": "PLACE-1107",
+      "action": "create_stub",
+      "path": "01-Destination/south/Rione-XXI-San-Saba.md"
+    },
+    {
+      "id": "PLACE-1108",
+      "action": "create_stub",
+      "path": "01-Destination/vatican/Rione-XXII-Prati.md"
+    },
+    {
+      "id": "PLACE-1089",
+      "action": "create_stub",
+      "path": "01-Destination/center/Rione-III-Colonna.md"
+    },
+    {
+      "id": "PLACE-1091",
+      "action": "create_stub",
+      "path": "01-Destination/center/Rione-V-Ponte.md"
+    },
+    {
+      "id": "PLACE-1042",
+      "action": "create_stub",
+      "path": "01-Destination/outskirts/Malborghetto.md"
+    },
+    {
+      "id": "PLACE-1043",
+      "action": "create_stub",
+      "path": "01-Destination/east/Porta-Maggiore-Basilica.md"
+    },
+    {
+      "id": "PLACE-1045",
+      "action": "create_stub",
+      "path": "01-Destination/north/Anna-Perenna.md"
+    },
+    {
+      "id": "PLACE-1046",
+      "action": "create_stub",
+      "path": "01-Destination/outskirts/Ipogeo-degli-Ottavi.md"
+    },
+    {
+      "id": "PLACE-1047",
+      "action": "create_stub",
+      "path": "01-Destination/outskirts/La-Celsa.md"
+    },
+    {
+      "id": "PLACE-1048",
+      "action": "create_stub",
+      "path": "01-Destination/east/Mausoleum-of-Helena.md"
+    },
+    {
+      "id": "PLACE-1052",
+      "action": "create_stub",
+      "path": "01-Destination/outskirts/Villa-Cimitero-Flaminio.md"
+    },
+    {
+      "id": "PLACE-1053",
+      "action": "create_stub",
+      "path": "01-Destination/outskirts/Villa-di-Livia.md"
+    },
+    {
+      "id": "PLACE-1050",
+      "action": "create_stub",
+      "path": "01-Destination/outskirts/Crustumerium.md"
+    },
+    {
+      "id": "PLACE-1051",
+      "action": "create_stub",
+      "path": "01-Destination/outskirts/Gabii.md"
+    },
+    {
+      "id": "PLACE-1064",
+      "action": "create_stub",
+      "path": "01-Destination/east/Acquario-Romano.md"
+    },
+    {
+      "id": "PLACE-1084",
+      "action": "create_stub",
+      "path": "01-Destination/appia/Villa-dei-Quintili.md"
+    },
+    {
+      "id": "PLACE-1081",
+      "action": "create_stub",
+      "path": "01-Destination/appia/Villa-dei-Sette-Bassi.md"
+    },
+    {
+      "id": "PLACE-1069",
+      "action": "create_stub",
+      "path": "01-Destination/south/Tor-Marancia.md"
+    },
+    {
+      "id": "PLACE-1086",
+      "action": "create_stub",
+      "path": "01-Destination/appia/Appia-Regional-Park.md"
+    },
+    {
+      "id": "PLACE-1066",
+      "action": "create_stub",
+      "path": "01-Destination/appia/Caffarella.md"
+    },
+    {
+      "id": "PLACE-1063",
+      "action": "create_stub",
+      "path": "01-Destination/east/Santa-Croce-Gerusalemme.md"
+    },
+    {
+      "id": "PLACE-1110",
+      "action": "create_stub",
+      "path": "01-Destination/jewish/San-Gregorio-Divina-Pieta.md"
+    },
+    {
+      "id": "PLACE-1057",
+      "action": "create_stub",
+      "path": "02-Day-Trips/regional/Tivoli-Temple-of-Vesta.md"
+    },
+    {
+      "id": "PLACE-1059",
+      "action": "create_stub",
+      "path": "02-Day-Trips/regional/Hercules-Victor-Sanctuary.md"
+    },
+    {
+      "id": "PLACE-1080",
+      "action": "create_stub",
+      "path": "01-Destination/appia/Villa-delle-Vignacce.md"
+    },
+    {
+      "id": "PLACE-1067",
+      "action": "create_stub",
+      "path": "01-Destination/appia/Tor-Fiscale.md"
+    }
+  ]
+}

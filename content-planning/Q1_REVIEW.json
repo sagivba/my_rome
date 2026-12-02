@@ -1,0 +1,1255 @@
+{
+  "schema_version": 1,
+  "stage": "Q1",
+  "scope_ids": [
+    "DAYTRIP-0001",
+    "DAYTRIP-0002",
+    "DAYTRIP-0003",
+    "DAYTRIP-0004",
+    "NATURE-0001",
+    "NATURE-0002",
+    "NATURE-0003",
+    "NATURE-0004",
+    "NATURE-0005",
+    "NATURE-0006",
+    "NATURE-0007",
+    "NATURE-0008",
+    "NATURE-0009",
+    "PERSON-0001",
+    "PERSON-0002",
+    "PERSON-0003",
+    "PERSON-0004",
+    "PERSON-0005",
+    "PERSON-0006",
+    "PERSON-0007",
+    "PERSON-0008",
+    "PERSON-0009",
+    "PLACE-0001",
+    "PLACE-0002",
+    "PLACE-0003",
+    "PLACE-0004",
+    "PLACE-0005",
+    "PLACE-0006",
+    "PLACE-0007",
+    "PLACE-0008",
+    "PLACE-0009",
+    "PLACE-0010",
+    "PLACE-0011",
+    "PLACE-0012",
+    "PLACE-0013",
+    "PLACE-0014",
+    "PLACE-0015",
+    "PLACE-0016",
+    "PLACE-0017",
+    "PLACE-0018",
+    "PLACE-0019",
+    "PLACE-0020",
+    "PLACE-0021",
+    "PLACE-0022",
+    "PLACE-0023",
+    "PLACE-0024",
+    "PLACE-0025",
+    "PLACE-0026",
+    "PLACE-0027",
+    "PLACE-0028",
+    "PLACE-0029",
+    "PLACE-0030",
+    "PLACE-0031",
+    "PLACE-0032",
+    "PLACE-0033",
+    "PLACE-0034",
+    "PLACE-0035",
+    "PLACE-0036",
+    "PLACE-0037",
+    "PLACE-0038",
+    "PLACE-0039",
+    "PLACE-0040",
+    "PLACE-0041",
+    "PLACE-0042",
+    "PLACE-0043",
+    "PLACE-0044",
+    "PLACE-0045",
+    "PLACE-0046",
+    "PLACE-0047",
+    "PLACE-0048",
+    "PLACE-0049",
+    "PLACE-0050",
+    "PLACE-0051",
+    "PLACE-0052",
+    "PLACE-0053",
+    "PLACE-0054",
+    "PLACE-0055",
+    "PLACE-0056",
+    "PLACE-0057",
+    "PLACE-0058",
+    "PLACE-0059",
+    "PLACE-0060",
+    "PLACE-1001",
+    "PLACE-1002",
+    "PLACE-1003",
+    "PLACE-1004",
+    "PLACE-1005",
+    "PLACE-1006",
+    "PLACE-1007",
+    "PLACE-1008",
+    "PLACE-1009",
+    "PLACE-1010",
+    "PLACE-1011",
+    "PLACE-1012",
+    "PLACE-1013",
+    "PLACE-1014",
+    "PLACE-1015",
+    "PLACE-1016",
+    "PLACE-1017",
+    "PLACE-1018",
+    "PLACE-1019",
+    "PLACE-1020",
+    "PLACE-1021",
+    "PLACE-1022",
+    "PLACE-1023",
+    "PLACE-1024",
+    "PLACE-1025",
+    "PLACE-1026",
+    "PLACE-1027",
+    "PLACE-1028",
+    "PLACE-1029",
+    "PLACE-1030",
+    "PLACE-1031",
+    "PLACE-1032",
+    "PLACE-1033",
+    "PLACE-1034",
+    "PLACE-1035",
+    "PLACE-1036",
+    "PLACE-1037",
+    "PLACE-1038",
+    "PLACE-1039",
+    "PLACE-1040",
+    "PLACE-1041",
+    "PLACE-1042",
+    "PLACE-1043",
+    "PLACE-1045",
+    "PLACE-1046",
+    "PLACE-1047",
+    "PLACE-1048",
+    "PLACE-1050",
+    "PLACE-1051",
+    "PLACE-1052",
+    "PLACE-1053",
+    "PLACE-1054",
+    "PLACE-1055",
+    "PLACE-1057",
+    "PLACE-1059",
+    "PLACE-1060",
+    "PLACE-1061",
+    "PLACE-1063",
+    "PLACE-1064",
+    "PLACE-1066",
+    "PLACE-1067",
+    "PLACE-1069",
+    "PLACE-1080",
+    "PLACE-1081",
+    "PLACE-1083",
+    "PLACE-1084",
+    "PLACE-1086",
+    "PLACE-1087",
+    "PLACE-1088",
+    "PLACE-1089",
+    "PLACE-1090",
+    "PLACE-1091",
+    "PLACE-1092",
+    "PLACE-1093",
+    "PLACE-1094",
+    "PLACE-1095",
+    "PLACE-1096",
+    "PLACE-1097",
+    "PLACE-1098",
+    "PLACE-1099",
+    "PLACE-1100",
+    "PLACE-1101",
+    "PLACE-1102",
+    "PLACE-1103",
+    "PLACE-1104",
+    "PLACE-1105",
+    "PLACE-1106",
+    "PLACE-1107",
+    "PLACE-1108",
+    "PLACE-1110",
+    "PLACE-1112",
+    "PLACE-1113",
+    "PLACE-1114",
+    "PLACE-1115",
+    "PLACE-1116",
+    "PLACE-1117",
+    "ROUTE-0001",
+    "ROUTE-0002",
+    "ROUTE-0003",
+    "ROUTE-0004",
+    "ROUTE-0005",
+    "ROUTE-0006",
+    "ROUTE-0007",
+    "TOPIC-0001",
+    "TOPIC-0002",
+    "TOPIC-0003",
+    "TOPIC-0004",
+    "TOPIC-0005",
+    "TOPIC-0006",
+    "TOPIC-0007",
+    "TOPIC-0008",
+    "TOPIC-0009",
+    "TOPIC-0010",
+    "TOPIC-0011",
+    "TOPIC-0012",
+    "TOPIC-0013",
+    "TOPIC-0014",
+    "TOPIC-0015",
+    "TOPIC-0016",
+    "TOPIC-0017",
+    "TOPIC-0018",
+    "TOPIC-0019",
+    "TOPIC-0020",
+    "TOPIC-0021",
+    "TOPIC-0022"
+  ],
+  "results": [
+    {
+      "entry_id": "DAYTRIP-0001",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under DAYTRIP-0001; catalog source records SRC-0092"
+    },
+    {
+      "entry_id": "DAYTRIP-0002",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under DAYTRIP-0002; catalog source records SRC-0093"
+    },
+    {
+      "entry_id": "DAYTRIP-0003",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under DAYTRIP-0003; catalog source records SRC-0094"
+    },
+    {
+      "entry_id": "DAYTRIP-0004",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under DAYTRIP-0004; catalog source records SRC-0095",
+      "depends_on": [
+        "PLACE-0020"
+      ]
+    },
+    {
+      "entry_id": "NATURE-0001",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under NATURE-0001; catalog source records SRC-0080"
+    },
+    {
+      "entry_id": "NATURE-0002",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under NATURE-0002; catalog source records SRC-0081"
+    },
+    {
+      "entry_id": "NATURE-0003",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under NATURE-0003; catalog source records SRC-0082"
+    },
+    {
+      "entry_id": "NATURE-0004",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under NATURE-0004; catalog source records SRC-0083"
+    },
+    {
+      "entry_id": "NATURE-0005",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under NATURE-0005; catalog source records SRC-0083"
+    },
+    {
+      "entry_id": "NATURE-0006",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under NATURE-0006; catalog source records SRC-0084"
+    },
+    {
+      "entry_id": "NATURE-0007",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under NATURE-0007; catalog source records SRC-0084"
+    },
+    {
+      "entry_id": "NATURE-0008",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under NATURE-0008; catalog source records SRC-0085"
+    },
+    {
+      "entry_id": "NATURE-0009",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under NATURE-0009; catalog source records SRC-0085"
+    },
+    {
+      "entry_id": "PERSON-0001",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PERSON-0001; catalog source records SRC-0072"
+    },
+    {
+      "entry_id": "PERSON-0002",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PERSON-0002; catalog source records SRC-0073"
+    },
+    {
+      "entry_id": "PERSON-0003",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PERSON-0003; catalog source records SRC-0074"
+    },
+    {
+      "entry_id": "PERSON-0004",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PERSON-0004; catalog source records SRC-0075"
+    },
+    {
+      "entry_id": "PERSON-0005",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PERSON-0005; catalog source records SRC-0076"
+    },
+    {
+      "entry_id": "PERSON-0006",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PERSON-0006; catalog source records SRC-0115"
+    },
+    {
+      "entry_id": "PERSON-0007",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PERSON-0007; catalog source records SRC-0116"
+    },
+    {
+      "entry_id": "PERSON-0008",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PERSON-0008; catalog source records SRC-0118"
+    },
+    {
+      "entry_id": "PERSON-0009",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PERSON-0009; catalog source records SRC-0119"
+    },
+    {
+      "entry_id": "PLACE-0001",
+      "status": "needs_review",
+      "evidence": "Q1-0022: Independent point only approximate. Exact recorded map pin not confirmed. 04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0001; catalog source records SRC-0001, Q1SRC-305, Q1SRC-306; 04_VERIFIED_PLACE_POINTS under PLACE-0001 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0002",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0002; catalog source records SRC-0002, Q1SRC-307, Q1SRC-308; 04_VERIFIED_PLACE_POINTS under PLACE-0002 (publisher reference only); corroborated in Q1_EVIDENCE: Q1-0023"
+    },
+    {
+      "entry_id": "PLACE-0003",
+      "status": "needs_review",
+      "evidence": "Q1-0024: Independent coordinate check for the Imperial Fora ensemble still missing. 04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0003; catalog source records SRC-0003, Q1SRC-309, Q1SRC-310; 04_VERIFIED_PLACE_POINTS under PLACE-0003 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0004",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0004; catalog source records SRC-0004; 04_VERIFIED_PLACE_POINTS under PLACE-0004 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0005",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0005; catalog source records SRC-0005; 04_VERIFIED_PLACE_POINTS under PLACE-0005 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0006",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0006; catalog source records SRC-0006; 04_VERIFIED_PLACE_POINTS under PLACE-0006 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0007",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0007; catalog source records SRC-0007; 04_VERIFIED_PLACE_POINTS under PLACE-0007 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0008",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0008; catalog source records SRC-0008; 04_VERIFIED_PLACE_POINTS under PLACE-0008 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0009",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0009; catalog source records SRC-0009; 04_VERIFIED_PLACE_POINTS under PLACE-0009 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0010",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0010; catalog source records SRC-0010; 04_VERIFIED_PLACE_POINTS under PLACE-0010 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0011",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0011; catalog source records SRC-0011; 04_VERIFIED_PLACE_POINTS under PLACE-0011 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0012",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0012; catalog source records SRC-0012; 04_VERIFIED_PLACE_POINTS under PLACE-0012 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0013",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0013; catalog source records SRC-0013; 04_VERIFIED_PLACE_POINTS under PLACE-0013 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0014",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0014; catalog source records SRC-0014; 04_VERIFIED_PLACE_POINTS under PLACE-0014 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0015",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0015; catalog source records SRC-0015; 04_VERIFIED_PLACE_POINTS under PLACE-0015 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0016",
+      "status": "needs_review",
+      "evidence": "Q1-0025: Bridge coordinates disagree. Recorded municipal pin does not resolve the competing point. 04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0016; catalog source records SRC-0016, Q1SRC-314; 04_VERIFIED_PLACE_POINTS under PLACE-0016 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0017",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0017; catalog source records SRC-0017, SRC-0018, SRC-0019; 04_VERIFIED_PLACE_POINTS under PLACE-0017 (publisher reference only); corroborated in Q1_EVIDENCE: Q1-0030"
+    },
+    {
+      "entry_id": "PLACE-0018",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0018; catalog source records SRC-0020; 04_VERIFIED_PLACE_POINTS under PLACE-0018 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0019",
+      "status": "needs_review",
+      "evidence": "Q1-0026: Municipal and operator entrance addresses differ. Direct operator evidence incomplete. 04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0019; catalog source records SRC-0021; 04_VERIFIED_PLACE_POINTS under PLACE-0019 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0020",
+      "status": "needs_review",
+      "evidence": "Q1-0027: Municipal pin and address supported. Direct operator evidence incomplete. 04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0020; catalog source records SRC-0022; 04_VERIFIED_PLACE_POINTS under PLACE-0020 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0021",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0021; catalog source records SRC-0023; 04_VERIFIED_PLACE_POINTS under PLACE-0021 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0022",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0022; catalog source records SRC-0024; 04_VERIFIED_PLACE_POINTS under PLACE-0022 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0023",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0023; catalog source records SRC-0025; 04_VERIFIED_PLACE_POINTS under PLACE-0023 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0024",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0024; catalog source records SRC-0026; 04_VERIFIED_PLACE_POINTS under PLACE-0024 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0025",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0025; catalog source records SRC-0027; 04_VERIFIED_PLACE_POINTS under PLACE-0025 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0026",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0026; catalog source records SRC-0028; 04_VERIFIED_PLACE_POINTS under PLACE-0026 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0027",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0027; catalog source records SRC-0029; 04_VERIFIED_PLACE_POINTS under PLACE-0027 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0028",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0028; catalog source records SRC-0030; 04_VERIFIED_PLACE_POINTS under PLACE-0028 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0029",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0029; catalog source records SRC-0031; 04_VERIFIED_PLACE_POINTS under PLACE-0029 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0030",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0030; catalog source records SRC-0032; 04_VERIFIED_PLACE_POINTS under PLACE-0030 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0031",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0031; catalog source records SRC-0033; 04_VERIFIED_PLACE_POINTS under PLACE-0031 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0032",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0032; catalog source records SRC-0034; 04_VERIFIED_PLACE_POINTS under PLACE-0032 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0033",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0033; catalog source records SRC-0035; 04_VERIFIED_PLACE_POINTS under PLACE-0033 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0034",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0034; catalog source records SRC-0036; 04_VERIFIED_PLACE_POINTS under PLACE-0034 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0035",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0035; catalog source records SRC-0037; 04_VERIFIED_PLACE_POINTS under PLACE-0035 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0036",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0036; catalog source records SRC-0038; 04_VERIFIED_PLACE_POINTS under PLACE-0036 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0037",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0037; catalog source records SRC-0039; 04_VERIFIED_PLACE_POINTS under PLACE-0037 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0038",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0038; catalog source records SRC-0040; 04_VERIFIED_PLACE_POINTS under PLACE-0038 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0039",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0039; catalog source records SRC-0041; 04_VERIFIED_PLACE_POINTS under PLACE-0039 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0040",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0040; catalog source records SRC-0042; 04_VERIFIED_PLACE_POINTS under PLACE-0040 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0041",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0041; catalog source records SRC-0043; 04_VERIFIED_PLACE_POINTS under PLACE-0041 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0042",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0042; catalog source records SRC-0044; 04_VERIFIED_PLACE_POINTS under PLACE-0042 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0043",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0043; catalog source records SRC-0045; 04_VERIFIED_PLACE_POINTS under PLACE-0043 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0044",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0044; catalog source records SRC-0046; 04_VERIFIED_PLACE_POINTS under PLACE-0044 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0045",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0045; catalog source records SRC-0047; 04_VERIFIED_PLACE_POINTS under PLACE-0045 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0046",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0046; catalog source records SRC-0048; 04_VERIFIED_PLACE_POINTS under PLACE-0046 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0047",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0047; catalog source records SRC-0049; 04_VERIFIED_PLACE_POINTS under PLACE-0047 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0048",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0048; catalog source records SRC-0050; 04_VERIFIED_PLACE_POINTS under PLACE-0048 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0049",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0049; catalog source records SRC-0051; 04_VERIFIED_PLACE_POINTS under PLACE-0049 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0050",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0050; catalog source records SRC-0052; 04_VERIFIED_PLACE_POINTS under PLACE-0050 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0051",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0051; catalog source records SRC-0053; 04_VERIFIED_PLACE_POINTS under PLACE-0051 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0052",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0052; catalog source records SRC-0054; 04_VERIFIED_PLACE_POINTS under PLACE-0052 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0053",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0053; catalog source records SRC-0055; 04_VERIFIED_PLACE_POINTS under PLACE-0053 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0054",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0054; catalog source records SRC-0056; 04_VERIFIED_PLACE_POINTS under PLACE-0054 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0055",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0055; catalog source records SRC-0057; 04_VERIFIED_PLACE_POINTS under PLACE-0055 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0056",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0056; catalog source records SRC-0058; 04_VERIFIED_PLACE_POINTS under PLACE-0056 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0057",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0057; catalog source records SRC-0059; 04_VERIFIED_PLACE_POINTS under PLACE-0057 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0058",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0058; catalog source records SRC-0060; 04_VERIFIED_PLACE_POINTS under PLACE-0058 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0059",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0059; catalog source records SRC-0111; 04_VERIFIED_PLACE_POINTS under PLACE-0059 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-0060",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-0060; catalog source records SRC-0112, SRC-0113; 04_VERIFIED_PLACE_POINTS under PLACE-0060 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1001",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1001; catalog source records SRC-0152, SRC-0153; 04_VERIFIED_PLACE_POINTS under PLACE-1001 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1002",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1002; catalog source records SRC-0120, SRC-0121; 04_VERIFIED_PLACE_POINTS under PLACE-1002 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1003",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1003; catalog source records SRC-0122, SRC-0123; 04_VERIFIED_PLACE_POINTS under PLACE-1003 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1004",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1004; catalog source records SRC-0124, SRC-0125; 04_VERIFIED_PLACE_POINTS under PLACE-1004 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1005",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1005; catalog source records SRC-0154, SRC-0155; 04_VERIFIED_PLACE_POINTS under PLACE-1005 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1006",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1006; catalog source records SRC-0126, SRC-0127; 04_VERIFIED_PLACE_POINTS under PLACE-1006 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1007",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1007; catalog source records SRC-0128, SRC-0129; 04_VERIFIED_PLACE_POINTS under PLACE-1007 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1008",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1008; catalog source records SRC-0130, SRC-0131; 04_VERIFIED_PLACE_POINTS under PLACE-1008 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1009",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1009; catalog source records SRC-0132, SRC-0133; 04_VERIFIED_PLACE_POINTS under PLACE-1009 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1010",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1010; catalog source records SRC-0134, SRC-0135; 04_VERIFIED_PLACE_POINTS under PLACE-1010 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1011",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1011; catalog source records SRC-0136, SRC-0137; 04_VERIFIED_PLACE_POINTS under PLACE-1011 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1012",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1012; catalog source records SRC-0138, SRC-0139; 04_VERIFIED_PLACE_POINTS under PLACE-1012 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1013",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1013; catalog source records SRC-0140, SRC-0141; 04_VERIFIED_PLACE_POINTS under PLACE-1013 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1014",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1014; catalog source records SRC-0142, SRC-0143; 04_VERIFIED_PLACE_POINTS under PLACE-1014 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1015",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1015; catalog source records SRC-0144, SRC-0145; 04_VERIFIED_PLACE_POINTS under PLACE-1015 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1016",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1016; catalog source records SRC-0146, SRC-0147; 04_VERIFIED_PLACE_POINTS under PLACE-1016 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1017",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1017; catalog source records SRC-0148, SRC-0149; 04_VERIFIED_PLACE_POINTS under PLACE-1017 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1018",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1018; catalog source records SRC-0156, SRC-0157; 04_VERIFIED_PLACE_POINTS under PLACE-1018 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1019",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1019; catalog source records SRC-0150, SRC-0151; 04_VERIFIED_PLACE_POINTS under PLACE-1019 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1020",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1020; catalog source records SRC-0158, SRC-0159; 04_VERIFIED_PLACE_POINTS under PLACE-1020 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1021",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1021; catalog source records SRC-0160, SRC-0161; 04_VERIFIED_PLACE_POINTS under PLACE-1021 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1022",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1022; catalog source records SRC-0162, SRC-0163; 04_VERIFIED_PLACE_POINTS under PLACE-1022 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1023",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1023; catalog source records SRC-0164, SRC-0165; 04_VERIFIED_PLACE_POINTS under PLACE-1023 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1024",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1024; catalog source records SRC-0166, SRC-0167; 04_VERIFIED_PLACE_POINTS under PLACE-1024 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1025",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1025; catalog source records SRC-0168, SRC-0169; 04_VERIFIED_PLACE_POINTS under PLACE-1025 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1026",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1026; catalog source records SRC-0170, SRC-0171, SRC-0172; 04_VERIFIED_PLACE_POINTS under PLACE-1026 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1027",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1027; catalog source records SRC-0173, SRC-0174; 04_VERIFIED_PLACE_POINTS under PLACE-1027 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1028",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1028; catalog source records SRC-0175, SRC-0176; 04_VERIFIED_PLACE_POINTS under PLACE-1028 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1029",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1029; catalog source records SRC-0177, SRC-0178; 04_VERIFIED_PLACE_POINTS under PLACE-1029 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1030",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1030; catalog source records SRC-0179, SRC-0180; 04_VERIFIED_PLACE_POINTS under PLACE-1030 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1031",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1031; catalog source records SRC-0181, SRC-0182; 04_VERIFIED_PLACE_POINTS under PLACE-1031 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1032",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1032; catalog source records SRC-0183, SRC-0184; 04_VERIFIED_PLACE_POINTS under PLACE-1032 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1033",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1033; catalog source records SRC-0185, SRC-0186; 04_VERIFIED_PLACE_POINTS under PLACE-1033 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1034",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1034; catalog source records SRC-0187, SRC-0188; 04_VERIFIED_PLACE_POINTS under PLACE-1034 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1035",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1035; catalog source records SRC-0189, SRC-0190; 04_VERIFIED_PLACE_POINTS under PLACE-1035 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1036",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1036; catalog source records SRC-0191, SRC-0192; 04_VERIFIED_PLACE_POINTS under PLACE-1036 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1037",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1037; catalog source records SRC-0193, SRC-0194; 04_VERIFIED_PLACE_POINTS under PLACE-1037 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1038",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1038; catalog source records SRC-0195, SRC-0196; 04_VERIFIED_PLACE_POINTS under PLACE-1038 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1039",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1039; catalog source records SRC-0197, SRC-0198; 04_VERIFIED_PLACE_POINTS under PLACE-1039 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1040",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1040; catalog source records SRC-0199, SRC-0200; 04_VERIFIED_PLACE_POINTS under PLACE-1040 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1041",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1041; catalog source records SRC-0201, SRC-0202; 04_VERIFIED_PLACE_POINTS under PLACE-1041 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1042",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1042; catalog source records SRC-0259, SRC-0260; 04_VERIFIED_PLACE_POINTS under PLACE-1042 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1043",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1043; catalog source records SRC-0261, SRC-0262; 04_VERIFIED_PLACE_POINTS under PLACE-1043 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1045",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1045; catalog source records SRC-0263, SRC-0264; 04_VERIFIED_PLACE_POINTS under PLACE-1045 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1046",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1046; catalog source records SRC-0265, SRC-0266, Q1SRC-311, Q1SRC-312; 04_VERIFIED_PLACE_POINTS under PLACE-1046 (publisher reference only); corroborated in Q1_EVIDENCE: Q1-0028"
+    },
+    {
+      "entry_id": "PLACE-1047",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1047; catalog source records SRC-0267, SRC-0268; 04_VERIFIED_PLACE_POINTS under PLACE-1047 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1048",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1048; catalog source records SRC-0269, SRC-0270; 04_VERIFIED_PLACE_POINTS under PLACE-1048 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1050",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1050; catalog source records SRC-0275, SRC-0276; 04_VERIFIED_PLACE_POINTS under PLACE-1050 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1051",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1051; catalog source records SRC-0277, SRC-0278; 04_VERIFIED_PLACE_POINTS under PLACE-1051 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1052",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1052; catalog source records SRC-0271, SRC-0272; 04_VERIFIED_PLACE_POINTS under PLACE-1052 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1053",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1053; catalog source records SRC-0273, SRC-0274; 04_VERIFIED_PLACE_POINTS under PLACE-1053 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1054",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1054; catalog source records SRC-0103, SRC-0104; 04_VERIFIED_PLACE_POINTS under PLACE-1054 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1055",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1055; catalog source records SRC-0105, SRC-0106; 04_VERIFIED_PLACE_POINTS under PLACE-1055 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1057",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1057; catalog source records SRC-0297, SRC-0298; 04_VERIFIED_PLACE_POINTS under PLACE-1057 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1059",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1059; catalog source records SRC-0299, SRC-0300; 04_VERIFIED_PLACE_POINTS under PLACE-1059 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1060",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1060; catalog source records SRC-0107, SRC-0108; 04_VERIFIED_PLACE_POINTS under PLACE-1060 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1061",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1061; catalog source records SRC-0109, SRC-0110; 04_VERIFIED_PLACE_POINTS under PLACE-1061 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1063",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1063; catalog source records SRC-0293, SRC-0294; 04_VERIFIED_PLACE_POINTS under PLACE-1063 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1064",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1064; catalog source records SRC-0279, SRC-0280; 04_VERIFIED_PLACE_POINTS under PLACE-1064 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1066",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1066; catalog source records SRC-0291, SRC-0292; 04_VERIFIED_PLACE_POINTS under PLACE-1066 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1067",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1067; catalog source records SRC-0303, SRC-0304; 04_VERIFIED_PLACE_POINTS under PLACE-1067 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1069",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1069; catalog source records SRC-0287, SRC-0288; 04_VERIFIED_PLACE_POINTS under PLACE-1069 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1080",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1080; catalog source records SRC-0301, SRC-0302; 04_VERIFIED_PLACE_POINTS under PLACE-1080 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1081",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1081; catalog source records SRC-0285, SRC-0286; 04_VERIFIED_PLACE_POINTS under PLACE-1081 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1083",
+      "status": "needs_review",
+      "evidence": "Q1-0029: Nearby GeoNames point supports gate identity. Exact recorded gate pin not confirmed. 04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1083; catalog source records SRC-0281, SRC-0282, Q1SRC-313; 04_VERIFIED_PLACE_POINTS under PLACE-1083 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1084",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1084; catalog source records SRC-0283, SRC-0284; 04_VERIFIED_PLACE_POINTS under PLACE-1084 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1086",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1086; catalog source records SRC-0289, SRC-0290; 04_VERIFIED_PLACE_POINTS under PLACE-1086 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1087",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1087; catalog source records SRC-0215, SRC-0216; 04_VERIFIED_PLACE_POINTS under PLACE-1087 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1088",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1088; catalog source records SRC-0217, SRC-0218; 04_VERIFIED_PLACE_POINTS under PLACE-1088 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1089",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1089; catalog source records SRC-0255, SRC-0256; 04_VERIFIED_PLACE_POINTS under PLACE-1089 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1090",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1090; catalog source records SRC-0219, SRC-0220; 04_VERIFIED_PLACE_POINTS under PLACE-1090 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1091",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1091; catalog source records SRC-0257, SRC-0258; 04_VERIFIED_PLACE_POINTS under PLACE-1091 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1092",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1092; catalog source records SRC-0221, SRC-0222; 04_VERIFIED_PLACE_POINTS under PLACE-1092 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1093",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1093; catalog source records SRC-0223, SRC-0224; 04_VERIFIED_PLACE_POINTS under PLACE-1093 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1094",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1094; catalog source records SRC-0225, SRC-0226; 04_VERIFIED_PLACE_POINTS under PLACE-1094 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1095",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1095; catalog source records SRC-0227, SRC-0228; 04_VERIFIED_PLACE_POINTS under PLACE-1095 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1096",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1096; catalog source records SRC-0229, SRC-0230; 04_VERIFIED_PLACE_POINTS under PLACE-1096 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1097",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1097; catalog source records SRC-0231, SRC-0232; 04_VERIFIED_PLACE_POINTS under PLACE-1097 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1098",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1098; catalog source records SRC-0233, SRC-0234; 04_VERIFIED_PLACE_POINTS under PLACE-1098 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1099",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1099; catalog source records SRC-0235, SRC-0236; 04_VERIFIED_PLACE_POINTS under PLACE-1099 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1100",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1100; catalog source records SRC-0237, SRC-0238; 04_VERIFIED_PLACE_POINTS under PLACE-1100 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1101",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1101; catalog source records SRC-0239, SRC-0240; 04_VERIFIED_PLACE_POINTS under PLACE-1101 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1102",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1102; catalog source records SRC-0241, SRC-0242; 04_VERIFIED_PLACE_POINTS under PLACE-1102 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1103",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1103; catalog source records SRC-0243, SRC-0244; 04_VERIFIED_PLACE_POINTS under PLACE-1103 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1104",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1104; catalog source records SRC-0245, SRC-0246; 04_VERIFIED_PLACE_POINTS under PLACE-1104 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1105",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1105; catalog source records SRC-0247, SRC-0248; 04_VERIFIED_PLACE_POINTS under PLACE-1105 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1106",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1106; catalog source records SRC-0249, SRC-0250; 04_VERIFIED_PLACE_POINTS under PLACE-1106 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1107",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1107; catalog source records SRC-0251, SRC-0252; 04_VERIFIED_PLACE_POINTS under PLACE-1107 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1108",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1108; catalog source records SRC-0253, SRC-0254; 04_VERIFIED_PLACE_POINTS under PLACE-1108 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1110",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1110; catalog source records SRC-0295, SRC-0296; 04_VERIFIED_PLACE_POINTS under PLACE-1110 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1112",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1112; catalog source records SRC-0203, SRC-0204; 04_VERIFIED_PLACE_POINTS under PLACE-1112 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1113",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1113; catalog source records SRC-0205, SRC-0206; 04_VERIFIED_PLACE_POINTS under PLACE-1113 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1114",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1114; catalog source records SRC-0207, SRC-0208; 04_VERIFIED_PLACE_POINTS under PLACE-1114 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1115",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1115; catalog source records SRC-0209, SRC-0210; 04_VERIFIED_PLACE_POINTS under PLACE-1115 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1116",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1116; catalog source records SRC-0211, SRC-0212; 04_VERIFIED_PLACE_POINTS under PLACE-1116 (publisher reference only)"
+    },
+    {
+      "entry_id": "PLACE-1117",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under PLACE-1117; catalog source records SRC-0213, SRC-0214; 04_VERIFIED_PLACE_POINTS under PLACE-1117 (publisher reference only)"
+    },
+    {
+      "entry_id": "ROUTE-0001",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under ROUTE-0001; catalog source records SRC-0096"
+    },
+    {
+      "entry_id": "ROUTE-0002",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under ROUTE-0002; catalog source records SRC-0097"
+    },
+    {
+      "entry_id": "ROUTE-0003",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under ROUTE-0003; catalog source records SRC-0098"
+    },
+    {
+      "entry_id": "ROUTE-0004",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under ROUTE-0004; catalog source records SRC-0099"
+    },
+    {
+      "entry_id": "ROUTE-0005",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under ROUTE-0005; catalog source records SRC-0100"
+    },
+    {
+      "entry_id": "ROUTE-0006",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under ROUTE-0006; catalog source records SRC-0101"
+    },
+    {
+      "entry_id": "ROUTE-0007",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under ROUTE-0007; catalog source records SRC-0102"
+    },
+    {
+      "entry_id": "TOPIC-0001",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under TOPIC-0001; catalog source records SRC-0061"
+    },
+    {
+      "entry_id": "TOPIC-0002",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under TOPIC-0002; catalog source records SRC-0062"
+    },
+    {
+      "entry_id": "TOPIC-0003",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under TOPIC-0003; catalog source records SRC-0063"
+    },
+    {
+      "entry_id": "TOPIC-0004",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under TOPIC-0004; catalog source records SRC-0064"
+    },
+    {
+      "entry_id": "TOPIC-0005",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under TOPIC-0005; catalog source records SRC-0065"
+    },
+    {
+      "entry_id": "TOPIC-0006",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under TOPIC-0006; catalog source records SRC-0066"
+    },
+    {
+      "entry_id": "TOPIC-0007",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under TOPIC-0007; catalog source records SRC-0067"
+    },
+    {
+      "entry_id": "TOPIC-0008",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under TOPIC-0008; catalog source records SRC-0068"
+    },
+    {
+      "entry_id": "TOPIC-0009",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under TOPIC-0009; catalog source records SRC-0069"
+    },
+    {
+      "entry_id": "TOPIC-0010",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under TOPIC-0010; catalog source records SRC-0070"
+    },
+    {
+      "entry_id": "TOPIC-0011",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under TOPIC-0011; catalog source records SRC-0071"
+    },
+    {
+      "entry_id": "TOPIC-0012",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under TOPIC-0012; catalog source records SRC-0077"
+    },
+    {
+      "entry_id": "TOPIC-0013",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under TOPIC-0013; catalog source records SRC-0078"
+    },
+    {
+      "entry_id": "TOPIC-0014",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under TOPIC-0014; catalog source records SRC-0079"
+    },
+    {
+      "entry_id": "TOPIC-0015",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under TOPIC-0015; catalog source records SRC-0086"
+    },
+    {
+      "entry_id": "TOPIC-0016",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under TOPIC-0016; catalog source records SRC-0087"
+    },
+    {
+      "entry_id": "TOPIC-0017",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under TOPIC-0017; catalog source records SRC-0088"
+    },
+    {
+      "entry_id": "TOPIC-0018",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under TOPIC-0018; catalog source records SRC-0089"
+    },
+    {
+      "entry_id": "TOPIC-0019",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under TOPIC-0019; catalog source records SRC-0090"
+    },
+    {
+      "entry_id": "TOPIC-0020",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under TOPIC-0020; catalog source records SRC-0091"
+    },
+    {
+      "entry_id": "TOPIC-0021",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under TOPIC-0021; catalog source records SRC-0114"
+    },
+    {
+      "entry_id": "TOPIC-0022",
+      "status": "pass",
+      "evidence": "04_INVENTORY and 04_SOURCE_REGISTER under TOPIC-0022; catalog source records SRC-0117"
+    }
+  ],
+  "systemic_findings": [],
+  "input_sha256": "69836b2e2c76ba5e68d9f822b0958970e6f5b8681896a843f1625b42405dcdcc"
+}

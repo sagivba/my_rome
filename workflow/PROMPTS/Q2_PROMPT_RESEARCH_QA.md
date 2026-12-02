@@ -5,3 +5,5 @@ Read `AGENTS.md` in the target repository, `00-08_WORKFLOW.md`, `00_QUESTIONS.md
 Stage contract: `../STAGES/Q2_RESEARCH_QA.md`.
 
 Independently compare every frozen ID and Markdown block against manifest, sources and content requirements. Validate routes, image rights and adult markers. Check depth and missing items; record findings. Approve only supported blocks; leave partial/blocked/no finding results explicit. Do not approve unverified claims merely to increase coverage.
+
+יש להחיל את [מדיניות האישור החלקי](../Q1-Q5_PARTIAL_APPROVAL.md) על סבבי יחידות עצמאיות ולצרוך רק את מלאי האישורים של השערים הנדרשים לשלב.

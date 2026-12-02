@@ -13,3 +13,5 @@
 יש לפעול לפי המדיניות המאושרת ב-[00_QUESTIONS.md](../00_QUESTIONS.md).
 
 [Execution prompt](../PROMPTS/Q3_PROMPT_AUTOMATED_QA.md)
+
+יש להחיל את [מדיניות האישור החלקי](../Q1-Q5_PARTIAL_APPROVAL.md) על סבבי יחידות עצמאיות ולצרוך רק את מלאי האישורים של השערים הנדרשים לשלב.

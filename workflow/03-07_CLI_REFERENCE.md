@@ -2,6 +2,15 @@
 
 עץ העבודה תחת `workflow/` מבוסס על V2 שסופק. נקודת הכניסה נשארה `SCRIPTS/03-07_travel_cli.py`. המודולים תחת `SCRIPTS/travel_track_b/` נדרשים לצדה. הדרישות נשארו Python 3.12+, jsonschema ו־PyYAML לפי `requirements-workflow.txt`.
 
+## הערכת שער וצריכת אישורים
+```bash
+python workflow/SCRIPTS/03-07_travel_cli.py --root . --catalog content-planning/04_CATALOG.json evaluate-gate --review content-planning/Q1_REVIEW.json
+python workflow/SCRIPTS/03-07_travel_cli.py --root . --catalog content-planning/04_CATALOG.json stubs --review content-planning/Q1_REVIEW.json --dry-run
+python workflow/SCRIPTS/03-07_travel_cli.py --root . --catalog content-planning/04_CATALOG.json write-index --review content-planning/Q1_REVIEW.json --output 00-Index/Q1-Approved.md --dry-run
+```
+
+`stubs` דורשת Review של Q1. `import` דורשת `--review` של Q2 עם אותו Manifest ו־Markdown. `write-index` עם Review של Q1 יוצרת אינדקס טיוטה נפרד. ראו [מדיניות האישור החלקי](Q1-Q5_PARTIAL_APPROVAL.md).
+
 ## פקודות
 
 הפקודות בדוגמאות מופעלות מתוך `workflow/`. החלף את `SITE` בנתיב לעותק הניסוי ואת נתיב ה־catalog לפי העץ שלך. כל הפלט ב־JSON, מלבד שגיאות מבניות ב־stderr. קוד 0 מציין הצלחה מקומית, 2 מציין שגיאה, חסם או בדיקה שלא אומתה.

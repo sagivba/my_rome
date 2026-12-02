@@ -1,0 +1,11 @@
+finding_id	url	observation	checked_date
+Q1-0023	https://www.turismoroma.it/en/places/roman-forum-and-palatine	Exact Via Sacra point confirmed; site reference, not entrance.	2026-12-02
+Q1-0028	https://www.isprambiente.gov.it/it/attivita/museo/regioni/musei/ipogeo-degli-ottavi	Exact address and coordinate confirmed.	2026-12-02
+Q1-0030	https://mapcarta.com/W157918854	OSM building way and exact theatre coordinates corroborated; not park entrance.	2026-12-02
+Q1-0022	https://www.mikoflohr.org/data/places/rome_urbs_forum_romanum_et_magnum__colosseum/	Independent nearby point supports monument identity, not exact coordinate.	2026-12-02
+Q1-0029	https://mapcarta.com/28375854	GeoNames nearby gate point supports monument identity, not exact coordinate.	2026-12-02
+Q1-0025	https://www.turismoroma.it/en/places/pons-fabricius	Municipal point confirmed; competing bridge coordinate unresolved.	2026-12-02
+Q1-0026	https://ostiaantica.cultura.gov.it/en/info/the-imperial-harbours-of-claudius-and-trajan/	Indexed operator text gives 2360; direct open failed; municipal point corresponds to 2329.	2026-12-02
+Q1-0027	https://www.turismoroma.it/en/places/parco-archeologico-di-ostia-antica	Municipal point and 717 address confirmed; operator indexed text agrees, direct open failed.	2026-12-02
+Q1-0027	https://www.prolocoostia.it/territorio/scavi-ostia-antica/	Independent local tourism source indexed text confirms address 717.	2026-12-02
+Q1-0026	https://www.turismoroma.it/en/places/imperial-harbours-claudius-and-trajan	Municipal published point 41.774745,12.254374 corresponds to 2329, not operator 2360.	2026-12-02
