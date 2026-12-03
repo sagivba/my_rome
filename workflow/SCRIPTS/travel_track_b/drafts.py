@@ -1,13 +1,15 @@
 """Local preservation of non-approved Q2 research; not an approval source."""
 
+import json
 import re
 from pathlib import PurePosixPath
 
-from .common import atomic_write, frontmatter, is_private, json_bytes, load, read_json, require, safe_path, sha256, unique
+from .common import atomic_write, frontmatter, is_private, json_bytes, load, require, safe_path, sha256, unique
 
 DRAFTS = 'content-planning/drafts'
 BATCH = re.compile(r'[A-Za-z0-9][A-Za-z0-9_-]{0,95}')
 TEXT_TYPES = {'.md', '.txt', '.json', '.csv', '.tsv', '.geojson', '.gpx', '.kml', '.xml', '.log'}
+BINARY_TYPES = {'.png', '.jpg', '.jpeg', '.webp', '.pdf'}
 MAX_BYTES = 16 * 1024 * 1024
 # Defense in depth, not a substitute for the rights/privacy review of the exact bytes.
 SENSITIVE = re.compile(
@@ -41,13 +43,43 @@ def checked_text(data, *, markdown=False):
     return text
 
 
-def read_text_payload(path):
+def binary_signature(data, suffix):
+    if suffix == '.png':
+        return data.startswith(b'\x89PNG\r\n\x1a\n')
+    if suffix in {'.jpg', '.jpeg'}:
+        return data.startswith(b'\xff\xd8\xff')
+    if suffix == '.webp':
+        return data.startswith(b'RIFF') and data[8:12] == b'WEBP'
+    if suffix == '.pdf':
+        return data.startswith(b'%PDF-')
+    return False
+
+
+def read_payload(path):
     require(path.is_file(), 'reviewed artifact missing or not a regular file')
     require(path.stat().st_size <= MAX_BYTES, 'draft input exceeds the text size limit')
-    data = path.read_bytes()
-    checked_text(data, markdown=path.suffix.casefold() == '.md')
-    if path.suffix.casefold() in {'.json', '.geojson'}:
-        stack = [read_json(path)]
+    return path.read_bytes()
+
+
+def read_reviewed_artifact(path, relative, binary_reviewed):
+    data = read_payload(path)
+    suffix = PurePosixPath(relative).suffix.casefold()
+    if suffix in BINARY_TYPES:
+        require(binary_reviewed and binary_signature(data, suffix),
+                'opaque evidence needs explicit binary review and matching format')
+        # Triage plaintext secrets only; the reviewer checks embedded/compressed data and metadata.
+        require(not SENSITIVE.search(data.decode('latin-1')), 'possible secret in binary evidence')
+        return data
+    require(suffix in TEXT_TYPES and not binary_reviewed,
+            'unsupported artifact format or inappropriate binary attestation')
+    checked_text(data, markdown=suffix == '.md')
+    if suffix in {'.json', '.geojson'}:
+        def mapping(pairs):
+            result = dict(pairs)
+            require(len(result) == len(pairs), 'duplicate JSON key in evidence')
+            return result
+
+        stack = [json.loads(data.decode('utf-8-sig'), object_pairs_hook=mapping)]
         while stack:
             value = stack.pop()
             if isinstance(value, dict):
@@ -77,8 +109,12 @@ def validate_archive(root, batch):
             digests.add(a['sha256'])
     for digest in sorted(digests):
         path = object_path(root, digest)
-        require(path.is_file() and sha256(read_text_payload(path)) == digest,
+        require(path.is_file() and sha256(read_payload(path)) == digest,
                 'missing or modified draft object')
+    for artifact in artifacts.values():
+        if artifact['disposition'] == 'retain':
+            read_reviewed_artifact(object_path(root, artifact['sha256']), artifact['path'],
+                                   artifact.get('binary_reviewed', False))
     metadata = receipt['metadata']
     manifest = load(object_path(root, metadata['manifest']), '05B-07_RESEARCH_MANIFEST')
     review = load(object_path(root, metadata['review']), 'Q1-Q5_REVIEW')
@@ -129,8 +165,9 @@ def preserve(root, manifest, markdown, review, findings, decision, inventory, ap
 
     payloads = {}
 
-    def add(data):
-        checked_text(data)
+    def add(data, *, binary=False):
+        if not binary:
+            checked_text(data)
         digest = sha256(data)
         payloads.setdefault(digest, data)
         return digest
@@ -176,10 +213,10 @@ def preserve(root, manifest, markdown, review, findings, decision, inventory, ap
         require(relative.casefold() not in seen_paths, 'duplicate artifact path; combine its associated IDs')
         seen_paths.add(relative.casefold())
         path = safe_path(root, relative)
-        require(path.suffix.casefold() in TEXT_TYPES, 'unsupported opaque artifact; mark it withheld')
-        data = read_text_payload(path)
+        binary = row.get('binary_reviewed', False)
+        data = read_reviewed_artifact(path, relative, binary)
         require(sha256(data) == row['sha256'], 'artifact changed after disclosure review')
-        add(data)
+        add(data, binary=binary)
         artifacts.append(row)
 
     receipt = dict(schema_version=1, batch_id=batch, base_commit=manifest['base_commit'],

@@ -1,3 +1,4 @@
+from base64 import b64decode
 from pathlib import Path
 import tempfile
 import unittest
@@ -172,6 +173,19 @@ class DraftPreservationTests(unittest.TestCase):
         self.review['results'][0]['evidence'] = 'New evidence note'
         self.write_inputs()
         self.assertEqual(self.call(*args), 2)
+
+    def test_binary_evidence_requires_full_disclosure_review(self):
+        name = 'content-planning/inputs/evidence.png'
+        data = b64decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jc9sAAAAASUVORK5CYII=')
+        self._evidence(name, data)
+        artifact = self.inventory['artifacts'][-1]
+        self.write_inputs()
+        self.assertEqual(self.preserve('--apply'), 2)
+        artifact['binary_reviewed'] = True
+        self.write_inputs()
+        self.assertEqual(self.preserve('--apply'), 0)
+        self.assertEqual(drafts.object_path(self.root, sha256(data)).read_bytes(), data)
+        self.assertEqual(self.call('validate-drafts', '--batch', 'archive-batch'), 0)
 
     def test_archive_paths_are_nonpublic_even_under_allowed_assets(self):
         for path in ('content-planning/drafts/receipt.json', 'assets/Content-Planning/DRAFTS/image.png'):

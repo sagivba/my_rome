@@ -103,7 +103,8 @@
             "path": {"type": "string", "pattern": "\\S"},
             "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
             "rights_basis": {"type": "string", "pattern": "\\S"},
-            "privacy_reviewed": {"const": true}
+            "privacy_reviewed": {"const": true},
+            "binary_reviewed": {"const": true}
           },
           "required": [
             "artifact_id",
