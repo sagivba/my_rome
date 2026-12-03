@@ -34,6 +34,14 @@ location:
 ## קשר אמנותי
 השיוך של קבוצת הפסלים המכונה פסקווינו לעיטורי האצטדיון הוא ייחוס מסורתי לפי רשות המורשת; אין להציגו כממצא ודאי.
 
+## תמונות
+
+![תכנית ופרטי בנייה של אצטדיון דומיטיאנוס](../../assets/images/rome-research/rijks-0034.webp)
+
+**דימוי היסטורי – תכנית ופרטי בנייה של אצטדיון דומיטיאנוס**
+
+Giovanni Battista Piranesi, Drie voorstellingen van het Stadion van Domitianus te Rome, Rijksmuseum. Public Domain Mark 1.0. · [מקור](<https://www.rijksmuseum.nl/en/collection/object/Drie-voorstellingen-van-het-Stadion-van-Domitianus-te-Rome--37837cad4c575c79e3d51cff8b80e766>) · [Public Domain](<https://creativecommons.org/publicdomain/mark/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
 ## מקורות
 
 - [רשות המורשת של רומא: אצטדיון דומיטיאנוס](https://www.sovraintendenzaroma.it/i_luoghi/roma_antica/monumenti/stadio_di_domiziano)

@@ -33,6 +33,14 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![חזית סנטה מריה דלה ויטוריה והמבנים הסמוכים](../../assets/images/rome-research/rijks-1115.webp)
+
+**דימוי היסטורי – חזית סנטה מריה דלה ויטוריה והמבנים הסמוכים**
+
+Giovanni Battista Falda, Santa Maria della Vittoria te Rome, Rijksmuseum. Public Domain Mark 1.0. · [מקור](<https://www.rijksmuseum.nl/en/collection/object/Santa-Maria-della-Vittoria-te-Rome--7d277c760174b1eb8cd8cb1245c82ac4>) · [Public Domain](<https://creativecommons.org/publicdomain/mark/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
 ## מקורות
 
 - [כרונולוגיה, מסורת דתית, עיצוב הקפלה ופרטי ביקור](https://www.turismoroma.it/en/places/church-santa-maria-della-vittoria)

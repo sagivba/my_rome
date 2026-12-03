@@ -33,6 +33,14 @@ location:
 ## מידע מעשי
 העירייה מציינת גישה רציפה לאתר ומעבר בשיפוע מול עמודי הכניסה, וכן מדרגות לכנסייה ולסמטה סמוכה. אין בכך התחייבות לנגישות מלאה של כל מסלול או לפנים הכנסייה. כתובת האתר Via del Portico d'Ottavia 29.
 
+## תמונות
+
+![קשתות ומבנים בפורטיקו אוקטביה](../../assets/images/rome-research/met-360268.webp)
+
+**תחריט היסטורי – קשתות ומבנים בפורטיקו אוקטביה**
+
+Giovanni Battista Piranesi, Veduta interna dell'Atrio del Portico di Ottavia (Internal View of the Atrium of the Portico of Octavia), in: 'Vedute di Roma' (Views of Rome), The Metropolitan Museum of Art, Gift of Mrs. Alfred J. Marrow, 1964. CC0 1.0. · [מקור](<https://www.metmuseum.org/art/collection/search/360268>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
 ## מקורות
 
 - [עיריית רומא: פורטיקו אוקטביה](https://www.turismoroma.it/en/places/portico-octavia)

@@ -33,6 +33,14 @@ location:
 
 את המזרקה רואים מן הכיכר. לפני ביקור, אפשר לבדוק בדף העירייה אם מתבצעות עבודות שימור במקום.
 
+## תמונות
+
+![מזרקת ארבעת הנהרות במרכז פיאצה נאבונה בתחריט של פיראנזי](../../assets/images/rome-research/met-367587.webp)
+
+**תחריט היסטורי – מזרקת ארבעת הנהרות במרכז פיאצה נאבונה בתחריט של פיראנזי**
+
+Giovanni Battista Piranesi, The Piazza Navona, Rome, above the ruins of the Circus of Domitian, the Church of Sant Agnese to the right, Bernini's fountain in the center, from "Vedute di Roma", The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1937. CC0 1.0. · [מקור](<https://www.metmuseum.org/art/collection/search/367587>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
 ## מקורות
 
 - [עיריית רומא: מזרקת ארבעת הנהרות](https://www.turismoroma.it/en/places/fountain-four-rivers)

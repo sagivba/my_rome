@@ -30,6 +30,14 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![שרידי מקדש אדריאנוס בכיכר די פייטרה](../../assets/images/rome-research/rijks-0008.webp)
+
+**דימוי היסטורי – שרידי מקדש אדריאנוס בכיכר די פייטרה**
+
+Giovanni Battista Piranesi, Resten van de Tempel van Hadrianus te Rome, Rijksmuseum. Public Domain Mark 1.0. · [מקור](<https://www.rijksmuseum.nl/en/collection/object/Resten-van-de-Tempel-van-Hadrianus-te-Rome--758b25ede0c94154afdd3c71ade1ee4f>) · [Public Domain](<https://creativecommons.org/publicdomain/mark/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
 ## מקורות
 
 - [Hadrianeum date, surviving columns, original lower level, reuse and neighboring palace.](https://turismoroma.it/en/node/1521)

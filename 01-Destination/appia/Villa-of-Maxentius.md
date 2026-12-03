@@ -31,6 +31,14 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![זירת מקסנטיוס ושרידיה בתחריט היסטורי](../../assets/images/rome-research/rijks-0040.webp)
+
+**תחריט היסטורי – זירת מקסנטיוס ושרידיה בתחריט היסטורי**
+
+Étienne Dupérac, Circus van Maxentius te Rome, Rijksmuseum. Public Domain Mark 1.0. · [מקור](<https://www.rijksmuseum.nl/en/collection/object/Circus-van-Maxentius-te-Rome--10d23a6c1841dc9751fdf0b32f6a03df>) · [Public Domain](<https://creativecommons.org/publicdomain/mark/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
 ## מקורות
 
 - [Imperial complex, circus, obelisk, mausoleum, visit conditions](https://www.turismoroma.it/en/places/villa-maxentius)

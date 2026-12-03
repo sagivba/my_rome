@@ -78,3 +78,558 @@ images:
   license: CC BY 2.0
   license_url: https://creativecommons.org/licenses/by/2.0/
   verification_date: '2026-12-03'
+- asset_id: MET-360267
+  image_url: https://images.metmuseum.org/CRDImages/dp/web-large/DP104273.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/360267
+  creator: Giovanni Battista Piranesi
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-0032
+  page: 01-Destination/vatican/Castel-Sant-Angelo.md
+  path: assets/images/rome-research/met-360267.webp
+  alt: טירת סנטאנג׳לו מאחור והמעבר המוגבה
+  license: CC0 1.0
+  attribution: Giovanni Battista Piranesi, View of the Mausoleum of the Emperor Hadrian (now called Castel S. Angelo) from
+    the rear, from Vedute di Roma (Roman Views), The Metropolitan Museum of Art, The Elisha Whittelsey Collection, The Elisha
+    Whittelsey Fund,1955. CC0 1.0.
+  sha256: e93efca647a45ce47fb89f565cac033236ca697d567c4952a27e4349a04b12bb
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: MET-360268
+  image_url: https://images.metmuseum.org/CRDImages/dp/web-large/DP828289.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/360268
+  creator: Giovanni Battista Piranesi
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-0014
+  page: 01-Destination/jewish/Portico-of-Octavia.md
+  path: assets/images/rome-research/met-360268.webp
+  alt: קשתות ומבנים בפורטיקו אוקטביה
+  license: CC0 1.0
+  attribution: 'Giovanni Battista Piranesi, Veduta interna dell''Atrio del Portico di Ottavia (Internal View of the Atrium
+    of the Portico of Octavia), in: ''Vedute di Roma'' (Views of Rome), The Metropolitan Museum of Art, Gift of Mrs. Alfred
+    J. Marrow, 1964. CC0 1.0.'
+  sha256: 67e5a781c188e87e14ef4279ffc9712e63c9ddf69dc5b41edaa335da35aeb312
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: MET-362729
+  image_url: https://images.metmuseum.org/CRDImages/dp/web-large/DP104993.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/362729
+  creator: Giovanni Battista Piranesi
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-0046
+  page: 01-Destination/center/Piazza-del-Popolo.md
+  path: assets/images/rome-research/met-362729.webp
+  alt: האובליסק והכנסיות בכיכר פופולו
+  license: CC0 1.0
+  attribution: Giovanni Battista Piranesi, The Piazza del Popolo (Veduta della Piazza del Popolo), from "Vedute di Roma",
+    The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1937. CC0 1.0.
+  sha256: 403617aa98986d1fbc9d7ae4934f2bee851499a15f7e9747a9567989f9b7e8ab
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: MET-363078
+  image_url: https://images.metmuseum.org/CRDImages/dp/web-large/DP828203.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/363078
+  creator: Giovanni Battista Piranesi
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-1098
+  page: 01-Destination/south/Rione-XII-Ripa.md
+  path: assets/images/rome-research/met-363078.webp
+  alt: סירות ורציף בנמל ריפה גרנדה
+  license: CC0 1.0
+  attribution: Giovanni Battista Piranesi, View of the Port of Ripa Grande, from Vedute di Roma (Roman Views), The Metropolitan
+    Museum of Art, Gift of Mrs. David Keppel, 1960. CC0 1.0.
+  sha256: 9cd59bf04215beb00e228d88710022257e8928756cd7f0b8f3e88fad32aec48a
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: MET-363079
+  image_url: https://images.metmuseum.org/CRDImages/dp/web-large/DP828202.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/363079
+  creator: Giovanni Battista Piranesi
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-0030
+  page: 01-Destination/vatican/St-Peters-Basilica.md
+  path: assets/images/rome-research/met-363079.webp
+  alt: כיכר פטרוס הקדוש, הקולונדות והבזיליקה
+  license: CC0 1.0
+  attribution: Giovanni Battista Piranesi, View of St. Peter's Basilica and Piazza in the Vatican, from Vedute di Roma (Roman
+    Views), The Metropolitan Museum of Art, Gift of Edward W. Root, Elihu Root Jr. and Mrs. Ulysses S. Grant III, 1937.
+    CC0 1.0.
+  sha256: 9a877ab5cb4df68e153abe741cafe4d2c5f4d0f0c4843dfd301eb9dbb02e9eb3
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: MET-363427
+  image_url: https://images.metmuseum.org/CRDImages/dp/original/DP828314.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/363427
+  creator: Giovanni Battista Piranesi
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-0009
+  page: 01-Destination/center/Pantheon.md
+  path: assets/images/rome-research/met-363427.webp
+  alt: הפנתאון, האובליסק והכיכר בתחריט
+  license: CC0 1.0
+  attribution: Giovanni Battista Piranesi, The Piazza della Rotonda, with the Pantheon and Obelisk (Veduta della Piazza
+    della Rotonda), from "Vedute di Roma", The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1937. CC0 1.0.
+  sha256: 051e1921a8eead8c24b07a5fc7e9adb9bf9fc8b918afcb2e1e249ca44d839b4a
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: MET-363908
+  image_url: https://images.metmuseum.org/CRDImages/dp/original/DP828292.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/363908
+  creator: Giovanni Battista Piranesi
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-0012
+  page: 01-Destination/jewish/Theatre-of-Marcellus.md
+  path: assets/images/rome-research/met-363908.webp
+  alt: קשתות תיאטרון מרקלוס ובנייה מעליהן
+  license: CC0 1.0
+  attribution: Giovanni Battista Piranesi, The Theatre of Marcellus (Teatro di Marcello), from "Vedute di Roma", The Metropolitan
+    Museum of Art, Harris Brisbane Dick Fund, 1937. CC0 1.0.
+  sha256: f7b50a7414f35dc52220fd782df1e0e39d9444acfe986a80b4e31dfd2b451416
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: MET-364374
+  image_url: https://images.metmuseum.org/CRDImages/dp/original/DP828290.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/364374
+  creator: Giovanni Battista Piranesi
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-0052
+  page: 01-Destination/south/Pyramid-of-Cestius.md
+  path: assets/images/rome-research/met-364374.webp
+  alt: פירמידת קסטיוס וצדה של פורטה סן פאולו
+  license: CC0 1.0
+  attribution: Giovanni Battista Piranesi, The Pyramid of Caius Cestius, with the Porta S. Paolo and adjoining road (Veduta
+    del Sepolcro di Cajo Cestio), from "Vedute di Roma", The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1937.
+    CC0 1.0.
+  sha256: 65cdb9eb1ff1d0c903aed3ee8b404eb5c7cd4263b8c57036aef05b56b0b4440b
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: MET-365400
+  image_url: https://images.metmuseum.org/CRDImages/dp/web-large/DP828179.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/365400
+  creator: Giovanni Battista Piranesi
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-1002
+  page: 01-Destination/appia/Tomb-of-the-Scipios.md
+  path: assets/images/rome-research/met-365400.webp
+  alt: תחריט היסטורי מתוך לוח המזהה את קבר הסקיפיונים
+  license: CC0 1.0
+  attribution: 'Giovanni Battista Piranesi, Plate 18: The Tomb of the Scipios (Sepolcro della famiglia de'' Scipioni), from
+    "Alcune Vedute di Archi Trionfali ed altri monumenti inalzati da Romani parte di quali se veggono in Roma e parte per
+    l''Italia", The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1937. CC0 1.0.'
+  sha256: 9752ce55a32bae84384c002dbe3c5c03df255de927ab417d44d965f68f014040
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: MET-367587
+  image_url: https://images.metmuseum.org/CRDImages/dp/original/DP828313.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/367587
+  creator: Giovanni Battista Piranesi
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-0033
+  page: 01-Destination/center/Piazza-Navona.md
+  path: assets/images/rome-research/met-367587.webp
+  alt: פיאצה נאבונה, מזרקת ברניני וכנסיית סנט׳אנייזה
+  license: CC0 1.0
+  attribution: Giovanni Battista Piranesi, The Piazza Navona, Rome, above the ruins of the Circus of Domitian, the Church
+    of Sant Agnese to the right, Bernini's fountain in the center, from "Vedute di Roma", The Metropolitan Museum of Art,
+    Harris Brisbane Dick Fund, 1937. CC0 1.0.
+  sha256: e8afc330a0d0914a6de8f3ef2c9cae7b4158e5c5654aa8ce8916dba8ff0a8755
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: MET-400195
+  image_url: https://images.metmuseum.org/CRDImages/dp/web-large/DP837541.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/400195
+  creator: Giovanni Battista Piranesi
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-1066
+  page: 01-Destination/appia/Caffarella.md
+  path: assets/images/rome-research/met-400195.webp
+  alt: מערת אגריה וקמרונותיה בתחריט
+  license: CC0 1.0
+  attribution: Giovanni Battista Piranesi, View of the fountainhead and the Grotto of Egiria outside the Porta Capena, from
+    "Vedute di Roma", The Metropolitan Museum of Art, Bequest of Phyllis Massar, 2011. CC0 1.0.
+  sha256: 6afc8fa522bf57b52e0323f4e82bd91dbc83a8f12c8ad1d5abfb0badfda885fe
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: COMMONS-stpeter
+  image_url: https://upload.wikimedia.org/wikipedia/commons/f/ff/St_Peters_Basilica_Rome_facade.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:St_Peters_Basilica_Rome_facade.jpg
+  creator: Peter J St B Green
+  license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-0030
+  page: 01-Destination/vatican/St-Peters-Basilica.md
+  path: assets/images/rome-research/commons-stpeter.webp
+  alt: חזית בזיליקת פטרוס הקדוש, הכיפה והאובליסק, כפי שנראו מן הכיכר ב־2002
+  license: CC BY-SA 3.0
+  attribution: Peter J St B Green, St Peters Basilica Rome facade.jpg, Wikimedia Commons, CC BY-SA 3.0 Unported.
+  sha256: 02dacb06ae582f8eb4d39fcb974c8362d3cf7317a2783695259e27db1d1f9508
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: COMMONS-1017
+  image_url: https://upload.wikimedia.org/wikipedia/commons/1/12/Mithraeum_Circus_Maximus.svg
+  source_url: https://commons.wikimedia.org/wiki/File:Mithraeum_Circus_Maximus.svg
+  creator: Joël Thibault
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-1017
+  page: 01-Destination/ancient/Circus-Maximus-Mithraeum.md
+  path: assets/images/rome-research/commons-1017.svg
+  alt: תרשים מיתראום הקירקוס מקסימוס עם חץ צפון וסרגל קנה מידה
+  license: CC BY-SA 4.0
+  attribution: Joël Thibault, Mithraeum Circus Maximus.svg, via Wikimedia Commons. CC BY-SA 4.0.
+  sha256: 235e6b1146ae538f8379d7f3a18171522b957787ccb1669172ea0c5ff77e789b
+  modifications: none
+- asset_id: MET-334673
+  image_url: https://images.metmuseum.org/CRDImages/dp/web-large/DP809165.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/334673
+  creator: Giovanni Battista Cipriani
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-0007
+  page: 01-Destination/center/Trevi-Fountain.md
+  path: assets/images/rome-research/met-334673.webp
+  alt: מזרקת טרווי והכיכר ברישום בגוני אפור
+  license: CC0 1.0
+  attribution: Giovanni Battista Cipriani, The Trevi Fountain, Rome, The Metropolitan Museum of Art, Gift of Alexander B.V.
+    Johnson and Roberta J.M. Olson, 1996. CC0 1.0.
+  sha256: 43816cc1081cf427542527d064d692ca4f92cfd27104c223f3d6e860448a0ba5
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: MET-357039
+  image_url: https://images.metmuseum.org/CRDImages/dp/web-large/DP808768.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/357039
+  creator: Anonymous, French, 18th century
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-0007
+  page: 01-Destination/center/Trevi-Fountain.md
+  path: assets/images/rome-research/met-357039.webp
+  alt: ארבע סקיצות לדמויות נשיות בתכנון למזרקת טרווי
+  license: CC0 1.0
+  attribution: Anonymous, French, 18th century, Design for Female Figures for the Trevi Fountain, The Metropolitan Museum
+    of Art, Gift of Regina Slatkin, 1963. CC0 1.0.
+  sha256: 25a8b59e39b1157ebef52e7c86b339ca6bbf665363836c3060a7ac2a32a71215
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: MET-403674
+  image_url: https://images.metmuseum.org/CRDImages/dp/web-large/DP870757.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/403674
+  creator: Francesco Villamena
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-1112
+  page: 01-Destination/center/Piazza-Farnese.md
+  path: assets/images/rome-research/met-403674.webp
+  alt: ארמון פארנזה בשרטוט אדריכלי איזומטרי חתוך
+  license: CC0 1.0
+  attribution: Francesco Villamena, Farnese Palace, from "Speculum Romanae Magnificentiae", The Metropolitan Museum of Art,
+    Harris Brisbane Dick Fund, 1941. CC0 1.0.
+  sha256: c8e1885bf37b34e237b62722720f8232ec8bca421a72be5ecefc9b07d734d4f4
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: MET-403637
+  image_url: https://images.metmuseum.org/CRDImages/dp/web-large/DP836027.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/403637
+  creator: Anonymous
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-1112
+  page: 01-Destination/center/Piazza-Farnese.md
+  path: assets/images/rome-research/met-403637.webp
+  alt: חצר ארמון פארנזה וקומות הקשתות הפנימיות
+  license: CC0 1.0
+  attribution: Anonymous, Farnese Palace Interior, from "Speculum Romanae Magnificentiae", The Metropolitan Museum of Art,
+    Harris Brisbane Dick Fund, 1941. CC0 1.0.
+  sha256: dada5c85ae6026b5fef4086b946311d4b751d50fac2bcc606b5bff71c0d02418
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: MET-414807
+  image_url: https://images.metmuseum.org/CRDImages/dp/web-large/DP826505.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/414807
+  creator: Antonio Tempesta
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-0049
+  page: 01-Destination/south/Santa-Sabina.md
+  path: assets/images/rome-research/met-414807.webp
+  alt: מפת רומא היסטורית ובה סנטה סבינה, הטיבר ומרחצאות קרקלה
+  license: CC0 1.0
+  attribution: Antonio Tempesta, Plan of the City of Rome. Part 5 with the Baths of Caracalla, the Santa Sabina and Part
+    of the Tiber, The Metropolitan Museum of Art, Edward Pearce Casey Fund, 1983. CC0 1.0.
+  sha256: be4a976155ce113e7bfb7241ba24ca807821c1a4f08703f2dc95041dc620ac55
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: MET-416047
+  image_url: https://images.metmuseum.org/CRDImages/dp/web-large/DP831895.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/416047
+  creator: Giovanni Battista Piranesi
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-1086
+  page: 01-Destination/appia/Appia-Regional-Park.md
+  path: assets/images/rome-research/met-416047.webp
+  alt: אבני הריצוף של הדרך האפית בתחריט פיראנזי
+  license: CC0 1.0
+  attribution: Giovanni Battista Piranesi, View of the stone pavement of the Appian Way (Veduta dell'antica Via Appia),
+    from "Le Antichità Romane", The Metropolitan Museum of Art, Bequest of Phyllis Massar, 2011. CC0 1.0.
+  sha256: d8aff91a6c16eedb0234921656ca5d8510bdd147da215ec70beb357e6ff0cab4
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: MET-416051
+  image_url: https://images.metmuseum.org/CRDImages/dp/web-large/DP831888.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/416051
+  creator: Giovanni Battista Piranesi
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-1086
+  page: 01-Destination/appia/Appia-Regional-Park.md
+  path: assets/images/rome-research/met-416051.webp
+  alt: תכנית, חתך וחזית של קבר לאורך הדרך האפית
+  license: CC0 1.0
+  attribution: Giovanni Battista Piranesi, Plan of a tomb on the Appian Way in Vigna Buonamici (Pianta di un sepolcro sull'antica
+    Via Appia nella Vigna Buonamici), from "Le Antichità Romane", The Metropolitan Museum of Art, Bequest of Phyllis Massar,
+    2011. CC0 1.0.
+  sha256: 24a5245371e196193c3457ab60c64ec4a220852927b3d68eeeaecba02099c7c8
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: MET-364918
+  image_url: https://images.metmuseum.org/CRDImages/dp/web-large/DP109547.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/364918
+  creator: Simon Felice
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-0044
+  page: 01-Destination/north/Villa-Borghese.md
+  path: assets/images/rome-research/met-364918.webp
+  alt: מבט מלמעלה על וילה בורגזה, הגנים והשבילים
+  license: CC0 1.0
+  attribution: Simon Felice, View of the Villa Borghese, The Metropolitan Museum of Art, The Elisha Whittelsey Collection,
+    The Elisha Whittelsey Fund, 1961. CC0 1.0.
+  sha256: 35c77c70f905f458179e14f8a3c096cc268172c546ea25ab46362a7ade7bffe2
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: MET-841585
+  image_url: https://images.metmuseum.org/CRDImages/dp/web-large/DP-19933-001.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/841585
+  creator: William James Müller
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-0044
+  page: 01-Destination/north/Villa-Borghese.md
+  path: assets/images/rome-research/met-841585.webp
+  alt: אורני מטרייה בווילה בורגזה בציור בצבעי מים
+  license: CC0 1.0
+  attribution: William James Müller, Umbrella pines in the Villa Borghese, Rome, The Metropolitan Museum of Art, Harry G.
+    Sperling Fund, 2020. CC0 1.0.
+  sha256: a6e09519afdb6364163d4be8c00f6ba37e6c18ea3df4a0b59db24d785dc8e60e
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: MET-834929
+  image_url: https://images.metmuseum.org/CRDImages/ph/web-large/TR.305.2.2019.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/834929
+  creator: Pietro Dovizielli
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-0029
+  page: 01-Destination/center/Spanish-Steps.md
+  path: assets/images/rome-research/met-834929.webp
+  alt: המדרגות הספרדיות וכנסיית טריניטה דיי מונטי בתצלום מן המאה ה־19
+  license: CC0 1.0
+  attribution: Pietro Dovizielli, [Spanish Steps, Rome], The Metropolitan Museum of Art, Gift of W. Bruce and Delaney H.
+    Lundberg, in celebration of the Museum’s 150th Anniversary, 2019. CC0 1.0.
+  sha256: b4b4bd8722c59f6dea871967630b864d97ad5b9baf2b673904392be7366c13fe
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: MET-382556
+  image_url: https://images.metmuseum.org/CRDImages/dp/web-large/DP169128.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/382556
+  creator: Jacob Wilhelm Mechau
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-0054
+  page: 01-Destination/south/Monte-Testaccio.md
+  path: assets/images/rome-research/met-382556.webp
+  alt: פונדק בין עצים במונטה טסטאצ׳ו בתחריט מ־1793
+  license: CC0 1.0
+  attribution: Jacob Wilhelm Mechau, A Tavern at Monte Testaccio, The Metropolitan Museum of Art, Gift of Mrs. John H. Sichel,
+    1966. CC0 1.0.
+  sha256: 8642afb4d20e3f123cf7c63219247ae5e5efcf409d31619585d4e18f49a2c8e6
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: MET-268996
+  image_url: https://images.metmuseum.org/CRDImages/ph/web-large/DP115786.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/268996
+  creator: Unknown
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-0033
+  page: 01-Destination/center/Piazza-Navona.md
+  path: assets/images/rome-research/met-268996.webp
+  alt: פיאצה נאבונה והאובליסק בתצלום משנות ה־1850
+  license: CC0 1.0
+  attribution: Unknown, [Piazza Navona, Rome], The Metropolitan Museum of Art, David Hunter McAlpin Fund, 1946. CC0 1.0.
+  sha256: 9feac02f684f449964132308b76a80990795cc78fd03e4d276ceffdcf3772313
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: RIJKS-0006
+  image_url: https://iiif.micr.io/EHQYH/full/1200,/0/default.jpg
+  source_url: https://www.rijksmuseum.nl/en/collection/object/Facade-van-Palazzo-Venezia-te-Rome--9a5b50c2f2c393ed191545138e249e74
+  creator: Jacobus Laurus
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  verification_date: '2026-12-03'
+  entry_id: PLACE-0006
+  page: 01-Destination/center/Piazza-Venezia.md
+  path: assets/images/rome-research/rijks-0006.webp
+  alt: חזית ארמון ונציה בתחריט
+  license: Public Domain
+  attribution: Jacobus Laurus, Façade van Palazzo Venezia te Rome, Rijksmuseum. Public Domain Mark 1.0.
+  sha256: 15d412f68ca66159e1cafbb7a27770edc1b5b257c6131f85ca3c3e5b954b750e
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: RIJKS-0008
+  image_url: https://iiif.micr.io/cvmUZ/full/1200,/0/default.jpg
+  source_url: https://www.rijksmuseum.nl/en/collection/object/Resten-van-de-Tempel-van-Hadrianus-te-Rome--758b25ede0c94154afdd3c71ade1ee4f
+  creator: Giovanni Battista Piranesi
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  verification_date: '2026-12-03'
+  entry_id: PLACE-0008
+  page: 01-Destination/center/Piazza-di-Pietra.md
+  path: assets/images/rome-research/rijks-0008.webp
+  alt: שרידי מקדש אדריאנוס בכיכר די פייטרה
+  license: Public Domain
+  attribution: Giovanni Battista Piranesi, Resten van de Tempel van Hadrianus te Rome, Rijksmuseum. Public Domain Mark 1.0.
+  sha256: 7f75d00c9ff1e64357bafde56ffd217bb03383f9a0c2961037ea36ec5a52d6a2
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: RIJKS-0011
+  image_url: https://iiif.micr.io/eegEg/full/1200,/0/default.jpg
+  source_url: https://www.rijksmuseum.nl/en/collection/object/Fontana-delle-Tartarughe-te-Rome--9b37efac0d218e3ae34f669484c19f89
+  creator: Domenico Parasacchi
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  verification_date: '2026-12-03'
+  entry_id: PLACE-0011
+  page: 01-Destination/jewish/Turtle-Fountain.md
+  path: assets/images/rome-research/rijks-0011.webp
+  alt: מזרקת הצבים בכיכר מאטיי בתחריט מ־1637
+  license: Public Domain
+  attribution: Domenico Parasacchi, Fontana delle Tartarughe te Rome, Rijksmuseum. Public Domain Mark 1.0.
+  sha256: 58add5fd312763ed995c0f2409d936239b6dfd3eb5e633bfcc83bdbfa2818ada
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: RIJKS-0028
+  image_url: https://iiif.micr.io/DtiyS/full/1200,/0/default.jpg
+  source_url: https://www.rijksmuseum.nl/en/collection/object/Markten-van-Trajanus-en-Zuil-van-Trajanus-te-Rome--b6962614bf079b56216b546838e7d516
+  creator: Giovanni Battista Piranesi
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  verification_date: '2026-12-03'
+  entry_id: PLACE-0028
+  page: 01-Destination/museums/Trajans-Markets.md
+  path: assets/images/rome-research/rijks-0028.webp
+  alt: שני תחריטים של שוקי טריאנוס ועמוד טריאנוס
+  license: Public Domain
+  attribution: Giovanni Battista Piranesi, Markten van Trajanus en Zuil van Trajanus te Rome, Rijksmuseum. Public Domain
+    Mark 1.0.
+  sha256: 186bf9deac208a0362ac1e2b70a3fc3a4b2bf2d2621f2fc7eeddc7e6065eb64e
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: RIJKS-0034
+  image_url: https://iiif.micr.io/TyjMK/full/1200,/0/default.jpg
+  source_url: https://www.rijksmuseum.nl/en/collection/object/Drie-voorstellingen-van-het-Stadion-van-Domitianus-te-Rome--37837cad4c575c79e3d51cff8b80e766
+  creator: Giovanni Battista Piranesi
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  verification_date: '2026-12-03'
+  entry_id: PLACE-0034
+  page: 01-Destination/center/Stadium-of-Domitian.md
+  path: assets/images/rome-research/rijks-0034.webp
+  alt: תכנית ופרטי בנייה של אצטדיון דומיטיאנוס
+  license: Public Domain
+  attribution: Giovanni Battista Piranesi, Drie voorstellingen van het Stadion van Domitianus te Rome, Rijksmuseum. Public
+    Domain Mark 1.0.
+  sha256: ca8e8b9386ecd24ca0f7121a9be2e80db4a28a7d1eb8e52058d46b9119b7c8e3
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: RIJKS-0040
+  image_url: https://iiif.micr.io/KRadD/full/1200,/0/default.jpg
+  source_url: https://www.rijksmuseum.nl/en/collection/object/Circus-van-Maxentius-te-Rome--10d23a6c1841dc9751fdf0b32f6a03df
+  creator: Étienne Dupérac
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  verification_date: '2026-12-03'
+  entry_id: PLACE-0040
+  page: 01-Destination/appia/Villa-of-Maxentius.md
+  path: assets/images/rome-research/rijks-0040.webp
+  alt: זירת מקסנטיוס ושרידיה בתחריט היסטורי
+  license: Public Domain
+  attribution: Étienne Dupérac, Circus van Maxentius te Rome, Rijksmuseum. Public Domain Mark 1.0.
+  sha256: dce5fb55b74cf800975a6fc92fe75760c71cae112aee92e77c5f67369596bf80
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: RIJKS-0041
+  image_url: https://iiif.micr.io/bCnab/full/1200,/0/default.jpg
+  source_url: https://www.rijksmuseum.nl/en/collection/object/Aquaduct-Aqua-Claudia-te-Rome--f4942f8b8292e3c6a4343011064d160c
+  creator: Giovanni Battista Piranesi
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  verification_date: '2026-12-03'
+  entry_id: PLACE-0041
+  page: 01-Destination/appia/Park-of-the-Aqueducts.md
+  path: assets/images/rome-research/rijks-0041.webp
+  alt: קשתות אמת המים אקווה קלאודיה בתחריט
+  license: Public Domain
+  attribution: Giovanni Battista Piranesi, Aquaduct Aqua Claudia te Rome, Rijksmuseum. Public Domain Mark 1.0.
+  sha256: 14b79c0d8c6cf49029899e1d94681660287f255666ec20adbf87e1bcc0bcd9c2
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: RIJKS-1113
+  image_url: https://iiif.micr.io/LjjvJ/full/1200,/0/default.jpg
+  source_url: https://www.rijksmuseum.nl/en/collection/object/San-Luigi-dei-Francesi-te-Rome--6a285f2b433887673c0e9225589d15c4
+  creator: Giovanni Maria Cassini, after Jean Barbault
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  verification_date: '2026-12-03'
+  entry_id: PLACE-1113
+  page: 01-Destination/center/San-Luigi-dei-Francesi.md
+  path: assets/images/rome-research/rijks-1113.webp
+  alt: חזית סן לואיג׳י דיי פרנצ׳זי ובנייני הרחוב
+  license: Public Domain
+  attribution: Giovanni Maria Cassini, after Jean Barbault, San Luigi dei Francesi te Rome, Rijksmuseum. Public Domain Mark
+    1.0.
+  sha256: 4404985faab4fb9f686e0f80e0349cba0e728a809964e204d7e5893a49e147c8
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: RIJKS-1115
+  image_url: https://iiif.micr.io/cWtNM/full/1200,/0/default.jpg
+  source_url: https://www.rijksmuseum.nl/en/collection/object/Santa-Maria-della-Vittoria-te-Rome--7d277c760174b1eb8cd8cb1245c82ac4
+  creator: Giovanni Battista Falda
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  verification_date: '2026-12-03'
+  entry_id: PLACE-1115
+  page: 01-Destination/north/Santa-Maria-della-Vittoria.md
+  path: assets/images/rome-research/rijks-1115.webp
+  alt: חזית סנטה מריה דלה ויטוריה והמבנים הסמוכים
+  license: Public Domain
+  attribution: Giovanni Battista Falda, Santa Maria della Vittoria te Rome, Rijksmuseum. Public Domain Mark 1.0.
+  sha256: 5cc40399d2802b094392e0e1cb242b00c4a6ed98ff5fcd93e6f42f46cf1ed931
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: MET-363418
+  image_url: https://images.metmuseum.org/CRDImages/dp/web-large/DP828311.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/363418
+  creator: Giovanni Battista Piranesi
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-0029
+  page: 01-Destination/center/Spanish-Steps.md
+  path: assets/images/rome-research/met-363418.webp
+  alt: כיכר ספרד והמדרגות בתחריט של פיראנזי
+  license: CC0 1.0
+  attribution: Giovanni Battista Piranesi, The Piazza di Spagna (Veduta di Piazza di Spagna), The Metropolitan Museum of
+    Art, Gift of Edward W. Root, Elihu Root Jr. and Mrs. Ulysses S. Grant III, 1937. CC0 1.0.
+  sha256: 6bb0664721fb18abb20ce5b9afae9d0353dd2247715a4d94a0359b5b5fc4977d
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: MET-367587
+  image_url: https://images.metmuseum.org/CRDImages/dp/original/DP828313.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/367587
+  creator: Giovanni Battista Piranesi
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-0035
+  page: 01-Destination/center/Fountain-of-Four-Rivers.md
+  path: assets/images/rome-research/met-367587.webp
+  alt: מזרקת ארבעת הנהרות במרכז פיאצה נאבונה בתחריט של פיראנזי
+  license: CC0 1.0
+  attribution: Giovanni Battista Piranesi, The Piazza Navona, Rome, above the ruins of the Circus of Domitian, the Church
+    of Sant Agnese to the right, Bernini's fountain in the center, from "Vedute di Roma", The Metropolitan Museum of Art,
+    Harris Brisbane Dick Fund, 1937. CC0 1.0.
+  sha256: e8afc330a0d0914a6de8f3ef2c9cae7b4158e5c5654aa8ce8916dba8ff0a8755
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: MET-367587
+  image_url: https://images.metmuseum.org/CRDImages/dp/original/DP828313.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/367587
+  creator: Giovanni Battista Piranesi
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-02'
+  entry_id: PLACE-0036
+  page: 01-Destination/center/Sant-Agnese-in-Agone.md
+  path: assets/images/rome-research/met-367587.webp
+  alt: כנסיית סנט׳אנייזה אין אגונה לצד המזרקה בפיאצה נאבונה בתחריט של פיראנזי
+  license: CC0 1.0
+  attribution: Giovanni Battista Piranesi, The Piazza Navona, Rome, above the ruins of the Circus of Domitian, the Church
+    of Sant Agnese to the right, Bernini's fountain in the center, from "Vedute di Roma", The Metropolitan Museum of Art,
+    Harris Brisbane Dick Fund, 1937. CC0 1.0.
+  sha256: e8afc330a0d0914a6de8f3ef2c9cae7b4158e5c5654aa8ce8916dba8ff0a8755
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך

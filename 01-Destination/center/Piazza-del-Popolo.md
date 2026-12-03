@@ -33,6 +33,14 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![האובליסק והכנסיות בכיכר פופולו](../../assets/images/rome-research/met-362729.webp)
+
+**תחריט היסטורי – האובליסק והכנסיות בכיכר פופולו**
+
+Giovanni Battista Piranesi, The Piazza del Popolo (Veduta della Piazza del Popolo), from "Vedute di Roma", The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1937. CC0 1.0. · [מקור](<https://www.metmuseum.org/art/collection/search/362729>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
 ## מקורות
 
 - [Trident, obelisk, twin churches, Valadier, fountains, gate, Nero legend and access caveat.](https://www.turismoroma.it/en/places/piazza-del-popolo)

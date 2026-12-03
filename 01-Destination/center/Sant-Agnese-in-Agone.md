@@ -30,6 +30,14 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![כנסיית סנט׳אנייזה אין אגונה לצד המזרקה בפיאצה נאבונה בתחריט של פיראנזי](../../assets/images/rome-research/met-367587.webp)
+
+**תחריט היסטורי – כנסיית סנט׳אנייזה אין אגונה לצד המזרקה בפיאצה נאבונה בתחריט של פיראנזי**
+
+Giovanni Battista Piranesi, The Piazza Navona, Rome, above the ruins of the Circus of Domitian, the Church of Sant Agnese to the right, Bernini's fountain in the center, from "Vedute di Roma", The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1937. CC0 1.0. · [מקור](<https://www.metmuseum.org/art/collection/search/367587>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
 ## מקורות
 
 - [Rainaldi, Borromini, architectural plan, changes and Bernini later supervision.](https://www.santagneseinagone.org/en/baroque-architecture/)

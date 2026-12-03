@@ -30,6 +30,14 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![קשתות אמת המים אקווה קלאודיה בתחריט](../../assets/images/rome-research/rijks-0041.webp)
+
+**תחריט היסטורי – קשתות אמת המים אקווה קלאודיה בתחריט**
+
+Giovanni Battista Piranesi, Aquaduct Aqua Claudia te Rome, Rijksmuseum. Public Domain Mark 1.0. · [מקור](<https://www.rijksmuseum.nl/en/collection/object/Aquaduct-Aqua-Claudia-te-Rome--f4942f8b8292e3c6a4343011064d160c>) · [Public Domain](<https://creativecommons.org/publicdomain/mark/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
 ## מקורות
 
 - [Aqueducts, medieval channel, free access and transport](https://www.parcoarcheologicoappiaantica.it/luoghi/via-appia-antica/parco-degli-acquedotti-via-lemonia/)

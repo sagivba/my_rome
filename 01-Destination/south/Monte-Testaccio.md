@@ -31,6 +31,14 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![פונדק בין עצים במונטה טסטאצ׳ו בתחריט מ־1793](../../assets/images/rome-research/met-382556.webp)
+
+**תחריט היסטורי – פונדק בין עצים במונטה טסטאצ׳ו בתחריט מ־1793**
+
+Jacob Wilhelm Mechau, A Tavern at Monte Testaccio, The Metropolitan Museum of Art, Gift of Mrs. John H. Sichel, 1966. CC0 1.0. · [מקור](<https://www.metmuseum.org/art/collection/search/382556>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
 ## מקורות
 
 - [Amphora dumps, stratigraphy, access and safety](https://www.sovraintendenzaroma.it/i_luoghi/roma_antica/monumenti/monte_testaccio)

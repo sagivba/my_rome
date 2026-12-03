@@ -29,6 +29,14 @@ location:
 ## מידע מעשי והנדסת עיר
 הכיכר היא מרחב ציבורי, אך אינה רחבה פנויה ומישורית לכל אורכה. לפי אתר העירייה עבודות Metro C החלו כאן ב־18.10.2023; יש לבדוק מעברים זמניים, תחנות ואזורי גידור לפני הליכה. אין להיכנס לשטח העבודה או להניח שתחנת ונציה כבר פעילה.
 
+## תמונות
+
+![חזית ארמון ונציה בתחריט](../../assets/images/rome-research/rijks-0006.webp)
+
+**תחריט היסטורי – חזית ארמון ונציה בתחריט**
+
+Jacobus Laurus, Façade van Palazzo Venezia te Rome, Rijksmuseum. Public Domain Mark 1.0. · [מקור](<https://www.rijksmuseum.nl/en/collection/object/Facade-van-Palazzo-Venezia-te-Rome--9a5b50c2f2c393ed191545138e249e74>) · [Public Domain](<https://creativecommons.org/publicdomain/mark/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
 ## מקורות
 
 - [Palazzo Venezia, reshaping of square, Unknown Soldier, Palazzo Bonaparte, Metro C works.](https://www.turismoroma.it/en/places/piazza-venezia)

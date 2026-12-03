@@ -34,6 +34,20 @@ location:
 
 הכיכר היא מרחב ציבורי. הכניסה לכנסייה או לשרידי האצטדיון שבתת־הקרקע היא ביקור נפרד, בתנאים של כל אתר.
 
+## תמונות
+
+![פיאצה נאבונה, מזרקת ברניני וכנסיית סנט׳אנייזה](../../assets/images/rome-research/met-367587.webp)
+
+**תחריט היסטורי – פיאצה נאבונה, מזרקת ברניני וכנסיית סנט׳אנייזה**
+
+Giovanni Battista Piranesi, The Piazza Navona, Rome, above the ruins of the Circus of Domitian, the Church of Sant Agnese to the right, Bernini's fountain in the center, from "Vedute di Roma", The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1937. CC0 1.0. · [מקור](<https://www.metmuseum.org/art/collection/search/367587>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
+![פיאצה נאבונה והאובליסק בתצלום משנות ה־1850](../../assets/images/rome-research/met-268996.webp)
+
+**תצלום היסטורי – פיאצה נאבונה והאובליסק בתצלום משנות ה־1850**
+
+Unknown, \[Piazza Navona, Rome\], The Metropolitan Museum of Art, David Hunter McAlpin Fund, 1946. CC0 1.0. · [מקור](<https://www.metmuseum.org/art/collection/search/268996>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
 ## מקורות
 
 - [עיריית רומא: פיאצה נאבונה](https://www.turismoroma.it/en/places/navona-square)

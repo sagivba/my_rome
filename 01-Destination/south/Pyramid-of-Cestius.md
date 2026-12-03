@@ -31,6 +31,14 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![פירמידת קסטיוס וצדה של פורטה סן פאולו](../../assets/images/rome-research/met-364374.webp)
+
+**תחריט היסטורי – פירמידת קסטיוס וצדה של פורטה סן פאולו**
+
+Giovanni Battista Piranesi, The Pyramid of Caius Cestius, with the Porta S. Paolo and adjoining road (Veduta del Sepolcro di Cajo Cestio), from "Vedute di Roma", The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1937. CC0 1.0. · [מקור](<https://www.metmuseum.org/art/collection/search/364374>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
 ## מקורות
 
 - [Testament, construction, measurements, burial chamber and controlled access](https://soprintendenzaspecialeroma.it/luoghi/piramide-di-caio-cestio/)

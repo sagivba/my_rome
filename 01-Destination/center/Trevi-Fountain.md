@@ -31,6 +31,20 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![מזרקת טרווי והכיכר ברישום בגוני אפור](../../assets/images/rome-research/met-334673.webp)
+
+**רישום היסטורי – מזרקת טרווי והכיכר ברישום בגוני אפור**
+
+Giovanni Battista Cipriani, The Trevi Fountain, Rome, The Metropolitan Museum of Art, Gift of Alexander B.V. Johnson and Roberta J.M. Olson, 1996. CC0 1.0. · [מקור](<https://www.metmuseum.org/art/collection/search/334673>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
+![ארבע סקיצות לדמויות נשיות בתכנון למזרקת טרווי](../../assets/images/rome-research/met-357039.webp)
+
+**דימוי היסטורי – ארבע סקיצות לדמויות נשיות בתכנון למזרקת טרווי**
+
+Anonymous, French, 18th century, Design for Female Figures for the Trevi Fountain, The Metropolitan Museum of Art, Gift of Regina Slatkin, 1963. CC0 1.0. · [מקור](<https://www.metmuseum.org/art/collection/search/357039>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
 ## מקורות
 
 - [Aqua Virgo, Salvi/Pannini, Ocean figure, aqueduct reliefs and coin tradition.](https://www.turismoroma.it/en/places/trevi-fountain)

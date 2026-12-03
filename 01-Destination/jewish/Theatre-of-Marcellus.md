@@ -30,6 +30,14 @@ location:
 ## מה לחפש ומידע מעשי
 המעבר בין הקשתות העתיקות לקירות הארמון המאוחר ממחיש שינוי שימוש במשך מאות שנים. גם מקדשי אפולו סוסיאנוס ובלונה סמוכים. העירייה מתירה צפייה בתיאטרון מבחוץ בלבד ומציינת מעבר הולכי רגל לכיוון פורטיקו אוקטביה; אין להסיק כניסה לארמון או לחללים הפנימיים.
 
+## תמונות
+
+![קשתות תיאטרון מרקלוס ובנייה מעליהן](../../assets/images/rome-research/met-363908.webp)
+
+**תחריט היסטורי – קשתות תיאטרון מרקלוס ובנייה מעליהן**
+
+Giovanni Battista Piranesi, The Theatre of Marcellus (Teatro di Marcello), from "Vedute di Roma", The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1937. CC0 1.0. · [מקור](<https://www.metmuseum.org/art/collection/search/363908>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
 ## מקורות
 
 - [Caesar/Augustus, layers, structural systems, capacity estimate and exterior access.](https://www.turismoroma.it/en/places/theatre-marcellus)

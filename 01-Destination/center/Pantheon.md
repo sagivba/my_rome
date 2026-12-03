@@ -31,6 +31,14 @@ location:
 
 הפנתאון משמש גם בזיליקה פעילה, ולכן שעות הביקור עשויות להשתנות. בדקו שעות וכרטיסים דרך הקישור הרשמי לפני ההגעה.
 
+## תמונות
+
+![הפנתאון, האובליסק והכיכר בתחריט](../../assets/images/rome-research/met-363427.webp)
+
+**תחריט היסטורי – הפנתאון, האובליסק והכיכר בתחריט**
+
+Giovanni Battista Piranesi, The Piazza della Rotonda, with the Pantheon and Obelisk (Veduta della Piazza della Rotonda), from "Vedute di Roma", The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1937. CC0 1.0. · [מקור](<https://www.metmuseum.org/art/collection/search/363427>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
 ## מקורות
 
 - [עיריית רומא: אדריכלות הפנתאון ופרטי ביקור](https://turismoroma.it/en/node/1107)

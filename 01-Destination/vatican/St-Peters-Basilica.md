@@ -31,6 +31,20 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![חזית בזיליקת פטרוס הקדוש, הכיפה והאובליסק, כפי שנראו מן הכיכר ב־2002](../../assets/images/rome-research/commons-stpeter.webp)
+
+**תצלום משנת 2002 – חזית בזיליקת פטרוס הקדוש, הכיפה והאובליסק, כפי שנראו מן הכיכר ב־2002**
+
+Peter J St B Green, St Peters Basilica Rome facade.jpg, Wikimedia Commons, CC BY-SA 3.0 Unported. · [מקור](<https://commons.wikimedia.org/wiki/File:St_Peters_Basilica_Rome_facade.jpg>) · [CC BY-SA 3.0 Unported](<https://creativecommons.org/licenses/by-sa/3.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
+![כיכר פטרוס הקדוש, הקולונדות והבזיליקה](../../assets/images/rome-research/met-363079.webp)
+
+**תחריט היסטורי – כיכר פטרוס הקדוש, הקולונדות והבזיליקה**
+
+Giovanni Battista Piranesi, View of St. Peter's Basilica and Piazza in the Vatican, from Vedute di Roma (Roman Views), The Metropolitan Museum of Art, Gift of Edward W. Root, Elihu Root Jr. and Mrs. Ulysses S. Grant III, 1937. CC0 1.0. · [מקור](<https://www.metmuseum.org/art/collection/search/363079>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
 ## מקורות
 
 - [Foundation in 1506, successive architects and Bernini square](https://www.basilicasanpietro.va/en/san-pietro/the-basilica)

@@ -33,6 +33,14 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![חזית סן לואיג׳י דיי פרנצ׳זי ובנייני הרחוב](../../assets/images/rome-research/rijks-1113.webp)
+
+**דימוי היסטורי – חזית סן לואיג׳י דיי פרנצ׳זי ובנייני הרחוב**
+
+Giovanni Maria Cassini, after Jean Barbault, San Luigi dei Francesi te Rome, Rijksmuseum. Public Domain Mark 1.0. · [מקור](<https://www.rijksmuseum.nl/en/collection/object/San-Luigi-dei-Francesi-te-Rome--6a285f2b433887673c0e9225589d15c4>) · [Public Domain](<https://creativecommons.org/publicdomain/mark/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
 ## מקורות
 
 - [Foundation, architect, facade, interior, chapel and location.](https://www.turismoroma.it/en/places/san-luigi-dei-francesi-st-louis-french)
