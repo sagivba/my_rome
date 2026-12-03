@@ -30,6 +30,12 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![צ׳נטרלה מונטמרטיני ברומא](../../assets/images/rome-json/place-0056.webp)
+
+Carole Raddato (Following Hadrian) — Centrale Montemartini, Rome (31781285934).jpg — Wikimedia Commons — CC BY-SA 2.0 · [מקור](<https://commons.wikimedia.org/wiki/File:Centrale_Montemartini%2C_Rome_%2831781285934%29.jpg>) · [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0/>) · המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
+
 ## מקורות
 
 - [1997 exhibition and permanent museum in 2001](https://centralemontemartini.org/en/il_museo/storia_del_museo)

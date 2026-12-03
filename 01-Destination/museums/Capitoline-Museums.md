@@ -31,6 +31,12 @@ location:
 
 הכניסה למוזיאונים מכיכר הקמפידוליו. בדקו בדף המוזיאונים את שעות הפתיחה, הכרטיסים והשינויים בתצוגה לפני הביקור.
 
+## תמונות
+
+![ארמון הקונסרבטורים, חלק מהמוזיאונים הקפיטוליניים](../../assets/images/rome-json/place-0005.webp)
+
+Ypsilon from Finland — Capitoline museum - Palazzo dei Conservatori.jpg — Wikimedia Commons — CC0 1.0 · [מקור](<https://commons.wikimedia.org/wiki/File:Capitoline_museum_-_Palazzo_dei_Conservatori.jpg>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
+
 ## מקורות
 
 - [תולדות האוסף](https://museicapitolini.org/en/gruppo-infopage/historia-del-museo)

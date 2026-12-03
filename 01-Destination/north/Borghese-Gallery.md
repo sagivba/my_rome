@@ -30,6 +30,12 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![חזית גלריה בורגזה](../../assets/images/rome-json/place-0045.webp)
+
+Alessio Damato (Alejo2083) — Galleria borghese facade.jpg — Wikimedia Commons — CC BY-SA 3.0 · [מקור](<https://commons.wikimedia.org/wiki/File:Galleria_borghese_facade.jpg>) · [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>) · המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
+
 ## מקורות
 
 - [Collection history and artists](https://www.turismoroma.it/en/places/borghese-gallery)

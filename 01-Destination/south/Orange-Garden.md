@@ -31,6 +31,12 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![גן התפוזים ברומא](../../assets/images/rome-json/place-0048.webp)
+
+Bex-Lemon — Giardino degli aranci (Roma).jpg — Wikimedia Commons — CC BY-SA 4.0 · [מקור](<https://commons.wikimedia.org/wiki/File:Giardino_degli_aranci_%28Roma%29.jpg>) · [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>) · המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
+
 ## מקורות
 
 - [Savelli walls, 1932 garden, medieval traces, Dominican orange tradition](https://turismoroma.it/it/luoghi/parco-savello-o-giardino-degli-aranci)

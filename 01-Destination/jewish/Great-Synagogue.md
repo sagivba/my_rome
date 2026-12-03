@@ -32,6 +32,12 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![בית הכנסת הגדול של רומא](../../assets/images/rome-json/place-0015.webp)
+
+Livioandronico2013 — Great Synagogue of Rome.jpg — Wikimedia Commons — CC BY-SA 4.0 · [מקור](<https://commons.wikimedia.org/wiki/File:Great_Synagogue_of_Rome.jpg>) · [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>) · המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
+
 ## מקורות
 
 - [1904 building, architects, square-based aluminum-covered dome and interior.](https://museoebraico.roma.it/en/the-synagogues/)

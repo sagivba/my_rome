@@ -33,6 +33,12 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![מוזיאון קרלו בילוטי ברומא](../../assets/images/rome-json/place-1039.webp)
+
+Krzysztof Golik (Tournasol7) — Museo Carlo Bilotti in Rome.jpg — Wikimedia Commons — CC BY-SA 4.0 · [מקור](<https://commons.wikimedia.org/wiki/File:Museo_Carlo_Bilotti_in_Rome.jpg>) · [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>) · המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
+
 ## מקורות
 
 - [גלגולי המבנה, תרומה, אוסף ושעות](https://www.turismoroma.it/en/places/carlo-bilotti-museum)

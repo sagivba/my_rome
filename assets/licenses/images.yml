@@ -633,3 +633,145 @@ images:
     Harris Brisbane Dick Fund, 1937. CC0 1.0.
   sha256: e8afc330a0d0914a6de8f3ef2c9cae7b4158e5c5654aa8ce8916dba8ff0a8755
   modifications: המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+- asset_id: COMMONS-JSON-PERSON-0001
+  entry_id: PERSON-0001
+  page: 70-People/people/Hadrian.md
+  path: assets/images/rome-json/person-0001.webp
+  image_url: https://upload.wikimedia.org/wikipedia/commons/5/57/Hadrian_bust.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Hadrian_bust.jpg
+  creator: ChrisO
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  verification_date: '2026-12-03'
+  alt: פסל ראש של הקיסר אדריאנוס
+  attribution: ChrisO (מעלה הקובץ המקורי) · Wikimedia Commons
+  sha256: c05cb451b4e64b1981a0fa851ac56dc78529b3562bb7d90c6a92f63b753e4618
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
+- asset_id: COMMONS-JSON-PLACE-0015
+  entry_id: PLACE-0015
+  page: 01-Destination/jewish/Great-Synagogue.md
+  path: assets/images/rome-json/place-0015.webp
+  image_url: https://upload.wikimedia.org/wikipedia/commons/2/29/Great_Synagogue_of_Rome.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Great_Synagogue_of_Rome.jpg
+  creator: Livioandronico2013
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  verification_date: '2026-12-03'
+  alt: בית הכנסת הגדול של רומא
+  attribution: Livioandronico2013 — Great Synagogue of Rome.jpg — Wikimedia Commons — CC BY-SA 4.0
+  sha256: 6e5d094e9c4d66293a188b10e7f524b2a1b29064eddfce32236dc39d5f10e30b
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
+- asset_id: COMMONS-JSON-PLACE-0031
+  entry_id: PLACE-0031
+  page: 01-Destination/vatican/Vatican-Museums.md
+  path: assets/images/rome-json/place-0031.webp
+  image_url: https://upload.wikimedia.org/wikipedia/commons/6/69/Vatican_Museums_-_Entrance.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Vatican_Museums_-_Entrance.jpg
+  creator: Livioandronico2013
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  verification_date: '2026-12-03'
+  alt: הכניסה למוזיאוני הוותיקן
+  attribution: Livioandronico2013 — Vatican Museums - Entrance.jpg — Wikimedia Commons — CC BY-SA 4.0
+  sha256: 4ad251a233f10b229cc4cb8e00ea7f4084eb29784a8c3ff73b61b568604d74b6
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
+- asset_id: COMMONS-JSON-PLACE-0045
+  entry_id: PLACE-0045
+  page: 01-Destination/north/Borghese-Gallery.md
+  path: assets/images/rome-json/place-0045.webp
+  image_url: https://upload.wikimedia.org/wikipedia/commons/5/5d/Galleria_borghese_facade.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Galleria_borghese_facade.jpg
+  creator: Alessio Damato (Alejo2083)
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  verification_date: '2026-12-03'
+  alt: חזית גלריה בורגזה
+  attribution: Alessio Damato (Alejo2083) — Galleria borghese facade.jpg — Wikimedia Commons — CC BY-SA 3.0
+  sha256: 5aa2d359657ff77f15394804babf2cd415df06d8885502d66d0a2cf064d717dc
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
+- asset_id: COMMONS-JSON-PLACE-0048
+  entry_id: PLACE-0048
+  page: 01-Destination/south/Orange-Garden.md
+  path: assets/images/rome-json/place-0048.webp
+  image_url: https://upload.wikimedia.org/wikipedia/commons/c/ca/Giardino_degli_aranci_%28Roma%29.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Giardino_degli_aranci_%28Roma%29.jpg
+  creator: Bex-Lemon
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  verification_date: '2026-12-03'
+  alt: גן התפוזים ברומא
+  attribution: Bex-Lemon — Giardino degli aranci (Roma).jpg — Wikimedia Commons — CC BY-SA 4.0
+  sha256: 29114f5cc01a4f6e9999d75cf20c8a287f53f3b8bd6911ce6a001b39663aa7b5
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
+- asset_id: COMMONS-JSON-PLACE-0056
+  entry_id: PLACE-0056
+  page: 01-Destination/south/Centrale-Montemartini.md
+  path: assets/images/rome-json/place-0056.webp
+  image_url: https://upload.wikimedia.org/wikipedia/commons/3/3b/Centrale_Montemartini%2C_Rome_%2831781285934%29.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Centrale_Montemartini%2C_Rome_%2831781285934%29.jpg
+  creator: Carole Raddato (Following Hadrian)
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0/
+  verification_date: '2026-12-03'
+  alt: צ׳נטרלה מונטמרטיני ברומא
+  attribution: Carole Raddato (Following Hadrian) — Centrale Montemartini, Rome (31781285934).jpg — Wikimedia Commons
+    — CC BY-SA 2.0
+  sha256: 191ac80057350e07c1d1e5e89de8e00968f9e6b58388c61f48ffcbbe26c218f9
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
+- asset_id: COMMONS-JSON-TOPIC-0002
+  entry_id: TOPIC-0002
+  page: 01-Destination/engineering/Aqua-Claudia.md
+  path: assets/images/rome-json/topic-0002.webp
+  image_url: https://upload.wikimedia.org/wikipedia/commons/3/3f/The_Aqua_Claudia_aqueduct_in_the_Parco_degli_Acquedotti%2C_Rome.JPG
+  source_url: https://commons.wikimedia.org/wiki/File:The_Aqua_Claudia_aqueduct_in_the_Parco_degli_Acquedotti%2C_Rome.JPG
+  creator: Roundtheworld
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  verification_date: '2026-12-03'
+  alt: קשתות אמת המים אקווה קלאודיה בפארק האקוודוקטים
+  attribution: Roundtheworld — The Aqua Claudia aqueduct in the Parco degli Acquedotti, Rome.JPG — Wikimedia Commons
+    — CC BY-SA 3.0
+  sha256: 2365acc32a65c9519300898735ec84e79896d4491bd71d661678a18e90ccf385
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
+- asset_id: COMMONS-JSON-PLACE-0005
+  entry_id: PLACE-0005
+  page: 01-Destination/museums/Capitoline-Museums.md
+  path: assets/images/rome-json/place-0005.webp
+  image_url: https://upload.wikimedia.org/wikipedia/commons/2/26/Capitoline_museum_-_Palazzo_dei_Conservatori.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Capitoline_museum_-_Palazzo_dei_Conservatori.jpg
+  creator: Ypsilon from Finland
+  license: CC0 1.0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-03'
+  alt: ארמון הקונסרבטורים, חלק מהמוזיאונים הקפיטוליניים
+  attribution: Ypsilon from Finland — Capitoline museum - Palazzo dei Conservatori.jpg — Wikimedia Commons — CC0 1.0
+  sha256: 89689ecce6338fce50c75582f41c3992b6bc56ebff9b57631cfe8036b60a98b5
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
+- asset_id: COMMONS-JSON-PLACE-1039
+  entry_id: PLACE-1039
+  page: 01-Destination/north/Carlo-Bilotti.md
+  path: assets/images/rome-json/place-1039.webp
+  image_url: https://upload.wikimedia.org/wikipedia/commons/2/29/Museo_Carlo_Bilotti_in_Rome.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Museo_Carlo_Bilotti_in_Rome.jpg
+  creator: Krzysztof Golik (Tournasol7)
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  verification_date: '2026-12-03'
+  alt: מוזיאון קרלו בילוטי ברומא
+  attribution: Krzysztof Golik (Tournasol7) — Museo Carlo Bilotti in Rome.jpg — Wikimedia Commons — CC BY-SA 4.0
+  sha256: 2676ed7f925ed114945e43054205cdf0f0df29fffb260894e999424211acf05f
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
+- asset_id: COMMONS-JSON-PLACE-1028
+  entry_id: PLACE-1028
+  page: 01-Destination/museums/Ara-Pacis.md
+  path: assets/images/rome-json/place-1028.webp
+  image_url: https://upload.wikimedia.org/wikipedia/commons/e/e8/Ara_Pacis_Rom.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Ara_Pacis_Rom.jpg
+  creator: Manfred Heyde
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  verification_date: '2026-12-03'
+  alt: המוזיאון של מזבח ארא פאקיס ברומא
+  attribution: Manfred Heyde — Ara Pacis Rom.jpg — Wikimedia Commons — CC BY-SA 3.0
+  sha256: dd2cf21819f4b3ad12daaee4b843fe33d86c2aeb5af9334ecf9c8cddc14ccc06
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
