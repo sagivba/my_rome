@@ -32,6 +32,14 @@ location:
 
 בדקו באתר המוזיאון אילו חללים פתוחים, מה כולל הכרטיס ואילו חלקים נגישים. המעבר המבוצר לוותיקן אינו בהכרח חלק מן הביקור הרגיל.
 
+## תמונות
+
+![טירת סנטאנג׳לו מאחור והמעבר המוגבה](../../assets/images/rome-research/met-360267.webp)
+
+**תחריט היסטורי – טירת סנטאנג׳לו מאחור והמעבר המוגבה**
+
+Giovanni Battista Piranesi, View of the Mausoleum of the Emperor Hadrian (now called Castel S. Angelo) from the rear, from Vedute di Roma (Roman Views), The Metropolitan Museum of Art, The Elisha Whittelsey Collection, The Elisha Whittelsey Fund,1955. CC0 1.0. · [מקור](<https://www.metmuseum.org/art/collection/search/360267>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
 ## מקורות
 
 - [משרד התרבות האיטלקי: המוזיאון הלאומי של טירת סנטאנג׳לו](https://direzionemuseiroma.cultura.gov.it/museo-nazionale-di-castel-santangelo/)

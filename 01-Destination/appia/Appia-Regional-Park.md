@@ -30,6 +30,20 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![אבני הריצוף של הדרך האפית בתחריט פיראנזי](../../assets/images/rome-research/met-416047.webp)
+
+**תחריט היסטורי – אבני הריצוף של הדרך האפית בתחריט פיראנזי**
+
+Giovanni Battista Piranesi, View of the stone pavement of the Appian Way (Veduta dell'antica Via Appia), from "Le Antichità Romane", The Metropolitan Museum of Art, Bequest of Phyllis Massar, 2011. CC0 1.0. · [מקור](<https://www.metmuseum.org/art/collection/search/416047>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
+![תכנית, חתך וחזית של קבר לאורך הדרך האפית](../../assets/images/rome-research/met-416051.webp)
+
+**דימוי היסטורי – תכנית, חתך וחזית של קבר לאורך הדרך האפית**
+
+Giovanni Battista Piranesi, Plan of a tomb on the Appian Way in Vigna Buonamici (Pianta di un sepolcro sull'antica Via Appia nella Vigna Buonamici), from "Le Antichità Romane", The Metropolitan Museum of Art, Bequest of Phyllis Massar, 2011. CC0 1.0. · [מקור](<https://www.metmuseum.org/art/collection/search/416051>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
 ## מקורות
 
 - [Protected park law, UNESCO road, aqueducts, visitor center and access](https://www.turismoroma.it/it/luoghi/parco-regionale-dellappia-antica)

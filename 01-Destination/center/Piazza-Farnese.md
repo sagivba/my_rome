@@ -29,6 +29,20 @@ location:
 ## מה לחפש ומידע מעשי
 אפשר להתבונן בחזית הארמון ובכנסיית סנטה בריג׳ידה מן הכיכר. לכיכר הייתה מסורת של מופעים ושעשועים ציבוריים; מקור העירייה מזכיר גם הצפה עונתית שקדמה למנהג בכיכר נאבונה. הכיכר והמזרקות הן מרחב תצפית ציבורי, אבל אין להסיק מכך שניתן להיכנס לשגרירות ללא תיאום.
 
+## תמונות
+
+![ארמון פארנזה בשרטוט אדריכלי איזומטרי חתוך](../../assets/images/rome-research/met-403674.webp)
+
+**שרטוט אדריכלי – ארמון פארנזה בשרטוט אדריכלי איזומטרי חתוך**
+
+Francesco Villamena, Farnese Palace, from "Speculum Romanae Magnificentiae", The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1941. CC0 1.0. · [מקור](<https://www.metmuseum.org/art/collection/search/403674>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
+![חצר ארמון פארנזה וקומות הקשתות הפנימיות](../../assets/images/rome-research/met-403637.webp)
+
+**דימוי היסטורי – חצר ארמון פארנזה וקומות הקשתות הפנימיות**
+
+Anonymous, Farnese Palace Interior, from "Speculum Romanae Magnificentiae", The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1941. CC0 1.0. · [מקור](<https://www.metmuseum.org/art/collection/search/403637>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
 ## מקורות
 
 - [Palace architects, embassy, basin reuse, Santa Brigida and historical events.](https://www.turismoroma.it/en/node/1506)

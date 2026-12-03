@@ -35,6 +35,14 @@ location:
 
 כתובת המוזיאון: Via Quattro Novembre 94. בדקו מראש את שעות הביקור ואת מסלול הגישה המתאים לכם; במתחם יש מפלסים שונים.
 
+## תמונות
+
+![שני תחריטים של שוקי טריאנוס ועמוד טריאנוס](../../assets/images/rome-research/rijks-0028.webp)
+
+**דימוי היסטורי – שני תחריטים של שוקי טריאנוס ועמוד טריאנוס**
+
+Giovanni Battista Piranesi, Markten van Trajanus en Zuil van Trajanus te Rome, Rijksmuseum. Public Domain Mark 1.0. · [מקור](<https://www.rijksmuseum.nl/en/collection/object/Markten-van-Trajanus-en-Zuil-van-Trajanus-te-Rome--b6962614bf079b56216b546838e7d516>) · [Public Domain](<https://creativecommons.org/publicdomain/mark/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
 ## מקורות
 
 - [אתר המוזיאון: המתחם הארכאולוגי](https://mercatiditraiano.it/en/sede/area_archeologica/mercati_di_traiano)

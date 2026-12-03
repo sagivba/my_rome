@@ -30,6 +30,14 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![סירות ורציף בנמל ריפה גרנדה](../../assets/images/rome-research/met-363078.webp)
+
+**תחריט היסטורי – סירות ורציף בנמל ריפה גרנדה**
+
+Giovanni Battista Piranesi, View of the Port of Ripa Grande, from Vedute di Roma (Roman Views), The Metropolitan Museum of Art, Gift of Mrs. David Keppel, 1960. CC0 1.0. · [מקור](<https://www.metmuseum.org/art/collection/search/363078>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
 ## מקורות
 
 - [District includes Aventine, Murcia valley and Tiber island; separation in 1921](https://www.rome-roma.net/en/historic_district/ripa-en/)

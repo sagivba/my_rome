@@ -30,6 +30,20 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![מבט מלמעלה על וילה בורגזה, הגנים והשבילים](../../assets/images/rome-research/met-364918.webp)
+
+**דימוי היסטורי – מבט מלמעלה על וילה בורגזה, הגנים והשבילים**
+
+Simon Felice, View of the Villa Borghese, The Metropolitan Museum of Art, The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1961. CC0 1.0. · [מקור](<https://www.metmuseum.org/art/collection/search/364918>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
+![אורני מטרייה בווילה בורגזה בציור בצבעי מים](../../assets/images/rome-research/met-841585.webp)
+
+**ציור היסטורי – אורני מטרייה בווילה בורגזה בציור בצבעי מים**
+
+William James Müller, Umbrella pines in the Villa Borghese, Rome, The Metropolitan Museum of Art, Harry G. Sperling Fund, 2020. CC0 1.0. · [מקור](<https://www.metmuseum.org/art/collection/search/841585>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
 ## מקורות
 
 - [Estate history, garden design, museum buildings and opening](https://www.turismoroma.it/en/places/villa-borghese)

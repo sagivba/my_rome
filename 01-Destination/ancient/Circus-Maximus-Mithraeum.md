@@ -31,6 +31,14 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![תרשים מיתראום הקירקוס מקסימוס עם חץ צפון וסרגל קנה מידה](../../assets/images/rome-research/commons-1017.svg)
+
+**תרשים סכמטי – תרשים מיתראום הקירקוס מקסימוס עם חץ צפון וסרגל קנה מידה. התרשים ממחיש את מבנה החללים. יש להצליב את המידות עם מקור ארכאולוגי.**
+
+Joël Thibault, Mithraeum Circus Maximus.svg, via Wikimedia Commons. CC BY-SA 4.0. · [מקור](<https://commons.wikimedia.org/wiki/File:Mithraeum_Circus_Maximus.svg>) · [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>)
+
 ## מקורות
 
 - [Discovery, 3rd-century sanctuary, vaults, benches, iconography, access restrictions.](https://www.sovraintendenzaroma.it/i_luoghi/roma_antica/monumenti/mitreo_del_circo_massimo)

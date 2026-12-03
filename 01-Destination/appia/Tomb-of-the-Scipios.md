@@ -31,6 +31,14 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![תחריט היסטורי מתוך לוח המזהה את קבר הסקיפיונים](../../assets/images/rome-research/met-365400.webp)
+
+**תחריט היסטורי – תחריט היסטורי מתוך לוח המזהה את קבר הסקיפיונים**
+
+Giovanni Battista Piranesi, Plate 18: The Tomb of the Scipios (Sepolcro della famiglia de' Scipioni), from "Alcune Vedute di Archi Trionfali ed altri monumenti inalzati da Romani parte di quali se veggono in Roma e parte per l'Italia", The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1937. CC0 1.0. · [מקור](<https://www.metmuseum.org/art/collection/search/365400>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
 ## מקורות
 
 - [Tomb layout, inscriptions, Barbatus, guided access and helmet](https://www.turismoroma.it/en/places/archaeological-area-tomb-scipios)

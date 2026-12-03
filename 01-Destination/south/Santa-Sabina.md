@@ -31,6 +31,14 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![מפת רומא היסטורית ובה סנטה סבינה, הטיבר ומרחצאות קרקלה](../../assets/images/rome-research/met-414807.webp)
+
+**מפה היסטורית ובה סנטה סבינה, הטיבר ומרחצאות קרקלה**
+
+Antonio Tempesta, Plan of the City of Rome. Part 5 with the Baths of Caracalla, the Santa Sabina and Part of the Tiber, The Metropolitan Museum of Art, Edward Pearce Casey Fund, 1983. CC0 1.0. · [מקור](<https://www.metmuseum.org/art/collection/search/414807>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
+
 ## מקורות
 
 - [Fifth-century church, restoration, reused columns, carved doors and mosaic](https://turismoroma.it/en/places/basilica-saint-sabina-allaventino)
