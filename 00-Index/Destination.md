@@ -142,3 +142,16 @@ tags: [index]
 
 - [[01-Destination/ancient/Domus-Aurea|בית הזהב של נירון]]
 - [[01-Destination/ancient/Circus-Maximus|הקירקוס מקסימוס ומגדל מולטה]]
+
+## עוד מקומות ברומא
+
+- [[01-Destination/center/Piazza-di-Spagna|כיכר ספרד]]
+- [[01-Destination/museums/Museo-Barracco|מוזיאון באראקו לפיסול עתיק]]
+- [[01-Destination/center/Teatro-Argentina-Museum|מוזיאון תיאטרון ארג'נטינה]]
+- [[01-Destination/south/Museo-Civilta-Romana|מוזיאון הציוויליזציה הרומית]]
+- [[01-Destination/museums/Museo-Napoleonico|המוזיאון הנפוליאוני]]
+- [[01-Destination/museums/Galleria-Arte-Moderna|הגלריה לאמנות מודרנית]]
+- [[01-Destination/north/Alberto-Moravia-Museum|בית המוזיאון אלברטו מורביה]]
+- [[01-Destination/south/Planetario|הפלנטריום של רומא]]
+- [[01-Destination/vatican/Palazzo-di-Giustizia|ארמון המשפט]]
+- [[01-Destination/north/Rione-XVI-Ludovisi|רובע לודוביזי]]
