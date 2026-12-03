@@ -1,12 +1,23 @@
 import { QuartzComponent } from "./types"
 import { siteHref, siteIdentity } from "../util/siteIdentity"
+import { HomeStatistics, KnowledgeCatalog, knowledgePath } from "./TravelStatistics"
 import styles from "./styles/identityHome.scss"
 
 export default function IdentityHome(Content: QuartzComponent): QuartzComponent {
   const { sections, intro, quickLinks } = siteIdentity.home
   const Home: QuartzComponent = (props) => {
-    const { slug } = props.fileData
-    if (slug !== "index") return <Content {...props} />
+    const { slug, relativePath } = props.fileData
+    if (slug && relativePath?.replaceAll("\\", "/") === `${knowledgePath}.md`) {
+      return (
+        <>
+          <Content {...props} />
+          <KnowledgeCatalog current={slug} allFiles={props.allFiles} />
+        </>
+      )
+    }
+    if (slug !== "index" || (sections.length === 1 && sections[0] === "content")) {
+      return <Content {...props} />
+    }
 
     return (
       <div class="identity-home" dir="rtl">
@@ -30,6 +41,9 @@ export default function IdentityHome(Content: QuartzComponent): QuartzComponent 
                 </ul>
               </section>
             )
+          }
+          if (section === "statistics") {
+            return <HomeStatistics current={slug} allFiles={props.allFiles} />
           }
           return <Content {...props} />
         })}

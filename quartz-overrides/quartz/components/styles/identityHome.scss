@@ -57,6 +57,49 @@
     }
   }
 
+  &__statistics {
+    ul {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.55rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+
+      @media (max-width: 800px) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    a {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      height: 100%;
+      box-sizing: border-box;
+      padding: 0.75rem;
+      border: 1px solid var(--lightgray);
+      border-radius: 0.45rem;
+      background: var(--light);
+      text-decoration: none;
+      overflow-wrap: anywhere;
+
+      &:hover span { text-decoration: underline; }
+    }
+
+    bdi {
+      font-weight: 700;
+      font-size: clamp(1.45rem, 3vw, 2.125rem);
+      line-height: 1.1;
+    }
+
+    p {
+      margin-block: 0.6rem 0;
+      color: var(--gray);
+      font-size: 0.875rem;
+    }
+  }
+
   a:focus-visible {
     outline: 2px solid var(--secondary);
     outline-offset: 2px;
