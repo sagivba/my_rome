@@ -7,9 +7,9 @@ name: Kosher food and Jewish services
 name_he: מזון כשר ושירותים יהודיים
 name_local: Kasherut e servizi ebraici
 visit_status: planned
-content_status: draft
-draft: true
-workflow_status: stub
+content_status: reviewed
+draft: false
+workflow_status: implemented
 type: topic
 priority: high
 tags:
@@ -17,4 +17,27 @@ tags:
 recheck_before_visit: []
 ---
 
-<!-- workflow: generated stub; do not publish -->
+## הקשר וסיפור
+
+הקהילה היהודית ברומא אינה רק מורשת היסטורית: יש בה מוסדות תפילה, שירותי קהילה וחנויות מזון כשר. אתר הקהילה מציג דף מידע לתיירים ורשימת ספקי מוצרים כשרים.
+
+## מזון ושירותים
+
+ברשימת המוצרים מופיעים Bet Kosher, Via Cesare Pascarella 36; Kosher Delight, Via del Portico d’Ottavia 11; ספק פסטה ב־Via Ettore Rolli 29/35; ו־Yotvata Cheese, Piazza Cenci 70. רשימה זו נועדה להכוונה ואינה מאשרת מלאי, שעות או כשרות עדכנית של כל פריט. האתר מזכיר שירותי אספקה לפסח; אין להסיק מכך שהם זמינים כל השנה.
+
+## תפילה, שבת וחגים
+
+דף הקהילה מציע פרטי התקשרות והכוונה לתפילות. יש לברר מראש את תנאי הכניסה והתיאום עם בית הכנסת המבוקש. כל תכנון סביב שבת מחייב בדיקת תאריך, שעות מקומיות, מזון מראש ומרחק מעשי ברגל; אם אתם זקוקים לארוחות שבת, תאמו אותן מראש מול הספק.
+
+## הבחנה בין ביקור לתפילה
+
+ביקור מוזיאלי בבית הכנסת אינו תחליף לתיאום תפילה; תנאי אבטחה וגישה עשויים להשתנות. בדקו עם הקהילה מראש את תנאי הכניסה לתפילה.
+
+## מידע מעשי
+
+היעזרו בדפי הקהילה כדי לברר מראש עם הספק את סוג ההכשר והשעות, ועם בית הכנסת את זמני התפילות ותנאי הכניסה.
+
+## מקורות
+
+- [מידע לתיירים, תפילה והכוונת כשרות](https://romaebraica.it/informazioni-per-i-turisti/)
+- [ספקי מוצרים ושירותים עונתיים](https://romaebraica.it/prodotti-kasher/)
