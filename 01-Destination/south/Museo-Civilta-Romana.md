@@ -7,9 +7,9 @@ name: Museum of Roman Civilization
 name_he: מוזיאון הציוויליזציה הרומית
 name_local: Museo della Civiltà Romana
 visit_status: planned
-content_status: draft
-draft: true
-workflow_status: stub
+content_status: reviewed
+draft: false
+workflow_status: implemented
 type: place
 priority: high
 tags:
@@ -20,4 +20,17 @@ location:
   lon: 12.4778505
 ---
 
-<!-- workflow: generated stub; do not publish -->
+## הקשר וסיפור
+מוזיאון התרבות הרומית ב־EUR נחנך ב־1955. דגם רומא בתקופת קונסטנטינוס של איטלו ג׳יסמונדי החל ב־1933 לקראת תערוכת 1937, ובהמשך הורחב עד לחומות אורליאנוס.
+
+## מדע והנדסה
+הדגם בקנה מידה 1:250 עשוי מגבס אלבסטרי עם חיזוק מתכת וסיבים צמחיים. כ־150 מסגרות מרכיבות אותו, לרוב לאורך צירי רחוב. המודל משלב תכניות מונומנטים מתועדים עם שחזור טיפוסי של מגורים שלא נחשפו; הוא אינו צילום ארכאולוגי של כל בית. התצוגה נועדה לצפייה מגלריה היקפית.
+
+## ביקור
+
+לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
+
+## מקורות
+
+- [Gismondi model, scale, materials, uncertain residential areas](https://www.museociviltaromana.it/it/collezioni/percorsi_per_sale/plastico_di_roma_imperiale)
+- [Museum closure still posted, digital collection](https://museociviltaromana.it/)
