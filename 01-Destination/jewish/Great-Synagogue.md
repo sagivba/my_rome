@@ -9,9 +9,9 @@ name: Great Synagogue of Rome
 name_he: בית הכנסת הגדול
 name_local: Tempio Maggiore
 visit_status: planned
-content_status: draft
-draft: true
-workflow_status: stub
+content_status: reviewed
+draft: false
+workflow_status: implemented
 type: place
 priority: high
 tags:
@@ -22,4 +22,18 @@ location:
   lon: 12.47784993324253
 ---
 
-<!-- workflow: generated stub; do not publish -->
+## הקשר וסיפור
+בית הכנסת הגדול (Tempio Maggiore) נחנך בשנת 1904. לאחר ביטול הגטו התאפשר לקהילה להקים מבנה מונומנטלי באתר שבו הוגבלה בעבר תנועתה. בתחרות לתכנון המבנה זכו אוסוולדו ארמאני ווינצ'נצו קוסטה.
+
+## אדריכלות ומה לחפש
+כיפה בעלת בסיס מרובע, המכוסה אלומיניום, מבדילה את המבנה מקו הרקיע שסביבו. העיטור הפנימי הוא בסגנון אר נובו. המוזיאון מציין כי מיקום הבימה אינו תואם במדויק את המסורת של הנוסח הרומאי; אין להחיל על כלל בתי הכנסת ברומא את התכנית המיוחדת של מבנה זה.
+
+## ביקור
+
+לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
+
+## מקורות
+
+- [1904 building, architects, square-based aluminum-covered dome and interior.](https://museoebraico.roma.it/en/the-synagogues/)
+- [Seasonal opening hours, Saturday and holiday closures; recheck.](https://museoebraico.roma.it/en/information/)
+- [Museum admission, audio guide, guided Tempio Maggiore visit and ticket conditions.](https://museoebraico.roma.it/en/rates-2/)

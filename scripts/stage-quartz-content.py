@@ -1,6 +1,9 @@
 """Copy only publishable source files into Quartz's generated content directory."""
+import json
 from pathlib import Path
+import re
 import shutil
+import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -19,6 +22,7 @@ def stage_content():
     if content.exists():
         shutil.rmtree(content)
     content.mkdir()
+    page_updates = {}
     for folder in filter(None, public_paths):
         require(not is_private(folder) and folder.split('/')[0].casefold() not in
                 {'content-planning', 'workflow'}, f'Non-public content directory: {folder}')
@@ -34,9 +38,24 @@ def stage_content():
                 if published is not None and meta.get('entry_id') is not None:
                     require(published.get(relative) == meta['entry_id'],
                             f'Catalog page has no reviewed release: {relative}')
+                # Dates come from the original vault, not the generated Quartz copy.
+                result = subprocess.run(
+                    ["git", "log", "-1", "--format=%cs", "--", relative],
+                    cwd=ROOT, capture_output=True, text=True, check=False,
+                )
+                date = result.stdout.strip()
+                if result.returncode == 0 and re.fullmatch(r"\d{4}-\d{2}-\d{2}", date):
+                    page_updates[relative] = date
             target = content / relative
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(path, target)
+    metadata = ROOT / ".quartz-runtime/quartz/util/generatedPageUpdates.ts"
+    metadata.parent.mkdir(parents=True, exist_ok=True)
+    metadata.write_text(
+        "export const pageUpdates: Readonly<Record<string, string>> = "
+        + json.dumps(page_updates, ensure_ascii=False, sort_keys=True) + "\n",
+        encoding="utf-8",
+    )
 
 
 if __name__ == '__main__':
