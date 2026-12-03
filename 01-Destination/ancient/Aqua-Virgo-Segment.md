@@ -8,9 +8,9 @@ name: Aqua Virgo section in Via del Nazareno
 name_he: מקטע אמת המים ורג׳ינה ברחוב נצארנו
 name_local: Acquedotto Vergine in via del Nazareno
 visit_status: planned
-content_status: draft
-draft: true
-workflow_status: stub
+content_status: reviewed
+draft: false
+workflow_status: implemented
 type: place
 priority: high
 tags:
@@ -21,4 +21,16 @@ location:
   lon: 12.483866
 ---
 
-<!-- workflow: generated stub; do not publish -->
+## אמת מים שמגיעה לעיר מכיוון מפתיע
+אגריפה חנך את Aqua Virgo בשנת 19 לפנה״ס. המים הגיעו ממעיינות באזור סלונה, ממזרח לעיר, אך האמה ביצעה קשת רחבה ונכנסה לרומא מצפון. רוב התוואי, שאורכו יותר מעשרים קילומטרים, היה תת-קרקעי. לפי העירייה, השם עשוי להתייחס לטיב המים; האגדה מספרת על נערה שהראתה לחיילים את מקום המעיינות. אין לראות באגדה תיעוד היסטורי של איתורם.
+
+## הנדסה וכתובת קיסרית ברחוב נצארנו
+במדרון פינצ'ו היה אגן שיקוע (piscina limaria), שבו האטת המים מאפשרת לחלקיקים לשקוע. בהמשך הפך התוואי לגלוי על קשתות. ברחוב נצארנו שרדו קשתות טרוורטין שקבורות בחלקן; כתובת של קלאודיוס מתעדת שיקום ב-46 לספירה של קשתות שנפגעו בימי גאיוס קליגולה. אין לקבוע שיפוע מספרי, ספיקה או נתיב מים פעיל במקטע המסוים ללא נתוני מדידה.
+
+## מה לחפש
+הבחינו בין הגוש העתיק למעטפת הרחוב, בין הקשתות לבין הכתובת שמעליהן. שרידים נוספים של האמה מצויים גם בבניין Rinascente ברחוב דל טריטונה, אך אינם המקטע הזה. האתר הרשמי מציין סגירה זמנית לעבודות. לא הוכחה גישה עד לקשתות או נקודת צילום מדויקת במועד עתידי; חובה לאמת מראש.
+
+## מקורות
+
+- [Agrippa, date, route, legend, settling basin, Nazareno arches, Claudius inscription and closure.](https://www.sovraintendenzaroma.it/i_luoghi/roma_antica/monumenti/acquedotto_vergine)
+- [Municipal reservation caps and PNRR closures for Aqua Virgo, Insula and Ludus; Mithraeum and nymphaeum listed for booked visits.](https://www.sovraintendenzaroma.it/content/modalit%C3%A0-di-accesso-e-prenotazione-ai-monumenti-del-territorio)
