@@ -8,9 +8,9 @@ name: Tor Marancia neighborhood
 name_he: רובע טור מרנצ'ה
 name_local: Quartiere Tor Marancia
 visit_status: planned
-content_status: draft
-draft: true
-workflow_status: stub
+content_status: reviewed
+draft: false
+workflow_status: implemented
 type: place
 priority: medium
 tags:
@@ -21,4 +21,16 @@ location:
   lon: 12.497475433201
 ---
 
-<!-- workflow: generated stub; do not publish -->
+## הקשר וסיפור
+טור מרנצ׳ה היא שכונת מגורים שבה הוקם מיזם Big City Life בשנים 2014–2015, כחלק מעבודה של 999 Contemporary ושותפים. ציורי קיר גדולים צוירו על מבני הדיור הציבורי של ATER והפכו את המתחם למוקד אמנות פתוח.
+
+## אמנות ומה לחפש
+קנה המידה נקבע לפי חזיתות הבניינים ולא לפי מסגרת תמונה רגילה. התוצאה מחברת בין אמנות, מרחב יומיומי והקשר חברתי, אך אין להתייחס לבנייני הדיירים כאל תפאורה נטולת פרטיות. מקור המממן מתאר הצלחה ומספרי מבקרים; הנתונים הם דיווח עצמי, ולא אימות בלתי תלוי.
+
+## ביקור
+
+לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
+
+## מקורות
+
+- [Murals in social housing, 2014–2015, project organizers](https://www.fondazioneterzopilastrointernazionale.it/en/project/big-city-life-a-tor-marancia/)
