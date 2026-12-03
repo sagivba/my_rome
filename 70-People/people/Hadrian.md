@@ -30,6 +30,12 @@ recheck_before_visit: []
 ## מידע מעשי
 הביקור באתרים מחייב כרטיסים ותנאי כניסה נפרדים; לבדוק לפני יציאה לטיבולי.
 
+## תמונות
+
+![פסל ראש של הקיסר אדריאנוס](../../assets/images/rome-json/person-0001.webp)
+
+ChrisO (מעלה הקובץ המקורי) · Wikimedia Commons · [מקור](<https://commons.wikimedia.org/wiki/File:Hadrian_bust.jpg>) · [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>) · המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
+
 ## מקורות
 
 - [English Heritage: אדריאנוס](https://www.english-heritage.org.uk/visit/places/hadrians-wall/hadrians-wall-history-and-stories/hadrian/)

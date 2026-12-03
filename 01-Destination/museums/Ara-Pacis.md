@@ -35,6 +35,12 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![המוזיאון של מזבח ארא פאקיס ברומא](../../assets/images/rome-json/place-1028.webp)
+
+Manfred Heyde — Ara Pacis Rom.jpg — Wikimedia Commons — CC BY-SA 3.0 · [מקור](<https://commons.wikimedia.org/wiki/File:Ara_Pacis_Rom.jpg>) · [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>) · המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
+
 ## מקורות
 
 - [Augustus account of Senate decree and annual ritual.](https://www.arapacis.it/en/gruppo-infopage/history-0)

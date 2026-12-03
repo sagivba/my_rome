@@ -31,6 +31,12 @@ recheck_before_visit: []
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![קשתות אמת המים אקווה קלאודיה בפארק האקוודוקטים](../../assets/images/rome-json/topic-0002.webp)
+
+Roundtheworld — The Aqua Claudia aqueduct in the Parco degli Acquedotti, Rome.JPG — Wikimedia Commons — CC BY-SA 3.0 · [מקור](<https://commons.wikimedia.org/wiki/File:The_Aqua_Claudia_aqueduct_in_the_Parco_degli_Acquedotti%2C_Rome.JPG>) · [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>) · המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
+
 ## מקורות
 
 - [תאריכים, מקור, אורך, קשתות ותעלות](https://www.parcoarcheologicoappiaantica.it/luoghi/acquedotti-claudio-marcio-e-novus/)

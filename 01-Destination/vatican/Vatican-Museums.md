@@ -32,6 +32,12 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![הכניסה למוזיאוני הוותיקן](../../assets/images/rome-json/place-0031.webp)
+
+Livioandronico2013 — Vatican Museums - Entrance.jpg — Wikimedia Commons — CC BY-SA 4.0 · [מקור](<https://commons.wikimedia.org/wiki/File:Vatican_Museums_-_Entrance.jpg>) · [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>) · המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
+
 ## מקורות
 
 - [Museum collections grew over successive pontificates](https://www.museivaticani.va/content/museivaticani/en/musei-del-papa/storia.html)
