@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Q2_DRAFT_RECEIPT",
+  "type": "object",
+  "properties": {
+    "schema_version": {"const": 1},
+    "batch_id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,95}$"},
+    "base_commit": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+    "scope_ids": {
+      "type": "array",
+      "items": {"type": "string", "pattern": "^(PLACE|TOPIC|PERSON|NATURE|ROUTE|DAYTRIP)-[0-9]{4,}$"},
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "input_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "manifest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "review": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "findings": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      },
+      "required": ["manifest", "review", "findings"],
+      "additionalProperties": false
+    },
+    "reviewer": {"type": "string", "pattern": "\\S"},
+    "artifacts": {"type": "array", "items": {"$ref": "#/$defs/artifact"}},
+    "decision": {
+      "type": "object",
+      "properties": {
+        "stage": {"const": "Q2"},
+        "status": {"enum": ["partial", "blocked"]},
+        "scope_count": {"type": "integer", "minimum": 1},
+        "problem_count": {"type": "integer", "minimum": 0},
+        "blocking_percentage": {"type": "integer"},
+        "problem_percentage": {"type": "number"},
+        "approved_ids": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "^(PLACE|TOPIC|PERSON|NATURE|ROUTE|DAYTRIP)-[0-9]{4,}$"},
+          "uniqueItems": true
+        },
+        "backlog": {"type": "array", "items": {"type": "object"}},
+        "systemic_findings": {"type": "array", "items": {"type": "string", "pattern": "\\S"}}
+      },
+      "required": [
+        "stage",
+        "status",
+        "scope_count",
+        "problem_count",
+        "blocking_percentage",
+        "problem_percentage",
+        "approved_ids",
+        "backlog",
+        "systemic_findings"
+      ],
+      "additionalProperties": false
+    },
+    "units": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "entry_id": {"type": "string", "pattern": "^(PLACE|TOPIC|PERSON|NATURE|ROUTE|DAYTRIP)-[0-9]{4,}$"},
+          "status": {"enum": ["needs_review", "blocked", "unchecked", "blocked_dependency", "held_by_gate"]},
+          "gaps": {"type": "array", "items": {"type": "string", "pattern": "\\S"}},
+          "resume": {"type": "string", "pattern": "\\S"},
+          "block_sha256": {"anyOf": [{"type": "string", "pattern": "^[0-9a-f]{64}$"}, {"type": "null"}]}
+        },
+        "required": ["entry_id", "status", "gaps", "resume", "block_sha256"],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "batch_id",
+    "base_commit",
+    "scope_ids",
+    "input_sha256",
+    "metadata",
+    "reviewer",
+    "artifacts",
+    "decision",
+    "units"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "artifact": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "artifact_id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,95}$"},
+            "entry_ids": {
+              "type": "array",
+              "items": {"type": "string", "pattern": "^(PLACE|TOPIC|PERSON|NATURE|ROUTE|DAYTRIP)-[0-9]{4,}$"},
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "kind": {"enum": ["source", "route", "measurement", "nature", "evidence", "other"]},
+            "disposition": {"const": "retain"},
+            "path": {"type": "string", "pattern": "\\S"},
+            "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+            "rights_basis": {"type": "string", "pattern": "\\S"},
+            "privacy_reviewed": {"const": true},
+            "binary_reviewed": {"const": true}
+          },
+          "required": [
+            "artifact_id",
+            "entry_ids",
+            "kind",
+            "disposition",
+            "path",
+            "sha256",
+            "rights_basis",
+            "privacy_reviewed"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "artifact_id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,95}$"},
+            "entry_ids": {
+              "type": "array",
+              "items": {"type": "string", "pattern": "^(PLACE|TOPIC|PERSON|NATURE|ROUTE|DAYTRIP)-[0-9]{4,}$"},
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "kind": {"enum": ["source", "route", "measurement", "nature", "evidence", "other"]},
+            "disposition": {"const": "withhold"},
+            "reason": {"enum": ["private", "rights_unverified", "unsupported", "unavailable"]}
+          },
+          "required": ["artifact_id", "entry_ids", "kind", "disposition", "reason"],
+          "additionalProperties": false
+        }
+      ]
+    }
+  }
+}

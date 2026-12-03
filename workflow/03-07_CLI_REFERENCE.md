@@ -79,3 +79,28 @@ python ../VALIDATION/run_smoke.py
 ```
 
 מפת דרישות, סטטוס ומגבלות ההרצה מפורטים ב־`../HANDOFF_EVIDENCE/TASK-B_RESULTS.md`. הקבצים המצורפים ב־`FIXTURES/TRACK_B/` הם fixtures. ה־response הארכיוני מירושלים נכלל לבדיקת התאמת ה־Parser בלבד.
+
+## שמירת טיוטות מחקר לאחר Q2
+
+הפקודות רצות מקומית; אינן עורכות את הקטלוג, דפי האתר, הקלט או החלטות Q1/Q2, ואינן עולות למאגר. קבצים דרך `--root` הם נתיבים יחסיים בטוחים.
+
+```bash
+python workflow/SCRIPTS/03-07_travel_cli.py --root . --catalog content-planning/04_CATALOG.json \
+  preserve-drafts --review content-planning/q2/review.json --manifest content-planning/q2/manifest.json \
+  --markdown content-planning/q2/research.md --findings content-planning/q2/findings.json \
+  --inventory content-planning/q2/disclosure.json --dry-run
+# Repeat with --apply after inspecting the preview.
+python workflow/SCRIPTS/03-07_travel_cli.py --root . --catalog content-planning/04_CATALOG.json \
+  validate-drafts --batch BATCH_ID
+```
+
+המלאי לפי [Q2_DRAFT_INVENTORY](SCHEMAS/Q2_DRAFT_INVENTORY.schema.json) חייב לכלול את מזהה הסבב, את טביעת קלט Q2 (`input_sha256` מה־Review), את טביעות ה־Review והממצאים, בודק ואת `core_disclosure_reviewed: true` רק לאחר בדיקת פרטיות וזכויות למסמכי הליבה. סמנו `artifact_inventory_complete: true` רק לאחר השוואה לחבילת 06 ורישום כל הראיות הרלוונטיות. טביעות Review וממצאים הן SHA256 של `json_bytes(read_json(path))` ולא של הרווחים בקובץ המקורי; לדוגמה:
+
+```bash
+PYTHONPATH=workflow/SCRIPTS python -c 'import sys; from travel_track_b.common import read_json,json_bytes,sha256; print(*(sha256(json_bytes(read_json(p))) for p in sys.argv[1:]),sep="\n")' \
+  content-planning/q2/review.json content-planning/q2/findings.json
+```
+
+- `resume`: הוראה לכל מזהה שלא אושר, גם ללא גוף מחקר. `artifacts`: רשומה אחת לכל ראיה רלוונטית בקלט; קובץ משותף מופיע פעם אחת עם כל המזהים. ל־`retain` נדרשים נתיב תחת `content-planning/` ולא בתוך ארכיון הטיוטות, SHA256 של הבתים, בסיס זכויות ובדיקת פרטיות מפורשת. נתוני מסלול והקלטות גאומטריה נשמרים עם נתיבי התאמה ל־Resume. לתצלום ראיה או למסמך בפורמט PNG, JPEG, WebP או PDF נדרש גם `binary_reviewed: true` לאחר בדיקת תוכן ומטא־דאטה (לרבות מידע מוטמע), בנוסף לבדיקת זכות הפצה ולטביעת הבתים המדויקת. הכלי בודק חתימת קובץ אך אינו פותח מסמך או תמונה. אין לארכב ZIP וקבצים הרצתיים; יש למפות את פריטי הראיה בנפרד. תעדו חומר חסר, פרטי, בפורמט שאינו נתמך או ללא רישוי ב־`withhold` עם סיבה מקודדת בלבד, ללא נתיב או העתק. אין לטעון שראיה הועברה אם נכלל רק סימון.
+- הטיוטות נשמרות כצילום מצב: [קבלה אחת לכל סבב](SCHEMAS/Q2_DRAFT_RECEIPT.schema.json), וגופי מחקר וראיות מאוחסנים פעם אחת לפי SHA256. הרצה זהה אינה כותבת מחדש. קלט אחר לאותו מזהה סבב נעצר במקום לדרוס; לאחר עבודה נוספת יש להפיק מזהה סבב חדש וקלט Q2 חדש. `validate-drafts` בודקת שלמות וקישורים לאובייקטים. השער עצמו ממשיך להיקבע רק ב־`evaluate-gate`.
+- `import --apply` של סבב שאושר חלקית מחייב קבלה תואמת. סבב חסום עדיין אינו ניתן לייבוא. שימור אינו דורש פרסום. בדיקות הנתיבים ודפוסי הסודות אינן תחליף לבדיקת זכויות ופרטיות של אדם. הארכיון המקומי אינו גיבוי מרוחק.

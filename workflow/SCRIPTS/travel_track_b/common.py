@@ -103,9 +103,15 @@ def frontmatter(text):
     raise Invalid('unclosed front matter')
 
 
+def is_research_draft(path):
+    parts = [part.casefold() for part in PurePosixPath(path).parts]
+    return any(parts[i:i + 2] == ['content-planning', 'drafts']
+               for i in range(len(parts) - 1))
+
+
 def is_private(path, meta=None):
     meta = meta or {}
-    return (any(part.casefold() in {'private', 'templates'} or part.startswith('.')
+    return (is_research_draft(path) or any(part.casefold() in {'private', 'templates'} or part.startswith('.')
                 for part in PurePosixPath(path).parts)
             or meta.get('private') is True or meta.get('publish') is False
             or meta.get('visibility') == 'private')

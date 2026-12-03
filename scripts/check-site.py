@@ -50,6 +50,10 @@ def check_build():
             f'assets/private-ci-{nonce}/private/asset.txt': private,
             f'.travel-private/ci-{nonce}/note.md': private,
             f'content-planning/ci-{nonce}/note.md': private,
+            # Deliberately no draft front matter: exclusion must come from the storage boundary.
+            f'content-planning/drafts/archived-{draft}.md': f'# {draft}\n{draft}\n',
+            f'content-planning/drafts/objects/{draft}.json': f'{{"value": "{draft}"}}',
+            f'assets/content-planning/drafts/copy-{draft}.json': f'{{"value": "{draft}"}}',
             f'workflow/ci-{nonce}/note.md': private,
         }
         for relative, value in probes.items():
