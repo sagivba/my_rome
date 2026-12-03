@@ -7,9 +7,9 @@ name: Mausoleum of Helena
 name_he: מאוזוליאום סנט אלנה
 name_local: Mausoleo di Sant'Elena
 visit_status: planned
-content_status: draft
-draft: true
-workflow_status: stub
+content_status: reviewed
+draft: false
+workflow_status: implemented
 type: place
 priority: high
 tags:
@@ -20,4 +20,16 @@ location:
   lon: 12.548661
 ---
 
-<!-- workflow: generated stub; do not publish -->
+## הקשר וסיפור
+מאוזוליאום הלנה נבנה במתחם הקיסרי ad duas lauros, בסמוך לבזיליקה שהוקדשה למרצלינוס ופטרוס. קונסטנטינוס יזם את מכלול הקבורה בראשית המאה הרביעית, ואמו הלנה נקברה במאוזוליאום. המבנה העגול, בקוטר מעל 20 מטר, כולל גומחות מתחלפות בצורת מלבן ועיגול.
+
+## הנדסה וחומרי גלם
+שרידי הכיפה מראים שתי טבעות של אמפורות שמן מאיבריה. השימוש בכלי חרס חלולים במסת הבנייה יכול להפחית משקל עצמי ולהקטין את העומס המועבר לבסיס, אך זהו הסבר הנדסי ולא מדידה של מסת הכיפה המקורית. האמפורות שהתגלו לאחר הקריסה גם מסבירות את שם השכונה Tor Pignattara. ב־Antiquarium ניתן לחפש את דגם השחזור, ולהבדיל בין חלקים ששרדו לבין חלקים משוערים. הסרקופג הועבר מן המקום, ולכן אין להבטיח שיימצא בקבר עצמו.
+
+## ביקור
+
+לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
+
+## מקורות
+
+- [מכלול קונסטנטינוס, אמפורות, מבנה וביקור](https://soprintendenzaspecialeroma.it/luoghi/mausoleo-di-santelena/)

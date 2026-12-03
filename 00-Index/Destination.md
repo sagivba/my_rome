@@ -122,3 +122,18 @@ tags: [index]
 - [[01-Destination/ancient/Aqua-Virgo-Segment|מקטע אמת המים ורג׳ינה ברחוב נצארנו]]
 - [[02-Day-Trips/regional/Tivoli-Temple-of-Vesta|מקדש וסטה בטיבולי]]
 - [[02-Day-Trips/regional/Hercules-Victor-Sanctuary|מקדש הרקולס המנצח]]
+
+## אתרים ארכאולוגיים בשולי רומא ובאוסטיה
+
+- [[02-Day-Trips/ostia/Ostia-Synagogue|בית הכנסת העתיק באוסטיה]]
+- [[01-Destination/outskirts/Settecamini|האתר הארכאולוגי סטקאמיני]]
+- [[01-Destination/appia/Bastione-Ardeatino|בסטיון ארדאטינו]]
+- [[01-Destination/appia/Casina-Bessarione|בית הקרדינל בסריונה]]
+- [[01-Destination/south/San-Paolo-Necropolis|נקרופוליס סן פאולו]]
+- [[02-Day-Trips/ostia/Villa-di-Plinio|וילת פליניוס בקסטל פוזאנו]]
+- [[01-Destination/outskirts/Casal-de-Pazzi|מוזיאון קזאל דה פאצי]]
+- [[01-Destination/outskirts/Malborghetto|קשת מלבורגטו]]
+- [[01-Destination/outskirts/Ipogeo-degli-Ottavi|ההיפוגאום של אוטאבי]]
+- [[01-Destination/outskirts/La-Celsa|מאוזוליאום לה צ'לסה]]
+- [[01-Destination/east/Mausoleum-of-Helena|מאוזוליאום סנט אלנה]]
+- [[01-Destination/south/Tor-Marancia|רובע טור מרנצ'ה]]

@@ -7,9 +7,9 @@ name: La Celsa mausoleum
 name_he: מאוזוליאום לה צ'לסה
 name_local: Mausoleo La Celsa
 visit_status: planned
-content_status: draft
-draft: true
-workflow_status: stub
+content_status: reviewed
+draft: false
+workflow_status: implemented
 type: place
 priority: medium
 tags:
@@ -20,4 +20,16 @@ location:
   lon: 12.496829
 ---
 
-<!-- workflow: generated stub; do not publish -->
+## הקשר וסיפור
+מעל מצוקי Saxa Rubra, לצד דרך פלמיניה, השתמר מאוזוליאום עם תל עפר מעליו. המבנה קשור לאקסדרה ולמאגר מים; רשות התרבות מעלה אפשרות שהם שימשו יחד מזרקה מונומנטלית, אך תפקוד זה אינו ודאי. בימי הביניים נעשה המבנה מבצר בשל מיקומו המשקיף אל עמק הטיבר.
+
+## תעשייה, קבורה וטופוגרפיה
+קברים חצובים בסלע בסביבה כוללים גומחות קבורה וכוכים לכדי אפר. ייחוסם לעבדים או משוחררים של משפחת אוסטוריה הוא השערת זיהוי, וגם ייחוס המאוזוליאום למשפחה אינו מוכרע. מצבור כלי חרס שנצרפו באופן לקוי מלמד על ייצור מקומי סמוך לטיבר בתקופה הקיסרית המוקדמת. פסולת הייצור היא ראיה ארכאולוגית לפעילות בית מלאכה, לא ראיה למספר הכבשנים או לתפוקתם. חלק מן הממצאים מוצגים במלבורגטו.
+
+## ביקור
+
+לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
+
+## מקורות
+
+- [Tomb, cistern hypothesis, kiln waste, closure](https://cultura.gov.it/luogo/mausoleo-la-celsa)
