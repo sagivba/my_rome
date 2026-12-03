@@ -7,6 +7,7 @@ import VisitStatus from "./quartz/components/VisitStatus"
 import { SuppressDuplicateTitle } from "./quartz/plugins/transformers/suppressDuplicateTitle"
 import IdentityHome from "./quartz/components/IdentityHome"
 import SiteBrand from "./quartz/components/SiteBrand"
+import PageUpdated from "./quartz/components/PageUpdated"
 import { siteIdentity } from "./quartz/util/siteIdentity"
 
 const config = await loadQuartzConfig({
@@ -49,6 +50,7 @@ const explorer = Explorer({
 
 export const layout = await loadQuartzLayout({
   defaults: {
+    afterBody: [...(baseLayout.defaults.afterBody ?? []), PageUpdated()],
     header: components.navigation && siteIdentity.navigation.length ? [PrimaryNavigation()] : [],
     left: [
       ...(baseLayout.defaults.left ?? []).map((component, index) =>

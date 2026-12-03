@@ -7,9 +7,9 @@ name: Turtle Fountain
 name_he: מזרקת הצבים
 name_local: Fontana delle Tartarughe
 visit_status: planned
-content_status: draft
-draft: true
-workflow_status: stub
+content_status: reviewed
+draft: false
+workflow_status: implemented
 type: place
 priority: high
 tags:
@@ -20,4 +20,16 @@ location:
   lon: 12.477456
 ---
 
-<!-- workflow: generated stub; do not publish -->
+## הקשר וסיפור
+בכיכר מאטיי (Piazza Mattei) ניצבת מזרקה מתקופת הרנסנס, שהוקמה בשנים 1581–1588 לפי תכנון ג'אקומו דלה פורטה. היא שייכת לסביבה של בתי האצולה שסביב הכיכר ולא למונומנטים של רומא הקיסרית.
+
+## אדריכלות ומה לחפש
+טדאו לנדיני יצר את הדמויות והדולפינים בברונזה. ארבע הדמויות נשענות על הדולפינים לצד אגנים דמויי צדפות; השילוב בין האבן הצבעונית והברונזה מדגיש את צורתה המעגלית של המזרקה. הצבים נוספו רק במאה ה־17; דף המזרקה מייחס אותם לברניני (1658), אולם דף הכיכר העירוני מסייג את הייחוס כסביר. הצבים הנראים כיום הם העתקים; שלושה מקוריים ששרדו נשמרים במוזיאונים הקפיטוליניים. כדאי להתבונן בתנוחת הידיים: הצבים משלימים את הקומפוזיציה ולא היו חלק ממנה מלכתחילה.
+
+## מסורת ומידע מעשי
+לפי אגדה מקומית, בן משפחת מאטיי שהפסיד את הונו במשחק הימורים הקים את המזרקה בלילה אחד כדי להרשים את משפחת ארוסתו, ולבסוף אטם חלון המשקיף אליה. זהו פולקלור, לא תיאור היסטורי: הבנייה המתועדת נמשכה שנים. המזרקה בכיכר הציבורית; אפשר לצפות בה מבחוץ. אין מידע מאומת על עבודות תחזוקה נקודתיות.
+
+## מקורות
+
+- [Construction dates, artists, Mattei legend, location.](https://www.turismoroma.it/en/places/turtle-fountain)
+- [Probable Bernini attribution, repeated thefts, modern copies and surviving originals in Capitoline Museums.](https://www.turismoroma.it/en/places/piazza-mattei)
