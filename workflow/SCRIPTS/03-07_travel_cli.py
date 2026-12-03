@@ -24,6 +24,7 @@ from travel_track_b.common import (
     Invalid, UniqueYamlLoader, atomic_write, json_bytes, load, read_json, require, safe_path, unique,
 )
 from travel_track_b.build import audit_build
+from travel_track_b.drafts import preserve, require_archive, validate_archive
 from travel_track_b.images import JOURNAL, import_image, recover_images
 from travel_track_b.indexes import write_index
 from travel_track_b.links import audit_links
@@ -411,6 +412,14 @@ def main(argv=None):
     gate.add_argument('--show-input-sha256', action='store_true')
     gate.add_argument('--manifest')
     gate.add_argument('--markdown')
+    drafts = sub.add_parser('preserve-drafts')
+    for name in ('review', 'manifest', 'markdown', 'findings', 'inventory'):
+        drafts.add_argument('--' + name, required=True, help='path relative to --root')
+    action = drafts.add_mutually_exclusive_group()
+    action.add_argument('--apply', action='store_true')
+    action.add_argument('--dry-run', action='store_true')
+    draft_check = sub.add_parser('validate-drafts')
+    draft_check.add_argument('--batch', required=True)
     sub.add_parser('report'); sub.add_parser('index-preview')
     links = sub.add_parser('audit-links')
     links.add_argument('--include-drafts', action='store_true')
@@ -451,6 +460,22 @@ def main(argv=None):
                 output = import_image(root, cp, catalog, read_json(safe_path(root, a.candidate)), a.apply)
             elif a.command == 'recover-images':
                 output = recover_images(root, cp, a.apply)
+            elif a.command == 'preserve-drafts':
+                inputs = {key: safe_path(root, getattr(a, key))
+                          for key in ('review', 'manifest', 'markdown', 'findings', 'inventory')}
+                review = load(inputs['review'], 'Q1-Q5_REVIEW')
+                require(review['stage'] == 'Q2', 'Q2 review required for preservation')
+                digest, manifest, _ = review_inputs(review, catalog, inputs['manifest'], inputs['markdown'])
+                require(review['input_sha256'] == digest, 'review input changed')
+                decision = evaluate(review, entries.keys())
+                markdown = inputs['markdown'].read_text(encoding='utf-8')
+                require(fingerprint([manifest, markdown]) == digest, 'review input changed during read')
+                findings = load(inputs['findings'], 'Q1-Q5_FINDINGS')
+                inventory = load(inputs['inventory'], 'Q2_DRAFT_INVENTORY')
+                output = preserve(root, manifest, markdown, review, findings, decision, inventory, a.apply)
+            elif a.command == 'validate-drafts':
+                preserved = validate_archive(root, a.batch)
+                output = dict(status='valid', batch_id=a.batch, draft_count=len(preserved['units']))
             elif a.command in ('evaluate-gate', 'stubs', 'write-index', 'import'):
                 review = load(safe_path(root, a.review), 'Q1-Q5_REVIEW') if a.review else None
                 manifest = blocks = None
@@ -478,6 +503,8 @@ def main(argv=None):
                     output = write_index(root, catalog, a.output, a.apply, approved)
                 else:
                     if manifest:
+                        if a.apply and set(manifest['scope_entry_ids']) - approved:
+                            require_archive(root, manifest, review, decision)
                         require(manifest['base_commit']==a.base_commit,'manifest base commit mismatch')
                         if (root/'.git').exists():
                             head=subprocess.run(['git','-C',str(root),'rev-parse','HEAD'],check=True,capture_output=True,text=True).stdout.strip()

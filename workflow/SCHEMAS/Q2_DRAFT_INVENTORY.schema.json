@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Q2_DRAFT_INVENTORY",
+  "type": "object",
+  "properties": {
+    "schema_version": {"const": 1},
+    "batch_id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,95}$"},
+    "input_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "review_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "findings_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "reviewer": {"type": "string", "pattern": "\\S"},
+    "core_disclosure_reviewed": {"const": true},
+    "resume": {
+      "type": "object",
+      "propertyNames": {"type": "string", "pattern": "^(PLACE|TOPIC|PERSON|NATURE|ROUTE|DAYTRIP)-[0-9]{4,}$"},
+      "additionalProperties": {"type": "string", "pattern": "\\S"}
+    },
+    "artifacts": {"type": "array", "items": {"$ref": "#/$defs/artifact"}},
+    "artifact_inventory_complete": {"const": true}
+  },
+  "required": [
+    "schema_version",
+    "batch_id",
+    "input_sha256",
+    "review_sha256",
+    "findings_sha256",
+    "reviewer",
+    "core_disclosure_reviewed",
+    "resume",
+    "artifacts",
+    "artifact_inventory_complete"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "artifact": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "artifact_id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,95}$"},
+            "entry_ids": {
+              "type": "array",
+              "items": {"type": "string", "pattern": "^(PLACE|TOPIC|PERSON|NATURE|ROUTE|DAYTRIP)-[0-9]{4,}$"},
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "kind": {"enum": ["source", "route", "measurement", "nature", "evidence", "other"]},
+            "disposition": {"const": "retain"},
+            "path": {"type": "string", "pattern": "\\S"},
+            "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+            "rights_basis": {"type": "string", "pattern": "\\S"},
+            "privacy_reviewed": {"const": true}
+          },
+          "required": [
+            "artifact_id",
+            "entry_ids",
+            "kind",
+            "disposition",
+            "path",
+            "sha256",
+            "rights_basis",
+            "privacy_reviewed"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "artifact_id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,95}$"},
+            "entry_ids": {
+              "type": "array",
+              "items": {"type": "string", "pattern": "^(PLACE|TOPIC|PERSON|NATURE|ROUTE|DAYTRIP)-[0-9]{4,}$"},
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "kind": {"enum": ["source", "route", "measurement", "nature", "evidence", "other"]},
+            "disposition": {"const": "withhold"},
+            "reason": {"enum": ["private", "rights_unverified", "unsupported", "unavailable"]}
+          },
+          "required": ["artifact_id", "entry_ids", "kind", "disposition", "reason"],
+          "additionalProperties": false
+        }
+      ]
+    }
+  }
+}

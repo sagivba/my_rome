@@ -16,6 +16,8 @@ def stage_content():
         shutil.rmtree(content)
     content.mkdir()
     for folder in filter(None, public_paths):
+        require(not is_private(folder) and folder.split('/')[0].casefold() not in
+                {'content-planning', 'workflow'}, f'Non-public content directory: {folder}')
         source = safe_path(ROOT, folder)
         require(source.is_dir(), f'Missing content directory: {folder}')
         for relative, path in walk_files(ROOT, source):

@@ -9,3 +9,7 @@ Thumbs.db
 /.work/
 /.travel-cli.lock
 /.travel-cli-image-journal.json
+
+# Research recovery payloads are local; do not accidentally expose them in a public repo.
+/content-planning/drafts/*
+!/content-planning/drafts/README.md
