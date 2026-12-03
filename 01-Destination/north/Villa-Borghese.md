@@ -7,9 +7,9 @@ name: Villa Borghese
 name_he: וילה בורגזה
 name_local: Villa Borghese
 visit_status: planned
-content_status: draft
-draft: true
-workflow_status: stub
+content_status: reviewed
+draft: false
+workflow_status: implemented
 type: place
 priority: high
 tags:
@@ -20,4 +20,16 @@ location:
   lon: 12.488896213492488
 ---
 
-<!-- workflow: generated stub; do not publish -->
+## הקשר וסיפור
+וילה בורגזה נולדה כאחוזה של הקרדינל שיפיונה בורגזה, אחיינו של פאולוס החמישי. עבודות הבנייה והגנים התנהלו בשנים 1608–1633; העירייה מונה את ג׳ובאני וזאנציו ואת ג׳ירולמו ריינאלדי בין האדריכלים. במאה ה־18 יצרו אנטוניו ומריו אספרוצ׳י מערכת שבילים וגנים בסגנון נאו־קלאסי; ב־1903 הפכה האחוזה לפארק ציבורי.
+
+## אדריכלות ומה לחפש בשטח
+הפארק מציג כמה תפיסות של גן: צירים ישרים וסימטריים, גנים אינטימיים משוחזרים, אגם עם מקדש אסקלפיוס, מרחבים פתוחים ופיאצה די סיינה. מבני האחוזה זכו לחיים חדשים כמוזיאונים, ובהם הקזינו של גלריה בורגזה והפורטצואולה של מוזיאון קנוניקה. שימו לב כיצד שביל, מזרקה ופסל יוצרים מסגרת למבט, ולא רק מספקים קיצור דרך.
+
+## ביקור
+
+לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
+
+## מקורות
+
+- [Estate history, garden design, museum buildings and opening](https://www.turismoroma.it/en/places/villa-borghese)
