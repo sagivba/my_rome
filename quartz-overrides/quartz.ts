@@ -1,4 +1,5 @@
 import { Explorer } from "@quartz-community/explorer/components"
+import { componentRegistry } from "./quartz/components/registry"
 import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/config-loader"
 import { FilePath, slugifyFilePath } from "./quartz/util/path"
 import PrimaryNavigation from "./quartz/components/PrimaryNavigation"
@@ -9,6 +10,22 @@ import IdentityHome from "./quartz/components/IdentityHome"
 import SiteBrand from "./quartz/components/SiteBrand"
 import PageUpdated from "./quartz/components/PageUpdated"
 import { siteIdentity } from "./quartz/util/siteIdentity"
+
+// Use one timestamp for all pages rendered in the published build.
+const builtAt = new Date()
+const publicationDate = new Intl.DateTimeFormat("he-IL", {
+  timeZone: "Asia/Jerusalem",
+  year: "numeric",
+  month: "2-digit",
+  day: "2-digit",
+  hour: "2-digit",
+  minute: "2-digit",
+  hourCycle: "h23",
+}).format(builtAt)
+
+componentRegistry.setOptionOverrides("@quartz-community/footer", {
+  message: `<span dir="rtl">פרסום האתר האחרון: <time dir="ltr" datetime="${builtAt.toISOString()}">${publicationDate}</time> (שעון ישראל)</span>`,
+})
 
 const config = await loadQuartzConfig({
   pageTitle: siteIdentity.siteTitle,
