@@ -360,6 +360,42 @@
     {
       "id": "PLACE-1091",
       "sha256": "c368bb629fc7ef22972e28655c25deec1d4c3a8141488948b5ebc547f570ebb5"
+    },
+    {
+      "id": "NATURE-0001",
+      "sha256": "d6ef3bf027c6ff6d0c946985bc9a586e08b5f1da7e311cfb1288ac9b2682e3bf"
+    },
+    {
+      "id": "NATURE-0002",
+      "sha256": "673fb247e1722880c061e806b97f4cfa7aa812fa6a22a15a65782e53bfc247cc"
+    },
+    {
+      "id": "NATURE-0003",
+      "sha256": "6c3b55b95235d07d2c1ad938dd75681b42db7d62e2717ea18c48087d2f9362d1"
+    },
+    {
+      "id": "NATURE-0004",
+      "sha256": "eda6e19cf7d7c25dcff874483940608863e66e953377dcf82ceea1c875bac11f"
+    },
+    {
+      "id": "NATURE-0005",
+      "sha256": "91b1537cb395d1bdd328f36be8deeb7981c2e99cec1c482e70517262c5688a9e"
+    },
+    {
+      "id": "NATURE-0006",
+      "sha256": "4fe5ba88154cd454b5733107594897be4c281cd2d205b12b78222d35b729afea"
+    },
+    {
+      "id": "NATURE-0007",
+      "sha256": "478cd281f115d540f1310cb9dc1c787089425afa382bfa4b29ba67603523ae95"
+    },
+    {
+      "id": "NATURE-0008",
+      "sha256": "925321ed7cb9b7d7e59865752f1090d8e919ea874cbad4c9ad9b058a8e3b3abf"
+    },
+    {
+      "id": "NATURE-0009",
+      "sha256": "2cc5ebf1a20bf28a92a579317b6f6303463f3f83fe33025a174e90417418fff4"
     }
   ]
 }

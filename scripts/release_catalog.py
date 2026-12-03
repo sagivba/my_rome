@@ -34,7 +34,7 @@ def public_catalog(root):
         require(eid in known and eid not in seen, f'unknown or duplicate public release ID: {eid}')
         seen.add(eid)
         entry = known[eid]
-        require(entry['kind'] in ('place', 'topic', 'person')
+        require(entry['kind'] in ('place', 'topic', 'person', 'species')
                 and entry['implementation_status'] == 'stub'
                 and entry['publication_status'] == 'draft', f'{eid}: not a supported baseline stub')
         path = safe_path(root, entry['path'])
