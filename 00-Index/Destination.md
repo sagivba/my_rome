@@ -137,3 +137,8 @@ tags: [index]
 - [[01-Destination/outskirts/La-Celsa|מאוזוליאום לה צ'לסה]]
 - [[01-Destination/east/Mausoleum-of-Helena|מאוזוליאום סנט אלנה]]
 - [[01-Destination/south/Tor-Marancia|רובע טור מרנצ'ה]]
+
+## רומא העתיקה: ארמון ומרוצים
+
+- [[01-Destination/ancient/Domus-Aurea|בית הזהב של נירון]]
+- [[01-Destination/ancient/Circus-Maximus|הקירקוס מקסימוס ומגדל מולטה]]

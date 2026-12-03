@@ -512,6 +512,14 @@
     {
       "id": "PLACE-1069",
       "sha256": "9523da36856d195bdce7b500e7931d479fb211764552b9ab02dd206519cd015c"
+    },
+    {
+      "id": "PLACE-0022",
+      "sha256": "fcb8eb779a505262921fab3e124ba07824ae6bf7fba1a38b5482304845f7d374"
+    },
+    {
+      "id": "PLACE-0025",
+      "sha256": "9a4cff647c9eaee1dd4aeae8b5e9d3e301aa8d76c404934bffdb1340eeb587c2"
     }
   ]
 }
