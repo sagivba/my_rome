@@ -9,6 +9,8 @@ import sys
 from uuid import uuid4
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'workflow/SCRIPTS'))
+from release_catalog import effective_catalog_path
 CATALOG = 'content-planning/04_CATALOG.json'
 TEMPLATE_CATALOG = 'workflow/FIXTURES/04_CATALOG.json'
 OUTPUT = '.quartz-runtime/public'
@@ -16,12 +18,13 @@ OUTPUT = '.quartz-runtime/public'
 
 def run_cli(*args):
     catalog = CATALOG if (ROOT / CATALOG).exists() else TEMPLATE_CATALOG
-    subprocess.run(
-        [sys.executable, 'workflow/SCRIPTS/03-07_travel_cli.py',
-         '--root', '.', '--catalog', catalog, *args],
-        cwd=ROOT,
-        check=True,
-    )
+    with effective_catalog_path(ROOT, catalog) as effective:
+        subprocess.run(
+            [sys.executable, 'workflow/SCRIPTS/03-07_travel_cli.py',
+             '--root', '.', '--catalog', effective, *args],
+            cwd=ROOT,
+            check=True,
+        )
 
 
 def check_build():

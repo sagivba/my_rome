@@ -8,9 +8,9 @@ name: Capitoline Museums
 name_he: המוזיאונים הקפיטוליניים
 name_local: Musei Capitolini
 visit_status: planned
-content_status: draft
-draft: true
-workflow_status: stub
+content_status: reviewed
+draft: false
+workflow_status: implemented
 type: place
 priority: high
 tags:
@@ -21,4 +21,19 @@ location:
   lon: 12.482211
 ---
 
-<!-- workflow: generated stub; do not publish -->
+## מאוסף עירוני למוזיאון
+המוזיאונים הקפיטוליניים מייחסים את ראשיתם לשנת 1471, כאשר סיקסטוס הרביעי העניק לתושבי רומא קבוצת פסלי ברונזה. האוסף קשור באופן הדוק לעיר עצמה ולממצאים שנאספו בה. שני הארמונות המרכזיים בכיכר הם Palazzo dei Conservatori ו-Palazzo Nuovo. אין לבלבל את תאריך התרומה עם מועד פתיחת המוזיאון במתכונתו הציבורית המאוחרת.
+
+## שלושה מוקדי התבוננות
+בארמון הקונסרבטורים חפשו את הזאבה הקפיטולינית ואת פסל הברונזה של מרקוס אורליוס על סוסו. המקור מוצג באולם מודרני ואילו בכיכר ניצב העתק, כדי להגן על המקור מן החשיפה החיצונית. אולם הזכוכית בתכנון קרלו איימונינו מקשר בין חלקי המוזיאון הישנים והחדשים ומבליט גם את יסודות מקדש יופיטר הקפיטוליני. לפי המוזיאון הפסל יוחס בטעות לקונסטנטינוס בימי הביניים; מועד יצירתו המדויק אינו ודאי. בארמון נואובו מוצג בין השאר פסיפס היונים. כדאי לקרוא את האוסף לא רק כרשימת יצירות אלא כעדות לאופן שבו רומא שימרה, פירשה והציגה את עברה.
+
+## ביקור
+
+הכניסה למוזיאונים מכיכר הקמפידוליו. בדקו בדף המוזיאונים את שעות הפתיחה, הכרטיסים והשינויים בתצוגה לפני הביקור.
+
+## מקורות
+
+- [תולדות האוסף](https://museicapitolini.org/en/gruppo-infopage/historia-del-museo)
+- [אולם מרקוס אורליוס](https://www.museicapitolini.org/en/percorsi/percorsi_per_sale/museo_del_palazzo_dei_conservatori/esedra_di_marco_aurelio)
+- [יצירות מרכזיות](https://www.museicapitolini.org/en/capolavori/)
+- [מידע לביקור](https://museicapitolini.org/en/informazioni_pratiche/orari_e_indirizzi)

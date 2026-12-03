@@ -9,9 +9,9 @@ name: Castel Sant'Angelo
 name_he: טירת סנטאנג'לו
 name_local: Castel Sant'Angelo
 visit_status: planned
-content_status: draft
-draft: true
-workflow_status: stub
+content_status: reviewed
+draft: false
+workflow_status: implemented
 type: place
 priority: high
 tags:
@@ -22,4 +22,17 @@ location:
   lon: 12.46638831
 ---
 
-<!-- workflow: generated stub; do not publish -->
+## הקשר וסיפור
+אדריאנוס הקים במאה השנייה מאוזוליאום לעצמו ולמשפחתו. המבנה שולב במערך ההגנה של רומא, עבר לידי האפיפיורים, שימש מגורים מבוצרים ולאחר מכן כלא. שם הטירה מקושר לאגדה על חזיון המלאך מיכאל בידי גרגוריוס הגדול בעת מגפה בשנת 590; המקור עצמו מגדיר זאת אגדה. המוזיאון הלאומי נוסד ב־1925.
+
+## הנדסה ומה לחפש
+הבחינו בין גוף המאוזוליאום הקדום לבין מערך הביצורים המאוחר, ובייחוד הבסטיונים והחומה המחומשת. רמפת הגישה וחצר המלאך ממחישות שימוש במבנה הקיים תוך התאמתו לצרכים חדשים. מתחם פסטו די בורגו משמש קשר נפרד לוותיקן, ולא בהכרח כלול בכרטיס הרגיל.
+
+## ביקור
+
+בדקו באתר המוזיאון אילו חללים פתוחים, מה כולל הכרטיס ואילו חלקים נגישים. המעבר המבוצר לוותיקן אינו בהכרח חלק מן הביקור הרגיל.
+
+## מקורות
+
+- [משרד התרבות האיטלקי: המוזיאון הלאומי של טירת סנטאנג׳לו](https://direzionemuseiroma.cultura.gov.it/museo-nazionale-di-castel-santangelo/)
+- [עיריית רומא: רובע בורגו](https://www.turismoroma.it/it/pagina/rione-xiv-borgo)
