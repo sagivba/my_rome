@@ -7,9 +7,9 @@ name: Piazza di Pietra
 name_he: פיאצה די פייטרה
 name_local: Piazza di Pietra
 visit_status: planned
-content_status: draft
-draft: true
-workflow_status: stub
+content_status: reviewed
+draft: false
+workflow_status: implemented
 type: place
 priority: medium
 tags:
@@ -20,4 +20,16 @@ location:
   lon: 12.4791537
 ---
 
-<!-- workflow: generated stub; do not publish -->
+## הקשר וסיפור
+כיכר די פייטרה נקראת על שם השרידים המרשימים של המקדש שהקים אנטונינוס פיוס לכבוד אדריאנוס, אביו המאמץ וקודמו. המקדש הוקם בשנת 145 לספירה, במתחם בעל אכסדרת עמודים. מן הצד הצפוני שרדו אחד־עשר מתוך חמישה־עשר עמודים. חזית המבנה המאוחר אינה שחזור של המקדש, אלא דוגמה לשימוש מחדש במבנה עתיק.
+
+## אדריכלות ומה לחפש
+מול שורת העמודים אפשר להשוות בין הפרופורציות של האבן העתיקה לקירות הבניין המאוחר. חלק מן הקורה שמעל העמודים שרד, ומפלס הרחוב העתיק נמצא כמה מטרים מתחת למפלס הנוכחי. ב־1879 שולבו השרידים בבניין הבורסה ולשכת המסחר בתכנון וירג׳יניו וספיניאני. בצד אחר של הכיכר נמצא Palazzo Ferrini-Cini מראשית המאה ה־17, עם כתובת הבעלות של משפחת צ׳יני. כך ניתן לראות באותו מרחב שלוש תקופות בלי לשחזר בדמיון עיר עתיקה שלמה.
+
+## ביקור
+
+לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
+
+## מקורות
+
+- [Hadrianeum date, surviving columns, original lower level, reuse and neighboring palace.](https://turismoroma.it/en/node/1521)
