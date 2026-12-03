@@ -54,3 +54,16 @@ tags: [index]
 - [[01-Destination/center/San-Luigi-dei-Francesi|סן לואיג׳י דיי פרנצ׳זי]]
 - [[01-Destination/east/Rione-I-Monti|רובע מונטי]]
 - [[01-Destination/center/Rione-VI-Parione|רובע פאריונה]]
+
+## יהדות רומא ומידע מעשי
+
+- [[01-Destination/jewish_history/Jewish-History-of-Rome|תולדות יהודי רומא]]
+- [[01-Destination/jewish_history/History-of-Roman-Ghetto|הגטו היהודי ברומא ותולדותיו]]
+- [[01-Destination/jewish_history/Jewish-Art-and-Heritage|המורשת והאמנות היהודית ברומא]]
+- [[01-Destination/practical/Kosher-Restaurants|מסעדות כשרות ברומא]]
+- [[01-Destination/practical/Kosher-Food-and-Services|מזון כשר ושירותים יהודיים]]
+- [[01-Destination/practical/Public-Transport|תחבורה ציבורית ברומא]]
+- [[01-Destination/practical/Tickets-and-Validation|כרטיסים ותיקוף דיגיטלי]]
+- [[01-Destination/jewish_history/Jewish-Rome-Middle-Ages|יהודי רומא בימי הביניים]]
+- [[01-Destination/jewish_history/Roman-Jews-1943|גירוש יהודי רומא ב-1943 וזיכרון השואה]]
+- [[01-Destination/jewish/San-Gregorio-Divina-Pieta|סן גרגוריו אין דיווינה פייטה]]
