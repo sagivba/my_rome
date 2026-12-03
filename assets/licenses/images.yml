@@ -15,3 +15,31 @@ images:
   license: Original project artwork, cleared for use in My Rome; no third-party attribution
     required.
   verification_date: '2026-12-02'
+- page: 60-Nature/nature/Psittacula-krameri.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/c/c3/Psittacula_krameri_-_male_pet.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Psittacula_krameri_-_male_pet.jpg
+  creator: Jhwodchuck
+  license: Public Domain
+  license_url: https://commons.wikimedia.org/wiki/File:Psittacula_krameri_-_male_pet.jpg#Licensing
+  verification_date: '2026-12-03'
+- page: 60-Nature/nature/Myiopsitta-monachus.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/8/8c/Myiopsitta_monachus.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Myiopsitta_monachus.jpg
+  creator: ZooFari
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  verification_date: '2026-12-03'
+- page: 60-Nature/nature/Ardea-cinerea.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/5/59/Ardea_cinerea_or_Grey_Heron.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Ardea_cinerea_or_Grey_Heron.jpg
+  creator: Ebla-ebla
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  verification_date: '2026-12-03'
+- page: 60-Nature/nature/Pistacia-lentiscus.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/d/db/Pistacia_lentiscus_fruit_RHu.JPG
+  source_url: https://commons.wikimedia.org/wiki/File:Pistacia_lentiscus_fruit_RHu.JPG
+  creator: Meneerke bloem
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  verification_date: '2026-12-03'
