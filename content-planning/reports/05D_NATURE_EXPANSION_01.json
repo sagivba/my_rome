@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "batch_id": "05D_nature_expansion_01",
+  "base_commit": "bab695476b6432f99be43fb34707135d9b6fb967",
+  "scope_ids": [
+    "NATURE-0021",
+    "NATURE-0016",
+    "NATURE-0010",
+    "NATURE-0011",
+    "NATURE-0017"
+  ],
+  "scope_description": "Ranks 1–5 from the preserved 05D candidate inventory.",
+  "gates": {
+    "Q1": {
+      "review": {
+        "schema_version": 1,
+        "stage": "Q1",
+        "scope_ids": [
+          "NATURE-0021",
+          "NATURE-0016",
+          "NATURE-0010",
+          "NATURE-0011",
+          "NATURE-0017"
+        ],
+        "results": [
+          {
+            "entry_id": "NATURE-0021",
+            "status": "pass",
+            "evidence": "Independent review against accepted census or official local site, species identification sources and the five-unit scope."
+          },
+          {
+            "entry_id": "NATURE-0016",
+            "status": "pass",
+            "evidence": "Independent review against accepted census or official local site, species identification sources and the five-unit scope."
+          },
+          {
+            "entry_id": "NATURE-0010",
+            "status": "pass",
+            "evidence": "Independent review against accepted census or official local site, species identification sources and the five-unit scope."
+          },
+          {
+            "entry_id": "NATURE-0011",
+            "status": "pass",
+            "evidence": "Independent review against accepted census or official local site, species identification sources and the five-unit scope."
+          },
+          {
+            "entry_id": "NATURE-0017",
+            "status": "pass",
+            "evidence": "Independent review against accepted census or official local site, species identification sources and the five-unit scope."
+          }
+        ],
+        "systemic_findings": [],
+        "input_sha256": "a029757226235caa84ab90823d6945437be36a24e802740238e11283bfa17122"
+      },
+      "decision": {
+        "stage": "Q1",
+        "status": "pass",
+        "scope_count": 5,
+        "problem_count": 0,
+        "blocking_percentage": 20,
+        "problem_percentage": 0.0,
+        "approved_ids": [
+          "NATURE-0010",
+          "NATURE-0011",
+          "NATURE-0016",
+          "NATURE-0017",
+          "NATURE-0021"
+        ],
+        "backlog": [],
+        "systemic_findings": []
+      }
+    },
+    "Q2": {
+      "review": {
+        "schema_version": 1,
+        "stage": "Q2",
+        "scope_ids": [
+          "NATURE-0021",
+          "NATURE-0016",
+          "NATURE-0010",
+          "NATURE-0011",
+          "NATURE-0017"
+        ],
+        "results": [
+          {
+            "entry_id": "NATURE-0021",
+            "status": "pass",
+            "evidence": "Independent content and attribution review of the final five drafts; sources and image records in 05D manifest."
+          },
+          {
+            "entry_id": "NATURE-0016",
+            "status": "pass",
+            "evidence": "Independent content and attribution review of the final five drafts; sources and image records in 05D manifest."
+          },
+          {
+            "entry_id": "NATURE-0010",
+            "status": "pass",
+            "evidence": "Independent content and attribution review of the final five drafts; sources and image records in 05D manifest."
+          },
+          {
+            "entry_id": "NATURE-0011",
+            "status": "pass",
+            "evidence": "Independent content and attribution review of the final five drafts; sources and image records in 05D manifest."
+          },
+          {
+            "entry_id": "NATURE-0017",
+            "status": "pass",
+            "evidence": "Independent content and attribution review of the final five drafts; sources and image records in 05D manifest."
+          }
+        ],
+        "systemic_findings": [],
+        "input_sha256": "76df2ddf325aea5c453d13d2d977e619e08cac8971c4cfd637b9251aa8240c91"
+      },
+      "decision": {
+        "stage": "Q2",
+        "status": "pass",
+        "scope_count": 5,
+        "problem_count": 0,
+        "blocking_percentage": 20,
+        "problem_percentage": 0.0,
+        "approved_ids": [
+          "NATURE-0010",
+          "NATURE-0011",
+          "NATURE-0016",
+          "NATURE-0017",
+          "NATURE-0021"
+        ],
+        "backlog": [],
+        "systemic_findings": []
+      }
+    }
+  },
+  "review_snapshots": {
+    "Q1": "Catalog after reserving the five IDs, before creating stubs.",
+    "Q2": "Frozen Markdown and manifest before generating the public pages."
+  },
+  "evidence": {
+    "NATURE-0021": "Battisti et al., table 1 (Columba livia dom.); RSPB separates feral and wild forms.",
+    "NATURE-0016": "Battisti et al., table 1; LIPU account supports Rome habitat and Italian residency.",
+    "NATURE-0010": "Parco archeologico del Colosseo, eastern Farnese Gardens; municipal pine grove; JRC and Hebrew Academy.",
+    "NATURE-0011": "Parco archeologico del Colosseo, San Bonaventura and Farnese Gardens; JRC species account.",
+    "NATURE-0017": "Battisti et al., table 1; LIPU and RSPB species accounts."
+  }
+}

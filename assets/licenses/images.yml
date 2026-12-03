@@ -43,3 +43,38 @@ images:
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0/
   verification_date: '2026-12-03'
+- page: 60-Nature/nature/Columba-livia.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/4/49/Pigeon_Columba_livia_amk.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Pigeon_Columba_livia_amk.jpg
+  creator: AngMoKio
+  license: CC BY-SA 2.5
+  license_url: https://creativecommons.org/licenses/by-sa/2.5/
+  verification_date: '2026-12-03'
+- page: 60-Nature/nature/Corvus-cornix.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/9/94/Hooded_Crow_-_Corvus_cornix.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Hooded_Crow_-_Corvus_cornix.jpg
+  creator: John Haslam
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0/
+  verification_date: '2026-12-03'
+- page: 60-Nature/nature/Pinus-pinea.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/c/c7/Pinus_pinea_in_Rome.JPG
+  source_url: https://commons.wikimedia.org/wiki/File:Pinus_pinea_in_Rome.JPG
+  creator: Patafisik
+  license: Public Domain
+  license_url: https://commons.wikimedia.org/wiki/File:Pinus_pinea_in_Rome.JPG#Licensing
+  verification_date: '2026-12-03'
+- page: 60-Nature/nature/Cupressus-sempervirens.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/5/54/Cupressus_sempervirens_A.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Cupressus_sempervirens_A.jpg
+  creator: Wouter Hagens
+  license: Public Domain
+  license_url: https://commons.wikimedia.org/wiki/File:Cupressus_sempervirens_A.jpg#Licensing
+  verification_date: '2026-12-03'
+- page: 60-Nature/nature/Turdus-merula.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/7/75/Blackbird_-_Turdus_merula_-_Male.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Blackbird_-_Turdus_merula_-_Male.jpg
+  creator: caroline legg
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0/
+  verification_date: '2026-12-03'
