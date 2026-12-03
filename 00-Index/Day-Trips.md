@@ -1,4 +1,5 @@
 ---
+draft: true
 type: index
 tags: [index, day-trip]
 ---
