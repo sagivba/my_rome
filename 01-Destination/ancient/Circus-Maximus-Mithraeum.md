@@ -8,9 +8,9 @@ name: Circus Maximus Mithraeum
 name_he: המיתראום של הקירקוס מקסימוס
 name_local: Mitreo del Circo Massimo
 visit_status: planned
-content_status: draft
-draft: true
-workflow_status: stub
+content_status: reviewed
+draft: false
+workflow_status: implemented
 type: place
 priority: high
 tags:
@@ -21,4 +21,17 @@ location:
   lon: 12.481712
 ---
 
-<!-- workflow: generated stub; do not publish -->
+## פולחן בתוך בניין קיים
+ב-1931, בעת עבודות להקמת מחסן תפאורות ותלבושות לתיאטרון האופרה, נחשף מתחם עתיק סמוך לקצה הקירקוס מקסימוס. במאה השלישית הוסבו חללים בקומת הקרקע שלו למקום פולחן למיתרה. אין זה המיתראום במרחצאות קרקלה: אלו שני אתרים נפרדים.
+
+## לקרוא את חלל הפולחן
+החדרים מחוברים זה לזה ומקורים בקמרונות חבית. גומחות שבהן הוצבו כנראה פסלונים וספסלי בנייה של סעודה פולחנית מאפשרים להבין כיצד החלל שימש את המשתתפים. ברצפה משובץ עיגול אלבסטר בין חלקי שיש; בקיר האחורי נשמרה גומחה לפסל שלא נמצא. בתבליטים מופיע המוטיב המיתראי של הריגת השור הקוסמי (tauroctonia), שהעירייה מפרשת כסמל לחיים ולפוריות. זו פרשנות איקונוגרפית, לא תיאור ודאי של טקס שכל המשתתפים ביצעו. שני שלבי שינוי זוהו בעקבות ניתוח התבליטים והחלל.
+
+## ביקור
+
+לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
+
+## מקורות
+
+- [Discovery, 3rd-century sanctuary, vaults, benches, iconography, access restrictions.](https://www.sovraintendenzaroma.it/i_luoghi/roma_antica/monumenti/mitreo_del_circo_massimo)
+- [Municipal reservation caps and PNRR closures for Aqua Virgo, Insula and Ludus; Mithraeum and nymphaeum listed for booked visits.](https://www.sovraintendenzaroma.it/content/modalit%C3%A0-di-accesso-e-prenotazione-ai-monumenti-del-territorio)
