@@ -6,10 +6,14 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'workflow/SCRIPTS'))
 
+from release_catalog import public_catalog
 from travel_track_b.common import frontmatter, is_private, require, safe_path, walk_files
 
 
 def stage_content():
+    release = public_catalog(ROOT)
+    published = {e["path"]: e["id"] for e in release["entries"]
+                 if e["publication_status"] == "published"} if release is not None else None
     content = ROOT / '.quartz-runtime/content'
     public_paths = (ROOT / 'scripts/content-paths.txt').read_text(encoding='utf-8').splitlines()
     if content.exists():
@@ -27,6 +31,9 @@ def stage_content():
                 meta, _ = frontmatter(path.read_text(encoding='utf-8-sig'))
                 if meta.get('draft') is True or is_private(relative, meta):
                     continue
+                if published is not None and meta.get('entry_id') is not None:
+                    require(published.get(relative) == meta['entry_id'],
+                            f'Catalog page has no reviewed release: {relative}')
             target = content / relative
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(path, target)
