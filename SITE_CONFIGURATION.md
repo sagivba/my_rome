@@ -16,7 +16,7 @@
 | `theme.colors.lightMode`, `theme.colors.darkMode` | צבעי הרקע, הטקסט והקישורים לכל מצב. השתמשו ב־hex בן שש ספרות. `highlight` ו־`textHighlight` מאפשרים גם ערוץ שקיפות. | צבעי הטמפלט לכל מצב |
 | `navigation` | מערך מסודר של `label` ו־`slug`. המערך הריק מסתיר את התפריט. | ששת הקישורים המקוריים |
 | `hiddenTopLevel` | שמות תיקיות שיישארו מוסתרות בסייר | `Templates`, ‏`assets`, ‏`90-Reference` |
-| `home.sections` | סדר הצגת `intro`, ‏`quickLinks`, ‏`content` בדף הבית. אפשר לבחור כל תת־קבוצה לא ריקה. | `["content"]` |
+| `home.sections` | סדר הצגת `intro`, ‏`quickLinks`, ‏`statistics` ו־`content` בדף הבית. `statistics` מציג את „העיר במספרים” לפי הערכים שפורסמו ומקשר לקטלוג הידע. | `["content"]` כשלא הוגדר ערך |
 | `home.intro` | `heading` ו־`text` אופציונלי | נדרש כש־`intro` מופיע בסדר הסעיפים |
 | `home.quickLinks` | `heading`, מערך `items` של קישורים ו־`style` מסוג `cards` או `list` | הצגה ככרטיסים כשמוגדר הסעיף |
 | `home.markdownPath` | Note ציבורי תחת `00-Index/` המשמש תוכן לדף הבית. ה־Note לא יגדיר `permalink`. | `00-Index/Home.md` |

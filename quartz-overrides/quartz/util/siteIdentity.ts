@@ -2,7 +2,7 @@ import rawSiteConfig from "../../site.config.json"
 import { FilePath, FullSlug, resolveRelative, slugifyFilePath } from "./path"
 
 type SiteLink = { label: string; slug: string }
-type HomeSection = "intro" | "quickLinks" | "content"
+type HomeSection = "intro" | "quickLinks" | "statistics" | "content"
 
 type SiteIdentity = {
   siteTitle: string

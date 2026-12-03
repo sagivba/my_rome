@@ -39,11 +39,12 @@ const beforeBody = baseLayout.defaults.beforeBody ?? []
 const { components, home, branding } = siteIdentity
 const titleEnd = components.breadcrumbs ? 2 : 1
 
+const contentPage = config.plugins.pageTypes?.find(({ name }) => name === "ContentPage")
+if (!contentPage) throw new Error("Site identity requires the Quartz content page plugin")
+const contentBody = contentPage.body
+contentPage.body = () => IdentityHome(contentBody(undefined))
+
 if (home.sections.some((section) => section !== "content")) {
-  const contentPage = config.plugins.pageTypes?.find(({ name }) => name === "ContentPage")
-  if (!contentPage) throw new Error("Site identity requires the Quartz content page plugin")
-  const contentBody = contentPage.body
-  contentPage.body = () => IdentityHome(contentBody(undefined))
   config.plugins.transformers.splice(1, 0, {
     name: "IdentityHomeTitle",
     markdownPlugins: () => [() => (_tree, file) => {
