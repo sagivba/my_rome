@@ -900,7 +900,7 @@ images:
 - path: assets/images/explainers/theatre-of-marcellus-exploded.webp
   page: quartz-overrides/quartz/static/guides/vitruvius-rome.html
   role: explainer
-  source: Interpretive exploded axonometric assembly of the theatre. Original ChatGPT-generated artwork for My Rome.
+  source: Interpretive exploded axonometric assembly of the theatre selected for the Vitruvius guide. Original ChatGPT-generated artwork for My Rome.
     Hypothetical details are labeled as interpretive; no third-party imagery embedded.
   creator: Original project artwork (created with ChatGPT)
   license: Original project artwork, cleared for use in the guide; no third-party

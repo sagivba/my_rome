@@ -25,12 +25,14 @@ export default (({ mobile = false } = {}) => {
         </button>}
         <ul id={mobile ? "primary-navigation-items" : undefined}>
           {navigationItems.map(({ label, slug }) => {
-            const target = slugifyFilePath(slug as FilePath, true)
+            const standalone = slug.endsWith(".html")
+            const target = standalone ? slug as FullSlug : slugifyFilePath(slug as FilePath, true)
             return (
               <li>
                 <a
                   href={resolveRelative(current, target)}
-                  class="internal"
+                  class={standalone ? undefined : "internal"}
+                  data-router-ignore={standalone ? "true" : undefined}
                   aria-current={fileData.slug === target ? "page" : undefined}
                 >
                   {label}
