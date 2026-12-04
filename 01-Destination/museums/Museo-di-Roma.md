@@ -31,6 +31,12 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![חזית פאלאצו בראסקי, משכנו של מוזיאון רומא](../../assets/images/rome-json/place-0037.webp)
+
+Krzysztof Golik (Tournasol7) · Wikimedia Commons · [מקור](https://commons.wikimedia.org/wiki/File:Palazzo_Braschi_in_Rome.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
+
 ## מקורות
 
 - [Palace, staircase, collection types and rotating display.](https://turismoroma.it/en/places/museo-di-roma-%E2%80%93-palazzo-braschi)

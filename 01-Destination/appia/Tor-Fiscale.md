@@ -32,6 +32,12 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![שרידי אמות המים בפארק טורה דל פיסקאלה](../../assets/images/rome-json/place-1067.webp)
+
+Roundtheworld (מעלה הקובץ המקורי) · Wikimedia Commons · [מקור](https://commons.wikimedia.org/wiki/File:Tor_Fiscale_Park1.JPG) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) · המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
+
 ## מקורות
 
 - [Aqueduct intersection, tower dating, agricultural interpretation and park access](https://www.parcoarcheologicoappiaantica.it/luoghi/torre-del-fiscale/)
