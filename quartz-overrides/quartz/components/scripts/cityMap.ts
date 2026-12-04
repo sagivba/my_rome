@@ -57,7 +57,10 @@ export async function renderCityMap(section: HTMLElement) {
     const leaflet = await (search ? loadLeafletCluster() : loadLeaflet())
     if (events.signal.aborted || !section.isConnected) return
 
-    const renderedMap = leaflet.map(canvas, { scrollWheelZoom: false, maxZoom: 19 })
+    // Leaflet ignores fitBounds during a zoom animation, including a search or filter update.
+    const renderedMap = leaflet.map(canvas, {
+      scrollWheelZoom: false, maxZoom: 19, zoomAnimation: false,
+    })
     map = renderedMap
     const markers = rows.map(({ element }) => {
       const { title, latitude, longitude, color }: MarkerData = JSON.parse(element.dataset.mapPlace!)
@@ -99,7 +102,9 @@ export async function renderCityMap(section: HTMLElement) {
       const visible = markers.filter(({ element }) => !element.hidden)
       cluster.addLayers(visible.map(({ marker }) => marker))
       if (visible.length) {
-        renderedMap.fitBounds(visible.map(({ point }) => point), { padding: [24, 24], maxZoom: 17 })
+        renderedMap.fitBounds(visible.map(({ point }) => point), {
+          padding: [24, 24], maxZoom: 17, animate: false,
+        })
       }
     }
     filterPlaces()

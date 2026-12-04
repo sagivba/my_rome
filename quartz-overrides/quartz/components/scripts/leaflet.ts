@@ -4,7 +4,7 @@ export type LeafletMap = {
   remove(): void
   closePopup(): void
   setView(point: Coordinate, zoom: number): void
-  fitBounds(points: Coordinate[], options: { padding: Coordinate; maxZoom: number }): void
+  fitBounds(points: Coordinate[], options: { padding: Coordinate; maxZoom: number; animate?: boolean }): void
 }
 
 type LeafletLayer = { addTo(map: LeafletMap): void }
@@ -19,7 +19,7 @@ type LeafletCluster = LeafletLayer & {
 }
 
 type Leaflet = {
-  map(node: HTMLElement, options: { scrollWheelZoom: boolean; maxZoom?: number }): LeafletMap
+  map(node: HTMLElement, options: { scrollWheelZoom: boolean; maxZoom?: number; zoomAnimation?: boolean }): LeafletMap
   tileLayer(url: string, options: { attribution: string; maxZoom: number }): LeafletLayer & {
     on(event: string, listener: () => void): void
   }
