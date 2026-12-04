@@ -1,6 +1,7 @@
 import { slugifyFilePath, type FilePath } from "../util/path"
 import type { CityMapOptions, CityMapPlace } from "./cityMapData"
 import locations from "./placeMapLocations.json"
+import mapImages from "./romeMapImages.json"
 
 const categories = {
   ancient: { id: "ancient", label: "רומא העתיקה", color: "#8a4938" },
@@ -29,13 +30,14 @@ const folderCategories: Record<string, keyof typeof categories> = {
 }
 
 const places = new Map<CityMapPlace["slug"], CityMapPlace>()
-for (const [path, { location }] of Object.entries(locations)) {
+for (const [path, { location, catalogId }] of Object.entries(locations)) {
   const slug = slugifyFilePath(path as FilePath, true)
   const folder = path.slice(0, path.lastIndexOf("/"))
   const category = categories[folderCategories[folder]]
   if (!category || places.has(slug)) throw new Error(`Invalid Rome map page: ${path}`)
 
   const title = path.slice(folder.length + 1).replace(/\.md$/, "").replaceAll("-", " ")
+  const image = catalogId ? mapImages[catalogId as keyof typeof mapImages] : undefined
   places.set(slug, {
     slug,
     title,
@@ -45,6 +47,7 @@ for (const [path, { location }] of Object.entries(locations)) {
     longitude: location.lon,
     pointType: location.kind,
     pointLabel: "נקודת ייחוס לאתר",
+    ...(image ? { image } : {}),
   })
 }
 
