@@ -852,3 +852,30 @@ images:
   license: CC BY-SA 2.5
   license_url: https://creativecommons.org/licenses/by-sa/2.5/
   verification_date: '2026-12-04'
+- path: assets/images/explainers/vitruvius-rome-marcellus.webp
+  page: quartz-overrides/quartz/static/guides/vitruvius-rome.html
+  role: explainer
+  source: Original schematic artwork created with ChatGPT for this guide; no third-party
+    imagery embedded. Not an archaeological reconstruction.
+  creator: Original project artwork (created with ChatGPT)
+  license: Original project artwork, cleared for use in the guide; no third-party
+    attribution required.
+  verification_date: '2026-12-04'
+- path: assets/images/explainers/vitruvius-rome-house-finish.webp
+  page: quartz-overrides/quartz/static/guides/vitruvius-rome.html
+  role: explainer
+  source: Original schematic artwork created with ChatGPT for this guide; no third-party
+    imagery embedded. Not an archaeological reconstruction.
+  creator: Original project artwork (created with ChatGPT)
+  license: Original project artwork, cleared for use in the guide; no third-party
+    attribution required.
+  verification_date: '2026-12-04'
+- path: assets/images/explainers/vitruvius-rome-pyramid.webp
+  page: quartz-overrides/quartz/static/guides/vitruvius-rome.html
+  role: explainer
+  source: Original schematic artwork created with ChatGPT for this guide; no third-party
+    imagery embedded. Not an archaeological reconstruction.
+  creator: Original project artwork (created with ChatGPT)
+  license: Original project artwork, cleared for use in the guide; no third-party
+    attribution required.
+  verification_date: '2026-12-04'
