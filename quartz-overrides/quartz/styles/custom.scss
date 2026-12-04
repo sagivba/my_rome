@@ -7,6 +7,14 @@
   text-align: start;
 
   article {
+    blockquote {
+      margin-inline: 0;
+      padding: 0.25rem 1rem;
+      border: 0;
+      border-inline-start: 3px solid var(--tertiary);
+      background: var(--highlight);
+    }
+
     ul,
     ol {
       padding-inline-start: 2rem;
