@@ -775,3 +775,45 @@ images:
   attribution: Manfred Heyde — Ara Pacis Rom.jpg — Wikimedia Commons — CC BY-SA 3.0
   sha256: dd2cf21819f4b3ad12daaee4b843fe33d86c2aeb5af9334ecf9c8cddc14ccc06
   modifications: המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
+- asset_id: COMMONS-JSON-PLACE-0039
+  entry_id: PLACE-0039
+  page: 01-Destination/center/Campo-de-Fiori.md
+  path: assets/images/rome-json/place-0039.webp
+  image_url: https://upload.wikimedia.org/wikipedia/commons/5/51/IT-Rom-campodefiori-2.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:IT-Rom-campodefiori-2.jpg
+  creator: Bgabel (Wikivoyage Shared)
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  verification_date: '2026-12-04'
+  alt: דוכני פרחים בכיכר קמפו די פיורי ברומא
+  attribution: Bgabel (Wikivoyage Shared) · Wikimedia Commons
+  sha256: c8a92b26213a0dd228e0151011b92e712b41f981f0ad793f310b7f3ebb615ee1
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
+- asset_id: COMMONS-JSON-PLACE-0037
+  entry_id: PLACE-0037
+  page: 01-Destination/museums/Museo-di-Roma.md
+  path: assets/images/rome-json/place-0037.webp
+  image_url: https://upload.wikimedia.org/wikipedia/commons/f/f3/Palazzo_Braschi_in_Rome.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Palazzo_Braschi_in_Rome.jpg
+  creator: Krzysztof Golik (Tournasol7)
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  verification_date: '2026-12-04'
+  alt: חזית פאלאצו בראסקי, משכנו של מוזיאון רומא
+  attribution: Krzysztof Golik (Tournasol7) · Wikimedia Commons
+  sha256: 145a2e1f1635090372c3bdcbfc2e9c128d561d6617ed29469249a26fe81fc3c1
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
+- asset_id: COMMONS-JSON-PLACE-1067
+  entry_id: PLACE-1067
+  page: 01-Destination/appia/Tor-Fiscale.md
+  path: assets/images/rome-json/place-1067.webp
+  image_url: https://upload.wikimedia.org/wikipedia/commons/4/4f/Tor_Fiscale_Park1.JPG
+  source_url: https://commons.wikimedia.org/wiki/File:Tor_Fiscale_Park1.JPG
+  creator: Roundtheworld (מעלה הקובץ המקורי)
+  license: CC0 1.0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-04'
+  alt: שרידי אמות המים בפארק טורה דל פיסקאלה
+  attribution: Roundtheworld (מעלה הקובץ המקורי) · Wikimedia Commons
+  sha256: e505566af92e822c81a0b34fa9dad691acbae45ec940b00df05f655bce56bccf
+  modifications: המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך

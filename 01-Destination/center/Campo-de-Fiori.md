@@ -34,6 +34,12 @@ location:
 
 לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
 
+## תמונות
+
+![דוכני פרחים בכיכר קמפו די פיורי ברומא](../../assets/images/rome-json/place-0039.webp)
+
+Bgabel (Wikivoyage Shared) · Wikimedia Commons · [מקור](https://commons.wikimedia.org/wiki/File:IT-Rom-campodefiori-2.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
+
 ## מקורות
 
 - [Market transfer and schedule, Bruno memorial, Terrina fountain history.](https://www.turismoroma.it/en/places/campo-de%E2%80%99-fiori)
