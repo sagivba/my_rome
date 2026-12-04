@@ -5,7 +5,7 @@ import styles from "./styles/cityMap.scss"
 // @ts-expect-error Quartz loads inline client scripts as strings.
 import script from "./scripts/maps.inline"
 
-function PlaceDetails({ place, articleHref }: { place: CityMapPlace; articleHref?: string }) {
+function PlaceDetails({ place, pageSlug, articleHref }: { place: CityMapPlace; pageSlug: FullSlug; articleHref?: string }) {
   const { latitude, longitude, pointLabel, entranceDescription, navigation } = place
   const googleMaps = new URL("https://www.google.com/maps/search/")
   googleMaps.search = new URLSearchParams({ api: "1", query: `${latitude},${longitude}` }).toString()
@@ -14,7 +14,7 @@ function PlaceDetails({ place, articleHref }: { place: CityMapPlace; articleHref
       {articleHref && <a class="internal city-map__article" href={articleHref}>{place.title}</a>}
       {place.image && (
         <figure class="city-map__image">
-          <img src={resolveRelative(place.slug, place.image.path as FullSlug)} alt={place.image.alt}
+          <img src={resolveRelative(pageSlug, place.image.path as FullSlug)} alt={place.image.alt}
             loading="lazy" decoding="async" />
           <figcaption>
             <span class="city-map__image-kind">
@@ -102,14 +102,14 @@ export default ((options: CityMapOptions) => {
             <ul class="city-map__results" data-map-results aria-label="מקומות במפה">
               {places.map((place) => (
                 <li {...placeAttributes(place)}>
-                  <PlaceDetails place={place} articleHref={resolveRelative(slug, place.slug)} />
+                  <PlaceDetails place={place} pageSlug={slug} articleHref={resolveRelative(slug, place.slug)} />
                   <button type="button" data-map-show aria-label={`הצגת ${place.title} במפה`} hidden>הצגה על המפה</button>
                 </li>
               ))}
             </ul>
           </>
         ) : (
-          <div {...placeAttributes(places[0])}><PlaceDetails place={places[0]} /></div>
+          <div {...placeAttributes(places[0])}><PlaceDetails place={places[0]} pageSlug={slug} /></div>
         )}
       </section>
     )
