@@ -325,7 +325,12 @@
         "NATURE-0016",
         "NATURE-0010",
         "NATURE-0011",
-        "NATURE-0017"
+        "NATURE-0017",
+        "NATURE-0043",
+        "NATURE-0044",
+        "NATURE-0045",
+        "NATURE-0046",
+        "NATURE-0047"
       ]
     },
     {
@@ -2316,6 +2321,90 @@
       "url": "https://www.rspb.org.uk/birds-and-wildlife/blackbird",
       "checked_at": "2026-12-03",
       "verified_claim": "Sex differences, garden habits, food and song."
+    },
+    {
+      "id": "SRC-VIENNA-BIRDS-SURVEY",
+      "url": "https://www.researchgate.net/publication/406878594_Breeding_birds_in_the_largest_historical_urban_park_of_Rome_Villa_Doria_Pamphilj_community_structure_and_spatial_patterns_of_species_richness_and_occurrence",
+      "checked_at": "2026-12-04",
+      "verified_claim": "Table 1, March–June 2024 survey: presence in 74, 49, 47, 27, and 6 sampled spatial units, respectively, for the five species."
+    },
+    {
+      "id": "SRC-VIENNA-BIRDS-PARK",
+      "url": "https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF77018",
+      "checked_at": "2026-12-04",
+      "verified_claim": "Confirms the large lake in the park. The survey confirms park-level species presence."
+    },
+    {
+      "id": "SRC-VIENNA-BIRDS-0043",
+      "url": "https://www.lipu.it/uccelli/conoscerli-proteggerli/cinciarella",
+      "checked_at": "2026-12-04",
+      "verified_claim": "Species identification, Italian vernacular name, habitat and residency."
+    },
+    {
+      "id": "SRC-VIENNA-BIRDS-GUIDE-0043",
+      "url": "https://sagivba.github.io/Vienna-2026-tour-guide/60-Nature/Birds/Eurasian-Blue-Tit",
+      "checked_at": "2026-12-04",
+      "verified_claim": "General field identification and documented Wikimedia Commons image provenance."
+    },
+    {
+      "id": "SRC-VIENNA-BIRDS-0044",
+      "url": "https://www.lipu.it/uccelli/conoscerli-proteggerli/colombaccio",
+      "checked_at": "2026-12-04",
+      "verified_claim": "Species identification, Italian vernacular name, habitat and residency."
+    },
+    {
+      "id": "SRC-VIENNA-BIRDS-GUIDE-0044",
+      "url": "https://sagivba.github.io/Vienna-2026-tour-guide/60-Nature/Birds/Common-Wood-Pigeon",
+      "checked_at": "2026-12-04",
+      "verified_claim": "General field identification and documented Wikimedia Commons image provenance."
+    },
+    {
+      "id": "SRC-VIENNA-BIRDS-0045",
+      "url": "https://www.lipu.it/uccelli/conoscerli-proteggerli/cinciallegra",
+      "checked_at": "2026-12-04",
+      "verified_claim": "Species identification, Italian vernacular name, habitat and residency."
+    },
+    {
+      "id": "SRC-VIENNA-BIRDS-GUIDE-0045",
+      "url": "https://sagivba.github.io/Vienna-2026-tour-guide/60-Nature/Birds/Great-Tit",
+      "checked_at": "2026-12-04",
+      "verified_claim": "General field identification and documented Wikimedia Commons image provenance."
+    },
+    {
+      "id": "SRC-VIENNA-BIRDS-0046",
+      "url": "https://www.lipu.it/uccelli/conoscerli-proteggerli/picchio-rosso-maggiore",
+      "checked_at": "2026-12-04",
+      "verified_claim": "Species identification, Italian vernacular name, habitat and residency."
+    },
+    {
+      "id": "SRC-VIENNA-BIRDS-GUIDE-0046",
+      "url": "https://sagivba.github.io/Vienna-2026-tour-guide/60-Nature/Birds/Great-Spotted-Woodpecker",
+      "checked_at": "2026-12-04",
+      "verified_claim": "General field identification and documented Wikimedia Commons image provenance."
+    },
+    {
+      "id": "SRC-VIENNA-BIRDS-WOODPECKER-FIELD",
+      "url": "https://www.rspb.org.uk/birds-and-wildlife/great-spotted-woodpecker",
+      "checked_at": "2026-12-04",
+      "verified_claim": "Field identification, clinging to tree trunks, and spring drumming."
+    },
+    {
+      "id": "SRC-VIENNA-BIRDS-0047",
+      "url": "https://www.lipu.it/uccelli/conoscerli-proteggerli/germano-reale",
+      "checked_at": "2026-12-04",
+      "verified_claim": "Species identification, Italian vernacular name, habitat and residency."
+    },
+    {
+      "id": "SRC-VIENNA-BIRDS-GUIDE-0047",
+      "url": "https://sagivba.github.io/Vienna-2026-tour-guide/60-Nature/Birds/Mallard",
+      "checked_at": "2026-12-04",
+      "verified_claim": "General field identification and documented Wikimedia Commons image provenance."
+    },
+    {
+      "id": "SRC-VIENNA-BIRDS-MALLARD-FIELD",
+      "url": "https://www.rspb.org.uk/birds-and-wildlife/mallard",
+      "checked_at": "2026-12-04",
+      "verified_claim": "Field identification, including the speculum and fading male breeding plumage."
     }
   ],
   "entries": [
@@ -9704,6 +9793,159 @@
       "publication_status": "draft",
       "gaps": [],
       "last_verified": "2026-12-03",
+      "species_group": "birds",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0043",
+      "kind": "species",
+      "name_he": "ירגזי כחול",
+      "name": "Eurasian blue tit",
+      "name_local": "Cinciarella",
+      "aliases": [
+        "Cyanistes caeruleus"
+      ],
+      "area": "Villa Doria Pamphilj, Rome",
+      "path": "60-Nature/nature/Cyanistes-caeruleus.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "SRC-VIENNA-BIRDS-SURVEY",
+        "SRC-VIENNA-BIRDS-0043",
+        "SRC-VIENNA-BIRDS-GUIDE-0043"
+      ],
+      "scope_id": "nature",
+      "research_status": "reviewed",
+      "implementation_status": "stub",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "draft",
+      "gaps": [],
+      "last_verified": "2026-12-04",
+      "species_group": "birds",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0044",
+      "kind": "species",
+      "name_he": "יונת עצים",
+      "name": "Common wood pigeon",
+      "name_local": "Colombaccio",
+      "aliases": [
+        "Columba palumbus"
+      ],
+      "area": "Villa Doria Pamphilj, Rome",
+      "path": "60-Nature/nature/Columba-palumbus.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "SRC-VIENNA-BIRDS-SURVEY",
+        "SRC-VIENNA-BIRDS-0044",
+        "SRC-VIENNA-BIRDS-GUIDE-0044"
+      ],
+      "scope_id": "nature",
+      "research_status": "reviewed",
+      "implementation_status": "stub",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "draft",
+      "gaps": [],
+      "last_verified": "2026-12-04",
+      "species_group": "birds",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0045",
+      "kind": "species",
+      "name_he": "ירגזי מצוי",
+      "name": "Great tit",
+      "name_local": "Cinciallegra",
+      "aliases": [
+        "Parus major"
+      ],
+      "area": "Villa Doria Pamphilj, Rome",
+      "path": "60-Nature/nature/Parus-major.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "SRC-VIENNA-BIRDS-SURVEY",
+        "SRC-VIENNA-BIRDS-0045",
+        "SRC-VIENNA-BIRDS-GUIDE-0045"
+      ],
+      "scope_id": "nature",
+      "research_status": "reviewed",
+      "implementation_status": "stub",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "draft",
+      "gaps": [],
+      "last_verified": "2026-12-04",
+      "species_group": "birds",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0046",
+      "kind": "species",
+      "name_he": "נקר עקוד גדול",
+      "name": "Great spotted woodpecker",
+      "name_local": "Picchio rosso maggiore",
+      "aliases": [
+        "Dendrocopos major"
+      ],
+      "area": "Villa Doria Pamphilj, Rome",
+      "path": "60-Nature/nature/Dendrocopos-major.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "SRC-VIENNA-BIRDS-SURVEY",
+        "SRC-VIENNA-BIRDS-0046",
+        "SRC-VIENNA-BIRDS-GUIDE-0046",
+        "SRC-VIENNA-BIRDS-WOODPECKER-FIELD"
+      ],
+      "scope_id": "nature",
+      "research_status": "reviewed",
+      "implementation_status": "stub",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "draft",
+      "gaps": [],
+      "last_verified": "2026-12-04",
+      "species_group": "birds",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "NATURE-0047",
+      "kind": "species",
+      "name_he": "ברכייה",
+      "name": "Mallard",
+      "name_local": "Germano reale",
+      "aliases": [
+        "Anas platyrhynchos"
+      ],
+      "area": "Villa Doria Pamphilj, Rome",
+      "path": "60-Nature/nature/Anas-platyrhynchos.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "SRC-VIENNA-BIRDS-SURVEY",
+        "SRC-VIENNA-BIRDS-0047",
+        "SRC-VIENNA-BIRDS-GUIDE-0047",
+        "SRC-VIENNA-BIRDS-PARK",
+        "SRC-VIENNA-BIRDS-MALLARD-FIELD"
+      ],
+      "scope_id": "nature",
+      "research_status": "reviewed",
+      "implementation_status": "stub",
+      "maturity": null,
+      "image_status": "verified",
+      "publication_status": "draft",
+      "gaps": [],
+      "last_verified": "2026-12-04",
       "species_group": "birds",
       "exceptional_species": false,
       "exception_reason": null
