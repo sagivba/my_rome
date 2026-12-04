@@ -46,6 +46,10 @@ location:
 
 Giovanni Battista Piranesi, The Theatre of Marcellus (Teatro di Marcello), from "Vedute di Roma", The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1937. CC0 1.0. · [מקור](<https://www.metmuseum.org/art/collection/search/363908>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) · המרה ל־WebP והתאמת גודל לתצוגה לפי הצורך
 
+## בעיניו של ויטרוביוס
+
+שתי קומות הקשתות מדגימות את הקצב החזותי שתיאר ויטרוביוס. החזרה על מפתח ועמוד קושרת את החזית, והמעבר מן הסדר הדורי ליוני מבדיל בין הקומות. [שלושת האיורים במדריך מקשרים את החזית למערך היציעים והמעברים](https://sagivba.github.io/my_rome/static/guides/vitruvius-rome.html#marcellus).
+
 ## מקורות
 
 - [Caesar/Augustus, layers, structural systems, capacity estimate and exterior access.](https://www.turismoroma.it/en/places/theatre-marcellus)

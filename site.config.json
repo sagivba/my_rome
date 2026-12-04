@@ -18,6 +18,10 @@
       "slug": "00-Index/Destination"
     },
     {
+      "label": "מדריך ויטרוביוס",
+      "slug": "static/guides/vitruvius-rome.html"
+    },
+    {
       "label": "אנשים",
       "slug": "00-Index/People"
     },
