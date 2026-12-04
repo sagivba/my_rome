@@ -1,3 +1,5 @@
+import CityMap from "./quartz/components/CityMap"
+import { romeMap } from "./quartz/components/romeMap"
 import PlaceMapLinks from "./quartz/components/PlaceMapLinks"
 import { Explorer } from "@quartz-community/explorer/components"
 import { componentRegistry } from "./quartz/components/registry"
@@ -87,6 +89,7 @@ export const layout = await loadQuartzLayout({
       PlaceMapLinks(),
       ...beforeBody.slice(titleEnd),
       ...(components.routeMap ? [RouteMap()] : []),
+      CityMap(romeMap),
     ],
   },
 })

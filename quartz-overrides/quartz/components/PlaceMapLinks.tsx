@@ -5,7 +5,7 @@ import style from "./styles/placeMapLinks.scss"
 type Point = { lat: number; lon: number }
 type PlaceLocation = {
   location: Point
-  navigation?: Point
+  navigation?: Point & { kind: string }
   walkingClosureSource?: string
   visitNotice?: string
 }
@@ -26,6 +26,12 @@ const PlaceMapLinks: QuartzComponent = ({ fileData }) => {
     dir_action: "navigate",
   })
 
+  const walkingLabel = place.navigation?.kind === "entrance"
+    ? "ניווט רגלי לכניסה המאומתת"
+    : place.navigation
+      ? "ניווט רגלי לנקודת הגישה"
+      : "ניווט רגלי לנקודת הייחוס"
+
   return (
     <>
       {place.visitNotice && place.walkingClosureSource && (
@@ -39,8 +45,8 @@ const PlaceMapLinks: QuartzComponent = ({ fileData }) => {
           <span>הצגה ב־<bdi>Google Maps</bdi></span>
         </a>
         {walking && (
-          <a href={`https://www.google.com/maps/dir/?${walking}`} aria-label="ניווט רגלי ב־Google Maps">
-            ניווט רגלי
+          <a href={`https://www.google.com/maps/dir/?${walking}`} aria-label={`${walkingLabel} ב־Google Maps`}>
+            {walkingLabel}
           </a>
         )}
       </div>
