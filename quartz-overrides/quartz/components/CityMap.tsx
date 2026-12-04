@@ -1,5 +1,5 @@
 import type { QuartzComponent, QuartzComponentConstructor } from "./types"
-import { resolveRelative } from "../util/path"
+import { resolveRelative, type FullSlug } from "../util/path"
 import type { CityMapOptions, CityMapPlace } from "./cityMapData"
 import styles from "./styles/cityMap.scss"
 // @ts-expect-error Quartz loads inline client scripts as strings.
@@ -12,6 +12,24 @@ function PlaceDetails({ place, articleHref }: { place: CityMapPlace; articleHref
   return (
     <div class="city-map__place">
       {articleHref && <a class="internal city-map__article" href={articleHref}>{place.title}</a>}
+      {place.image && (
+        <figure class="city-map__image">
+          <img src={resolveRelative(place.slug, place.image.path as FullSlug)} alt={place.image.alt}
+            loading="lazy" decoding="async" />
+          <figcaption>
+            <span class="city-map__image-kind">
+              {place.image.kind === "photograph" ? "תצלום"
+                : place.image.kind === "diagram" ? "תרשים" : "דימוי היסטורי"}
+            </span>
+            <span>{place.image.attribution}</span>
+            <span>
+              <a href={place.image.sourceUrl} target="_blank" rel="noopener noreferrer">מקור התמונה</a>
+              {" · "}
+              <a href={place.image.licenseUrl} target="_blank" rel="noopener noreferrer">{place.image.license}</a>
+            </span>
+          </figcaption>
+        </figure>
+      )}
       <span class="city-map__point-label">{pointLabel}</span>
       {entranceDescription && <span class="city-map__entrance"><strong>הגעה וכניסה</strong> · {entranceDescription}</span>}
       <div class="city-map__actions">
