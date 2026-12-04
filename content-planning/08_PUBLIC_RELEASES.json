@@ -51,7 +51,7 @@
     },
     {
       "id": "PLACE-0012",
-      "sha256": "2908d85ae6e53fd6f814eead4176993edbd692a33851bb9f8f1d742168d36f2f"
+      "sha256": "c38659ab3711a6a24be6e0669467180c8594b6a1fef6198ca94087d4234fe984"
     },
     {
       "id": "PLACE-0013",
@@ -111,11 +111,11 @@
     },
     {
       "id": "TOPIC-0001",
-      "sha256": "8174a07706b3e87319291984765f3f7c8ba8063096b216b051750cf9591deeeb"
+      "sha256": "d13e17f4af6793a5649151442d48be17a6e97bee6da258a62317d26608c6c699"
     },
     {
       "id": "TOPIC-0002",
-      "sha256": "0e52489acfb9445d28babf256ffa02a182203542941c1809c1e687c36f5880eb"
+      "sha256": "f2191999cd7d77510a7900970258ca6e7cbf79fc97ec21544641d037bc21fb5d"
     },
     {
       "id": "PERSON-0002",
@@ -191,7 +191,7 @@
     },
     {
       "id": "TOPIC-0021",
-      "sha256": "f6b5a39371a68d8844f7f645e7115398e6ab81beb2b2f057cdd17ef9c4f3ccee"
+      "sha256": "c7e4b4a5db4ff799139230d094bdf03be8133cf21771b2b14d68f16dc156d387"
     },
     {
       "id": "TOPIC-0022",
@@ -219,7 +219,7 @@
     },
     {
       "id": "PLACE-1002",
-      "sha256": "b902330811008bca50dbc88048b96d5c29f16d525d21e6e44a17c1fcedc367bc"
+      "sha256": "5476b52546a9f8c4dbd593997d439448dcc031b7f6b29aae73a05a554704732f"
     },
     {
       "id": "PLACE-1106",
@@ -455,7 +455,7 @@
     },
     {
       "id": "PLACE-1001",
-      "sha256": "a599670c2a91cf2f97029617cec59ec9bdcc5904fac686f230c9ade434978778"
+      "sha256": "a3318aa76f2b6ba9264533d3196824fe1198b40e0ad47fdb42492887a61cbb7b"
     },
     {
       "id": "PLACE-1057",
@@ -519,7 +519,7 @@
     },
     {
       "id": "PLACE-0025",
-      "sha256": "40e38c33fec9be47b2a86d41a77bdcf9cea94d1beb38c6890c3506edd42df7df"
+      "sha256": "8ce7ba8b309671afa2f134f1100e6a6db90acbef3a91f66611cf045ff869dfa6"
     },
     {
       "id": "PLACE-0010",
@@ -599,7 +599,7 @@
     },
     {
       "id": "TOPIC-0013",
-      "sha256": "f0a999956a237bd04c4f01845b897400b695075a771a9a0f7f35ec1fe3eda477"
+      "sha256": "1462455a38cab2512a300d9045ad11c1f17153d34dfcbb5ae0bb3dac69621d8d"
     },
     {
       "id": "NATURE-0043",

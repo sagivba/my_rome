@@ -30,6 +30,7 @@ The Markdown vault is the source of truth. Publishing tooling must adapt to the 
 
 ## Content rules
 
+- For historical quotations follow [Source Policy](90-Reference/Source-Policy.md#ציטוטים-ממקורות-היסטוריים). Verify the original passage, edition, exact locator and reuse rights. Preserve Hebrew wording and label Hebrew translations of foreign sources. Keep New Testament quotations outside this rule.
 - Keep Markdown valid in Obsidian and preserve WikiLinks.
 - Use English/ASCII-friendly filenames; reader-facing content may be Hebrew.
 - Do not invent coordinates, opening hours, ticket prices, ratings, dates or citations.
