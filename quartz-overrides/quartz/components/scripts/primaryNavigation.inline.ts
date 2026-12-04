@@ -1,7 +1,7 @@
 const mobileNavigationQuery = window.matchMedia("(max-width: 800px)")
 
 document.addEventListener("nav", () => {
-  const navigation = document.querySelector(".primary-navigation")
+  const navigation = document.querySelector(".primary-navigation--mobile")
   const toggle = navigation?.querySelector<HTMLButtonElement>(".primary-navigation-toggle")
   if (!navigation || !toggle) return
 
@@ -20,7 +20,7 @@ document.addEventListener("nav", () => {
     if (mobileNavigationQuery.matches && (event.target as Element).closest("a")) close()
   }
   const closeOnEscape = (event: Event) => {
-    if (mobileNavigationQuery.matches && (event as KeyboardEvent).key === "Escape") {
+    if (mobileNavigationQuery.matches && navigation.classList.contains("is-open") && (event as KeyboardEvent).key === "Escape") {
       close()
       toggle.focus()
     }

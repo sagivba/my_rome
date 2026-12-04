@@ -1,3 +1,7 @@
+.primary-navigation--mobile {
+  display: none;
+}
+
 .primary-navigation {
   inline-size: 100%;
   min-inline-size: 0;
@@ -42,15 +46,19 @@
 }
 
 @media all and (max-width: 800px) {
-  .primary-navigation {
-    position: relative;
+  .primary-navigation--desktop {
+    display: none;
+  }
+
+  .primary-navigation--mobile {
+    display: block;
+    inline-size: auto;
+    flex: none;
     box-sizing: border-box;
-    padding: 0.5rem 1rem;
 
     .primary-navigation-toggle {
       display: flex;
       position: relative;
-      z-index: 200;
       min-block-size: 44px;
       align-items: center;
       gap: 0.3rem;
@@ -77,8 +85,11 @@
       position: absolute;
       z-index: 200;
       inset-block-start: 100%;
-      inset-inline-start: 0;
-      inline-size: min(18rem, calc(100vw - 2rem));
+      inset-inline: 0;
+      inline-size: min(18rem, 100%);
+      max-block-size: min(70dvh, 28rem);
+      overflow-y: auto;
+      margin-inline: auto;
       box-sizing: border-box;
       margin-block-start: 0.5rem;
       border: 1px solid var(--lightgray);
