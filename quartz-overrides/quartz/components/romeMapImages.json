@@ -1,0 +1,362 @@
+{
+  "PLACE-1017": {
+    "path": "assets/images/rome-research/commons-1017.svg",
+    "alt": "תרשים מיתראום הקירקוס מקסימוס עם חץ צפון וסרגל קנה מידה",
+    "kind": "diagram",
+    "attribution": "Joël Thibault, Mithraeum Circus Maximus.svg, via Wikimedia Commons. CC BY-SA 4.0.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mithraeum_Circus_Maximus.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "PLACE-1086": {
+    "path": "assets/images/rome-research/met-416047.webp",
+    "alt": "אבני הריצוף של הדרך האפית בתחריט פיראנזי",
+    "kind": "historical_artwork",
+    "attribution": "Giovanni Battista Piranesi, View of the stone pavement of the Appian Way (Veduta dell'antica Via Appia), from \"Le Antichità Romane\", The Metropolitan Museum of Art, Bequest of Phyllis Massar, 2011. CC0 1.0.",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/416047",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "PLACE-1066": {
+    "path": "assets/images/rome-research/met-400195.webp",
+    "alt": "מערת אגריה וקמרונותיה בתחריט",
+    "kind": "historical_artwork",
+    "attribution": "Giovanni Battista Piranesi, View of the fountainhead and the Grotto of Egiria outside the Porta Capena, from \"Vedute di Roma\", The Metropolitan Museum of Art, Bequest of Phyllis Massar, 2011. CC0 1.0.",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/400195",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "PLACE-0041": {
+    "path": "assets/images/rome-research/rijks-0041.webp",
+    "alt": "קשתות אמת המים אקווה קלאודיה בתחריט",
+    "kind": "historical_artwork",
+    "attribution": "Giovanni Battista Piranesi, Aquaduct Aqua Claudia te Rome, Rijksmuseum. Public Domain Mark 1.0.",
+    "sourceUrl": "https://www.rijksmuseum.nl/en/collection/object/Aquaduct-Aqua-Claudia-te-Rome--f4942f8b8292e3c6a4343011064d160c",
+    "license": "Public Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "PLACE-1002": {
+    "path": "assets/images/rome-research/met-365400.webp",
+    "alt": "תחריט היסטורי מתוך לוח המזהה את קבר הסקיפיונים",
+    "kind": "historical_artwork",
+    "attribution": "Giovanni Battista Piranesi, Plate 18: The Tomb of the Scipios (Sepolcro della famiglia de' Scipioni), from \"Alcune Vedute di Archi Trionfali ed altri monumenti inalzati da Romani parte di quali se veggono in Roma e parte per l'Italia\", The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1937. CC0 1.0.",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/365400",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "PLACE-1067": {
+    "path": "assets/images/rome-json/place-1067.webp",
+    "alt": "שרידי אמות המים בפארק טורה דל פיסקאלה",
+    "kind": "photograph",
+    "attribution": "Roundtheworld (מעלה הקובץ המקורי) · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tor_Fiscale_Park1.JPG",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "PLACE-0040": {
+    "path": "assets/images/rome-research/rijks-0040.webp",
+    "alt": "זירת מקסנטיוס ושרידיה בתחריט היסטורי",
+    "kind": "historical_artwork",
+    "attribution": "Étienne Dupérac, Circus van Maxentius te Rome, Rijksmuseum. Public Domain Mark 1.0.",
+    "sourceUrl": "https://www.rijksmuseum.nl/en/collection/object/Circus-van-Maxentius-te-Rome--10d23a6c1841dc9751fdf0b32f6a03df",
+    "license": "Public Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "PLACE-0039": {
+    "path": "assets/images/rome-json/place-0039.webp",
+    "alt": "דוכני פרחים בכיכר קמפו די פיורי ברומא",
+    "kind": "photograph",
+    "attribution": "Bgabel (Wikivoyage Shared) · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:IT-Rom-campodefiori-2.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "PLACE-0035": {
+    "path": "assets/images/rome-research/met-367587.webp",
+    "alt": "כנסיית סנט׳אנייזה אין אגונה לצד המזרקה בפיאצה נאבונה בתחריט של פיראנזי",
+    "kind": "historical_artwork",
+    "attribution": "Giovanni Battista Piranesi, The Piazza Navona, Rome, above the ruins of the Circus of Domitian, the Church of Sant Agnese to the right, Bernini's fountain in the center, from \"Vedute di Roma\", The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1937. CC0 1.0.",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/367587",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "PLACE-0009": {
+    "path": "assets/images/rome-research/met-363427.webp",
+    "alt": "הפנתאון, האובליסק והכיכר בתחריט",
+    "kind": "historical_artwork",
+    "attribution": "Giovanni Battista Piranesi, The Piazza della Rotonda, with the Pantheon and Obelisk (Veduta della Piazza della Rotonda), from \"Vedute di Roma\", The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1937. CC0 1.0.",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/363427",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "PLACE-1112": {
+    "path": "assets/images/rome-research/met-403674.webp",
+    "alt": "ארמון פארנזה בשרטוט אדריכלי איזומטרי חתוך",
+    "kind": "historical_artwork",
+    "attribution": "Francesco Villamena, Farnese Palace, from \"Speculum Romanae Magnificentiae\", The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1941. CC0 1.0.",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/403674",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "PLACE-0033": {
+    "path": "assets/images/rome-research/met-367587.webp",
+    "alt": "כנסיית סנט׳אנייזה אין אגונה לצד המזרקה בפיאצה נאבונה בתחריט של פיראנזי",
+    "kind": "historical_artwork",
+    "attribution": "Giovanni Battista Piranesi, The Piazza Navona, Rome, above the ruins of the Circus of Domitian, the Church of Sant Agnese to the right, Bernini's fountain in the center, from \"Vedute di Roma\", The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1937. CC0 1.0.",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/367587",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "PLACE-0006": {
+    "path": "assets/images/rome-research/rijks-0006.webp",
+    "alt": "חזית ארמון ונציה בתחריט",
+    "kind": "historical_artwork",
+    "attribution": "Jacobus Laurus, Façade van Palazzo Venezia te Rome, Rijksmuseum. Public Domain Mark 1.0.",
+    "sourceUrl": "https://www.rijksmuseum.nl/en/collection/object/Facade-van-Palazzo-Venezia-te-Rome--9a5b50c2f2c393ed191545138e249e74",
+    "license": "Public Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "PLACE-0046": {
+    "path": "assets/images/rome-research/met-362729.webp",
+    "alt": "האובליסק והכנסיות בכיכר פופולו",
+    "kind": "historical_artwork",
+    "attribution": "Giovanni Battista Piranesi, The Piazza del Popolo (Veduta della Piazza del Popolo), from \"Vedute di Roma\", The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1937. CC0 1.0.",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/362729",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "PLACE-0008": {
+    "path": "assets/images/rome-research/rijks-0008.webp",
+    "alt": "שרידי מקדש אדריאנוס בכיכר די פייטרה",
+    "kind": "historical_artwork",
+    "attribution": "Giovanni Battista Piranesi, Resten van de Tempel van Hadrianus te Rome, Rijksmuseum. Public Domain Mark 1.0.",
+    "sourceUrl": "https://www.rijksmuseum.nl/en/collection/object/Resten-van-de-Tempel-van-Hadrianus-te-Rome--758b25ede0c94154afdd3c71ade1ee4f",
+    "license": "Public Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "PLACE-1113": {
+    "path": "assets/images/rome-research/rijks-1113.webp",
+    "alt": "חזית סן לואיג׳י דיי פרנצ׳זי ובנייני הרחוב",
+    "kind": "historical_artwork",
+    "attribution": "Giovanni Maria Cassini, after Jean Barbault, San Luigi dei Francesi te Rome, Rijksmuseum. Public Domain Mark 1.0.",
+    "sourceUrl": "https://www.rijksmuseum.nl/en/collection/object/San-Luigi-dei-Francesi-te-Rome--6a285f2b433887673c0e9225589d15c4",
+    "license": "Public Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "PLACE-0036": {
+    "path": "assets/images/rome-research/met-367587.webp",
+    "alt": "כנסיית סנט׳אנייזה אין אגונה לצד המזרקה בפיאצה נאבונה בתחריט של פיראנזי",
+    "kind": "historical_artwork",
+    "attribution": "Giovanni Battista Piranesi, The Piazza Navona, Rome, above the ruins of the Circus of Domitian, the Church of Sant Agnese to the right, Bernini's fountain in the center, from \"Vedute di Roma\", The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1937. CC0 1.0.",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/367587",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "PLACE-0029": {
+    "path": "assets/images/rome-research/met-834929.webp",
+    "alt": "המדרגות הספרדיות וכנסיית טריניטה דיי מונטי בתצלום מן המאה ה־19",
+    "kind": "historical_artwork",
+    "attribution": "Pietro Dovizielli, [Spanish Steps, Rome], The Metropolitan Museum of Art, Gift of W. Bruce and Delaney H. Lundberg, in celebration of the Museum’s 150th Anniversary, 2019. CC0 1.0.",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/834929",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "PLACE-0034": {
+    "path": "assets/images/rome-research/rijks-0034.webp",
+    "alt": "תכנית ופרטי בנייה של אצטדיון דומיטיאנוס",
+    "kind": "historical_artwork",
+    "attribution": "Giovanni Battista Piranesi, Drie voorstellingen van het Stadion van Domitianus te Rome, Rijksmuseum. Public Domain Mark 1.0.",
+    "sourceUrl": "https://www.rijksmuseum.nl/en/collection/object/Drie-voorstellingen-van-het-Stadion-van-Domitianus-te-Rome--37837cad4c575c79e3d51cff8b80e766",
+    "license": "Public Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "PLACE-0007": {
+    "path": "assets/images/rome-research/met-334673.webp",
+    "alt": "מזרקת טרווי והכיכר ברישום בגוני אפור",
+    "kind": "historical_artwork",
+    "attribution": "Giovanni Battista Cipriani, The Trevi Fountain, Rome, The Metropolitan Museum of Art, Gift of Alexander B.V. Johnson and Roberta J.M. Olson, 1996. CC0 1.0.",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/334673",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "PLACE-0015": {
+    "path": "assets/images/rome-json/place-0015.webp",
+    "alt": "בית הכנסת הגדול של רומא",
+    "kind": "photograph",
+    "attribution": "Livioandronico2013 — Great Synagogue of Rome.jpg — Wikimedia Commons — CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Synagogue_of_Rome.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "PLACE-0014": {
+    "path": "assets/images/rome-research/met-360268.webp",
+    "alt": "קשתות ומבנים בפורטיקו אוקטביה",
+    "kind": "historical_artwork",
+    "attribution": "Giovanni Battista Piranesi, Veduta interna dell'Atrio del Portico di Ottavia (Internal View of the Atrium of the Portico of Octavia), in: 'Vedute di Roma' (Views of Rome), The Metropolitan Museum of Art, Gift of Mrs. Alfred J. Marrow, 1964. CC0 1.0.",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/360268",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "PLACE-0012": {
+    "path": "assets/images/rome-research/met-363908.webp",
+    "alt": "קשתות תיאטרון מרקלוס ובנייה מעליהן",
+    "kind": "historical_artwork",
+    "attribution": "Giovanni Battista Piranesi, The Theatre of Marcellus (Teatro di Marcello), from \"Vedute di Roma\", The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1937. CC0 1.0.",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/363908",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "PLACE-0011": {
+    "path": "assets/images/rome-research/rijks-0011.webp",
+    "alt": "מזרקת הצבים בכיכר מאטיי בתחריט מ־1637",
+    "kind": "historical_artwork",
+    "attribution": "Domenico Parasacchi, Fontana delle Tartarughe te Rome, Rijksmuseum. Public Domain Mark 1.0.",
+    "sourceUrl": "https://www.rijksmuseum.nl/en/collection/object/Fontana-delle-Tartarughe-te-Rome--9b37efac0d218e3ae34f669484c19f89",
+    "license": "Public Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "PLACE-1028": {
+    "path": "assets/images/rome-json/place-1028.webp",
+    "alt": "המוזיאון של מזבח ארא פאקיס ברומא",
+    "kind": "photograph",
+    "attribution": "Manfred Heyde — Ara Pacis Rom.jpg — Wikimedia Commons — CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ara_Pacis_Rom.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "PLACE-0005": {
+    "path": "assets/images/rome-json/place-0005.webp",
+    "alt": "ארמון הקונסרבטורים, חלק מהמוזיאונים הקפיטוליניים",
+    "kind": "photograph",
+    "attribution": "Ypsilon from Finland — Capitoline museum - Palazzo dei Conservatori.jpg — Wikimedia Commons — CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capitoline_museum_-_Palazzo_dei_Conservatori.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "PLACE-0037": {
+    "path": "assets/images/rome-json/place-0037.webp",
+    "alt": "חזית פאלאצו בראסקי, משכנו של מוזיאון רומא",
+    "kind": "photograph",
+    "attribution": "Krzysztof Golik (Tournasol7) · Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palazzo_Braschi_in_Rome.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "PLACE-0028": {
+    "path": "assets/images/rome-research/rijks-0028.webp",
+    "alt": "שני תחריטים של שוקי טריאנוס ועמוד טריאנוס",
+    "kind": "historical_artwork",
+    "attribution": "Giovanni Battista Piranesi, Markten van Trajanus en Zuil van Trajanus te Rome, Rijksmuseum. Public Domain Mark 1.0.",
+    "sourceUrl": "https://www.rijksmuseum.nl/en/collection/object/Markten-van-Trajanus-en-Zuil-van-Trajanus-te-Rome--b6962614bf079b56216b546838e7d516",
+    "license": "Public Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "PLACE-0045": {
+    "path": "assets/images/rome-json/place-0045.webp",
+    "alt": "חזית גלריה בורגזה",
+    "kind": "photograph",
+    "attribution": "Alessio Damato (Alejo2083) — Galleria borghese facade.jpg — Wikimedia Commons — CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galleria_borghese_facade.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "PLACE-1039": {
+    "path": "assets/images/rome-json/place-1039.webp",
+    "alt": "מוזיאון קרלו בילוטי ברומא",
+    "kind": "photograph",
+    "attribution": "Krzysztof Golik (Tournasol7) — Museo Carlo Bilotti in Rome.jpg — Wikimedia Commons — CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museo_Carlo_Bilotti_in_Rome.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "PLACE-1115": {
+    "path": "assets/images/rome-research/rijks-1115.webp",
+    "alt": "חזית סנטה מריה דלה ויטוריה והמבנים הסמוכים",
+    "kind": "historical_artwork",
+    "attribution": "Giovanni Battista Falda, Santa Maria della Vittoria te Rome, Rijksmuseum. Public Domain Mark 1.0.",
+    "sourceUrl": "https://www.rijksmuseum.nl/en/collection/object/Santa-Maria-della-Vittoria-te-Rome--7d277c760174b1eb8cd8cb1245c82ac4",
+    "license": "Public Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "PLACE-0044": {
+    "path": "assets/images/rome-research/met-364918.webp",
+    "alt": "מבט מלמעלה על וילה בורגזה, הגנים והשבילים",
+    "kind": "historical_artwork",
+    "attribution": "Simon Felice, View of the Villa Borghese, The Metropolitan Museum of Art, The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1961. CC0 1.0.",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/364918",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "PLACE-0056": {
+    "path": "assets/images/rome-json/place-0056.webp",
+    "alt": "צ׳נטרלה מונטמרטיני ברומא",
+    "kind": "photograph",
+    "attribution": "Carole Raddato (Following Hadrian) — Centrale Montemartini, Rome (31781285934).jpg — Wikimedia Commons — CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Centrale_Montemartini%2C_Rome_%2831781285934%29.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "PLACE-0054": {
+    "path": "assets/images/rome-research/met-382556.webp",
+    "alt": "פונדק בין עצים במונטה טסטאצ׳ו בתחריט מ־1793",
+    "kind": "historical_artwork",
+    "attribution": "Jacob Wilhelm Mechau, A Tavern at Monte Testaccio, The Metropolitan Museum of Art, Gift of Mrs. John H. Sichel, 1966. CC0 1.0.",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/382556",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "PLACE-0048": {
+    "path": "assets/images/rome-json/place-0048.webp",
+    "alt": "גן התפוזים ברומא",
+    "kind": "photograph",
+    "attribution": "Bex-Lemon — Giardino degli aranci (Roma).jpg — Wikimedia Commons — CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giardino_degli_aranci_%28Roma%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "PLACE-0052": {
+    "path": "assets/images/rome-research/met-364374.webp",
+    "alt": "פירמידת קסטיוס וצדה של פורטה סן פאולו",
+    "kind": "historical_artwork",
+    "attribution": "Giovanni Battista Piranesi, The Pyramid of Caius Cestius, with the Porta S. Paolo and adjoining road (Veduta del Sepolcro di Cajo Cestio), from \"Vedute di Roma\", The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1937. CC0 1.0.",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/364374",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "PLACE-0049": {
+    "path": "assets/images/rome-research/met-414807.webp",
+    "alt": "מפת רומא היסטורית ובה סנטה סבינה, הטיבר ומרחצאות קרקלה",
+    "kind": "historical_artwork",
+    "attribution": "Antonio Tempesta, Plan of the City of Rome. Part 5 with the Baths of Caracalla, the Santa Sabina and Part of the Tiber, The Metropolitan Museum of Art, Edward Pearce Casey Fund, 1983. CC0 1.0.",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/414807",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "PLACE-0032": {
+    "path": "assets/images/rome-research/met-360267.webp",
+    "alt": "טירת סנטאנג׳לו מאחור והמעבר המוגבה",
+    "kind": "historical_artwork",
+    "attribution": "Giovanni Battista Piranesi, View of the Mausoleum of the Emperor Hadrian (now called Castel S. Angelo) from the rear, from Vedute di Roma (Roman Views), The Metropolitan Museum of Art, The Elisha Whittelsey Collection, The Elisha Whittelsey Fund,1955. CC0 1.0.",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/360267",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "PLACE-0030": {
+    "path": "assets/images/rome-research/commons-stpeter.webp",
+    "alt": "חזית בזיליקת פטרוס הקדוש, הכיפה והאובליסק, כפי שנראו מן הכיכר ב־2002",
+    "kind": "photograph",
+    "attribution": "Peter J St B Green, St Peters Basilica Rome facade.jpg, Wikimedia Commons, CC BY-SA 3.0 Unported.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_Peters_Basilica_Rome_facade.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "PLACE-0031": {
+    "path": "assets/images/rome-json/place-0031.webp",
+    "alt": "הכניסה למוזיאוני הוותיקן",
+    "kind": "photograph",
+    "attribution": "Livioandronico2013 — Vatican Museums - Entrance.jpg — Wikimedia Commons — CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vatican_Museums_-_Entrance.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

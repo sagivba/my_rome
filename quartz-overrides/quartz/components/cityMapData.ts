@@ -11,6 +11,15 @@ export type CityMapPlace = {
   longitude: number
   pointType: string
   pointLabel: string
+  image?: {
+    path: string
+    alt: string
+    kind: string
+    attribution: string
+    sourceUrl: string
+    license: string
+    licenseUrl: string
+  }
   entranceDescription?: string
   navigation?: { href: string; label: string }
 }

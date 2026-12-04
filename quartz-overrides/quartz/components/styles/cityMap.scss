@@ -127,6 +127,34 @@
 }
 
 .city-map__place { display: grid; gap: 0.15rem; }
+
+.city-map__image {
+  inline-size: min(100%, 19rem);
+  margin: 0.45rem 0 0;
+
+  img {
+    display: block;
+    inline-size: 100%;
+    max-block-size: 13rem;
+    object-fit: contain;
+    border-radius: 4px;
+    background: var(--lightgray);
+  }
+
+  figcaption {
+    display: grid;
+    gap: 0.15rem;
+    margin-block-start: 0.3rem;
+    font-size: 0.8rem;
+    line-height: 1.35;
+  }
+
+  .city-map__image-kind { font-weight: 700; }
+}
+
+.city-map__results .city-map__image { display: none; }
+
+.city-map__canvas .city-map__image { inline-size: 12rem; }
 .city-map__article { font-weight: 700; }
 .city-map__point-label, .city-map__entrance { font-size: 0.9em; }
 
