@@ -39,6 +39,10 @@ const baseLayout = await loadQuartzLayout()
 const beforeBody = baseLayout.defaults.beforeBody ?? []
 const { components, home, branding } = siteIdentity
 const titleEnd = components.breadcrumbs ? 2 : 1
+const hasPrimaryNavigation = components.navigation && siteIdentity.navigation.length > 0
+const left = (baseLayout.defaults.left ?? []).map((component, index) =>
+  index === 0 && branding.logo ? SiteBrand : component
+)
 
 const contentPage = config.plugins.pageTypes?.find(({ name }) => name === "ContentPage")
 if (!contentPage) throw new Error("Site identity requires the Quartz content page plugin")
@@ -70,11 +74,11 @@ const explorer = Explorer({
 export const layout = await loadQuartzLayout({
   defaults: {
     afterBody: [...(baseLayout.defaults.afterBody ?? []), PageUpdated()],
-    header: components.navigation && siteIdentity.navigation.length ? [PrimaryNavigation()] : [],
+    header: hasPrimaryNavigation ? [PrimaryNavigation()] : [],
     left: [
-      ...(baseLayout.defaults.left ?? []).map((component, index) =>
-        index === 0 && branding.logo ? SiteBrand : component
-      ),
+      ...left.slice(0, 1),
+      ...(hasPrimaryNavigation ? [PrimaryNavigation({ mobile: true })] : []),
+      ...left.slice(1),
       ...(components.explorer ? [explorer] : []),
     ],
     beforeBody: [
