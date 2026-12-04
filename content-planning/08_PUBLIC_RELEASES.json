@@ -600,6 +600,26 @@
     {
       "id": "TOPIC-0013",
       "sha256": "f0a999956a237bd04c4f01845b897400b695075a771a9a0f7f35ec1fe3eda477"
+    },
+    {
+      "id": "NATURE-0043",
+      "sha256": "edf7454eaa41a9ff5916d1c24872a43505e83875499472455c2ea4a66a7cef35"
+    },
+    {
+      "id": "NATURE-0044",
+      "sha256": "dd72a63383bd94d45dc9672aa361ecbf43147be875665fbe4feb10f719ee744a"
+    },
+    {
+      "id": "NATURE-0045",
+      "sha256": "3f956b5194f62b7046b7c2047053753800a5a6b451340a49c8d5b754a25492b7"
+    },
+    {
+      "id": "NATURE-0046",
+      "sha256": "e45146fd293b4e4270deac015d7e55155212281980fc16e10edddfdfda889e61"
+    },
+    {
+      "id": "NATURE-0047",
+      "sha256": "05778d0f642b09e73959b416c4f797f5b6cc7bbe99cd335bee7d1c22570f19f6"
     }
   ]
 }

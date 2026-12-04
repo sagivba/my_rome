@@ -817,3 +817,38 @@ images:
   attribution: Roundtheworld (מעלה הקובץ המקורי) · Wikimedia Commons
   sha256: e505566af92e822c81a0b34fa9dad691acbae45ec940b00df05f655bce56bccf
   modifications: המרה ל־WebP והתאמת גודל לתצוגה, ללא חיתוך
+- page: 60-Nature/nature/Cyanistes-caeruleus.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/4/4d/Cyanistes_caeruleus_116793431.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Cyanistes_caeruleus_116793431.jpg
+  creator: Michel Langeveld
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  verification_date: '2026-12-04'
+- page: 60-Nature/nature/Columba-palumbus.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/5/57/Columba_palumbus2.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Columba_palumbus2.jpg
+  creator: Algirdas
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  verification_date: '2026-12-04'
+- page: 60-Nature/nature/Parus-major.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/f/f6/Parus_major.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Parus_major.jpg
+  creator: Adam Kumiszcza
+  license: CC BY 3.0
+  license_url: https://creativecommons.org/licenses/by/3.0/
+  verification_date: '2026-12-04'
+- page: 60-Nature/nature/Dendrocopos-major.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/7/7e/Dendrocopos_major.png
+  source_url: https://commons.wikimedia.org/wiki/File:Dendrocopos_major.png
+  creator: ViiruPesonen
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  verification_date: '2026-12-04'
+- page: 60-Nature/nature/Anas-platyrhynchos.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/d/d9/Mallard_Anas_platyrhynchos.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Mallard_Anas_platyrhynchos.jpg
+  creator: Andreas Trepte
+  license: CC BY-SA 2.5
+  license_url: https://creativecommons.org/licenses/by-sa/2.5/
+  verification_date: '2026-12-04'

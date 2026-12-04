@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "batch_id": "05D_nature_vienna_01",
+  "base_commit": "322fea433a4c112795dfc88bf72c7b8cb9d46cc5",
+  "scope_ids": [
+    "NATURE-0043",
+    "NATURE-0044",
+    "NATURE-0045",
+    "NATURE-0046",
+    "NATURE-0047"
+  ],
+  "gates": {
+    "Q1": {
+      "review": {
+        "schema_version": 1,
+        "stage": "Q1",
+        "scope_ids": [
+          "NATURE-0043",
+          "NATURE-0044",
+          "NATURE-0045",
+          "NATURE-0046",
+          "NATURE-0047"
+        ],
+        "systemic_findings": [],
+        "input_sha256": "7e58460198a03a0f98da39241bb544121f3aea33f321224cda33dbb9c791426b",
+        "results": [
+          {
+            "entry_id": "NATURE-0043",
+            "status": "pass",
+            "evidence": "Cyanistes caeruleus: independently checked against Table 1, 74/88 cells in Villa Doria Pamphilj, and checked catalog for duplicate identity and path."
+          },
+          {
+            "entry_id": "NATURE-0044",
+            "status": "pass",
+            "evidence": "Columba palumbus: independently checked against Table 1, 49/88 cells in Villa Doria Pamphilj, and checked catalog for duplicate identity and path."
+          },
+          {
+            "entry_id": "NATURE-0045",
+            "status": "pass",
+            "evidence": "Parus major: independently checked against Table 1, 47/88 cells in Villa Doria Pamphilj, and checked catalog for duplicate identity and path."
+          },
+          {
+            "entry_id": "NATURE-0046",
+            "status": "pass",
+            "evidence": "Dendrocopos major: independently checked against Table 1, 27/88 cells in Villa Doria Pamphilj, and checked catalog for duplicate identity and path."
+          },
+          {
+            "entry_id": "NATURE-0047",
+            "status": "pass",
+            "evidence": "Anas platyrhynchos: independently checked against Table 1, 6/88 cells in Villa Doria Pamphilj, and checked catalog for duplicate identity and path."
+          }
+        ]
+      },
+      "decision": {
+        "stage": "Q1",
+        "status": "pass",
+        "scope_count": 5,
+        "problem_count": 0,
+        "blocking_percentage": 20,
+        "problem_percentage": 0.0,
+        "approved_ids": [
+          "NATURE-0043",
+          "NATURE-0044",
+          "NATURE-0045",
+          "NATURE-0046",
+          "NATURE-0047"
+        ],
+        "backlog": [],
+        "systemic_findings": []
+      }
+    },
+    "Q2": {
+      "review": {
+        "schema_version": 1,
+        "stage": "Q2",
+        "scope_ids": [
+          "NATURE-0043",
+          "NATURE-0044",
+          "NATURE-0045",
+          "NATURE-0046",
+          "NATURE-0047"
+        ],
+        "systemic_findings": [],
+        "input_sha256": "8b15c9c8f5983a3529939a69d60cbcfddaeb37ef4a8be09d3bd86121dbf2472c",
+        "results": [
+          {
+            "entry_id": "NATURE-0043",
+            "status": "pass",
+            "evidence": "Cyanistes caeruleus: independent review of field identification, Rome survey, wording and source photo identity/credit from the Vienna guide and Wikimedia Commons."
+          },
+          {
+            "entry_id": "NATURE-0044",
+            "status": "pass",
+            "evidence": "Columba palumbus: independent review of field identification, Rome survey, wording and source photo identity/credit from the Vienna guide and Wikimedia Commons."
+          },
+          {
+            "entry_id": "NATURE-0045",
+            "status": "pass",
+            "evidence": "Parus major: independent review of field identification, Rome survey, wording and source photo identity/credit from the Vienna guide and Wikimedia Commons."
+          },
+          {
+            "entry_id": "NATURE-0046",
+            "status": "pass",
+            "evidence": "Dendrocopos major: independent review of field identification, Rome survey, wording and source photo identity/credit from the Vienna guide and Wikimedia Commons."
+          },
+          {
+            "entry_id": "NATURE-0047",
+            "status": "pass",
+            "evidence": "Anas platyrhynchos: independent review of field identification, Rome survey, wording and source photo identity/credit from the Vienna guide and Wikimedia Commons."
+          }
+        ]
+      },
+      "decision": {
+        "stage": "Q2",
+        "status": "pass",
+        "scope_count": 5,
+        "problem_count": 0,
+        "blocking_percentage": 20,
+        "problem_percentage": 0.0,
+        "approved_ids": [
+          "NATURE-0043",
+          "NATURE-0044",
+          "NATURE-0045",
+          "NATURE-0046",
+          "NATURE-0047"
+        ],
+        "backlog": [],
+        "systemic_findings": []
+      }
+    }
+  },
+  "scope_description": "Five species adapted from Vienna after validating presence in Rome.",
+  "review_snapshots": {
+    "Q1": "Catalog before creating stubs.",
+    "Q2": "Frozen research and manifest before public rendering."
+  }
+}
