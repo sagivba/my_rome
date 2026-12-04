@@ -43,6 +43,8 @@ The Markdown vault is the source of truth. Publishing tooling must adapt to the 
 
 Follow `90-Reference/Image-and-License-Policy.md`. Do not publish an image unless reuse rights and attribution are known. Keep the central registry in `assets/licenses/images.yml`.
 
+For every archaeological illustration or historical reconstruction, including AI-generated images, cutaways and exploded views, apply the mandatory pre-generation visual research and post-generation comparison gate in `90-Reference/Image-and-License-Policy.md` (section `איורים ארכאולוגיים ושחזורים היסטוריים`). Compare the actual final image with photographs of surviving evidence and authoritative archaeological sources; distinguish surviving, reconstructed and schematic elements. Correct or withhold materially inaccurate images before publication. This applies to Markdown and standalone HTML guides alike.
+
 ## Quartz / publishing
 
 - Use Node.js 24 LTS from `.node-version` and Quartz v5.4.2 from `QUARTZ_VERSION`. The build scripts install the locked upstream packages and run the Quartz plugin installer.
