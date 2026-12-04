@@ -6,7 +6,8 @@
       "kind": "catalog",
       "source": "https://www.turismoroma.it/en/places/vergine-aqueduct-del-nazareno"
     },
-    "catalogId": "PLACE-1001"
+    "catalogId": "PLACE-1001",
+    "walkingClosureSource": "https://www.sovraintendenzaroma.it/node/115897"
   },
   "01-Destination/ancient/Basilica-of-Maxentius.md": {
     "location": {
@@ -60,7 +61,8 @@
       "kind": "catalog",
       "source": "https://www.turismoroma.it/en/node/1104"
     },
-    "catalogId": "PLACE-1011"
+    "catalogId": "PLACE-1011",
+    "walkingClosureSource": "https://www.sovraintendenzaroma.it/node/115897"
   },
   "01-Destination/ancient/Knights-of-Rhodes.md": {
     "location": {
@@ -78,7 +80,8 @@
       "kind": "catalog",
       "source": "https://www.turismoroma.it/en/places/ludus-magnus"
     },
-    "catalogId": "PLACE-1014"
+    "catalogId": "PLACE-1014",
+    "walkingClosureSource": "https://www.sovraintendenzaroma.it/node/115897"
   },
   "01-Destination/ancient/Piazza-del-Campidoglio.md": {
     "location": {
@@ -202,7 +205,8 @@
       "kind": "catalog",
       "source": "https://www.turismoroma.it/en/places/san-paolo-alla-regola-roman-insula"
     },
-    "catalogId": "PLACE-1012"
+    "catalogId": "PLACE-1012",
+    "walkingClosureSource": "https://www.sovraintendenzaroma.it/node/115897"
   },
   "01-Destination/center/Pantheon.md": {
     "location": {
@@ -562,7 +566,9 @@
       "kind": "catalog",
       "source": "https://www.turismoroma.it/it/luoghi/museo-della-civilt%C3%A0-romana"
     },
-    "catalogId": "PLACE-1029"
+    "catalogId": "PLACE-1029",
+    "walkingClosureSource": "https://www.museociviltaromana.it/it/informazioni_pratiche/orari_e_indirizzi/museo_della_civilta_romana",
+    "visitNotice": "המוזיאון סגור זמנית לקהל עקב עבודות שיפוץ ובטיחות."
   },
   "01-Destination/south/Orange-Garden.md": {
     "location": {

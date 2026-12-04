@@ -3,7 +3,12 @@ import rawLocations from "./placeMapLocations.json"
 import style from "./styles/placeMapLinks.scss"
 
 type Point = { lat: number; lon: number }
-type PlaceLocation = { location: Point; navigation?: Point }
+type PlaceLocation = {
+  location: Point
+  navigation?: Point
+  walkingClosureSource?: string
+  visitNotice?: string
+}
 
 const locations: ReadonlyMap<string, PlaceLocation> = new Map(Object.entries(rawLocations))
 
@@ -14,7 +19,7 @@ const PlaceMapLinks: QuartzComponent = ({ fileData }) => {
   if (!place) return null
 
   const map = new URLSearchParams({ api: "1", query: coordinates(place.location) })
-  const walking = new URLSearchParams({
+  const walking = place.walkingClosureSource ? null : new URLSearchParams({
     api: "1",
     destination: coordinates(place.navigation ?? place.location),
     travelmode: "walking",
@@ -22,14 +27,24 @@ const PlaceMapLinks: QuartzComponent = ({ fileData }) => {
   })
 
   return (
-    <div class="place-map-links" dir="rtl" role="group" aria-label="מפה וניווט">
-      <a href={`https://www.google.com/maps/search/?${map}`}>
-        <span>הצגה ב־<bdi>Google Maps</bdi></span>
-      </a>
-      <a href={`https://www.google.com/maps/dir/?${walking}`} aria-label="ניווט רגלי ב־Google Maps">
-        ניווט רגלי
-      </a>
-    </div>
+    <>
+      {place.visitNotice && place.walkingClosureSource && (
+        <aside class="place-access-notice" dir="rtl" aria-label="מידע על ביקור">
+          <strong>{place.visitNotice}</strong>{" "}
+          <a href={place.walkingClosureSource}>הודעת המוזיאון</a>
+        </aside>
+      )}
+      <div class="place-map-links" dir="rtl" role="group" aria-label={walking ? "מפה וניווט" : "מפה"}>
+        <a href={`https://www.google.com/maps/search/?${map}`}>
+          <span>הצגה ב־<bdi>Google Maps</bdi></span>
+        </a>
+        {walking && (
+          <a href={`https://www.google.com/maps/dir/?${walking}`} aria-label="ניווט רגלי ב־Google Maps">
+            ניווט רגלי
+          </a>
+        )}
+      </div>
+    </>
   )
 }
 
