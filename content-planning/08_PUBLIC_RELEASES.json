@@ -560,6 +560,46 @@
     {
       "id": "PLACE-1102",
       "sha256": "f7d167be0fa9429954f4f17474cbce3709276c9bfeb596e9cf1408765bbdb6cc"
+    },
+    {
+      "id": "PLACE-0002",
+      "sha256": "216ab24c77cd8fe12da969ae63061441b5b2da8075e0d477f2155af099f8fe42"
+    },
+    {
+      "id": "PLACE-0004",
+      "sha256": "80ed922dbb1017bb35e2f15cd1d85afc8d52ee03d7a29a22ce951a6808f6677f"
+    },
+    {
+      "id": "PLACE-0021",
+      "sha256": "83e2db8b41f018f65758fe295948a90895812affd4f38790bfcb30dec42ebe8b"
+    },
+    {
+      "id": "TOPIC-0012",
+      "sha256": "1dc73e67e796b4531d184aaacf0009e43113880e5d59d3eb0b45395233aadc85"
+    },
+    {
+      "id": "PLACE-1103",
+      "sha256": "456a9b26e0247436ff7a804952443e8fd5814eee109aa17b3d52b07489fdd834"
+    },
+    {
+      "id": "PLACE-1107",
+      "sha256": "d7abfea55fe320e4c07882254512702cb5e10ab063d54aaca6fe56835862566a"
+    },
+    {
+      "id": "PERSON-0006",
+      "sha256": "faa6638aa1ccf1bd04e4a1b7b86efca888ba66fafb9bc421ac92cdf3d527097d"
+    },
+    {
+      "id": "PERSON-0007",
+      "sha256": "01bd6462827a6a25654e1916410d71f2cdc4ab7f3b0999958701a987437ee0fd"
+    },
+    {
+      "id": "PLACE-0023",
+      "sha256": "3b8de4b0dc5774ecdd900e933467452b6b1bd5d16b711eb6bf63468d9e988742"
+    },
+    {
+      "id": "TOPIC-0013",
+      "sha256": "f0a999956a237bd04c4f01845b897400b695075a771a9a0f7f35ec1fe3eda477"
     }
   ]
 }

@@ -155,3 +155,16 @@ tags: [index]
 - [[01-Destination/south/Planetario|הפלנטריום של רומא]]
 - [[01-Destination/vatican/Palazzo-di-Giustizia|ארמון המשפט]]
 - [[01-Destination/north/Rione-XVI-Ludovisi|רובע לודוביזי]]
+
+## רומא העתיקה והעיר שסביבה
+
+- [[01-Destination/ancient/Roman-Forum-and-Palatine|הפורום הרומי וגבעת הפלטין]]
+- [[01-Destination/ancient/Piazza-del-Campidoglio|כיכר הקפיטול]]
+- [[01-Destination/ancient/Baths-of-Caracalla|מרחצאות קרקלה]]
+- [[01-Destination/folklore/Vesta-and-Sacred-Hearth|וסטה ופולחן האש]]
+- [[01-Destination/north/Rione-XVII-Sallustiano|רובע סאלוסטיאנו]]
+- [[01-Destination/south/Rione-XXI-San-Saba|רובע סן סבא]]
+- [[70-People/people/Benjamin-of-Tudela|בנימין מטודלה]]
+- [[70-People/people/Abraham-Abulafia|אברהם אבולעפיה]]
+- [[01-Destination/ancient/Basilica-of-Maxentius|בזיליקת מקסנטיוס]]
+- [[01-Destination/folklore/Romulus-and-Remus|מיתוס רומולוס ורמוס]]
