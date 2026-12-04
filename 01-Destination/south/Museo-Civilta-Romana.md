@@ -28,9 +28,9 @@ location:
 
 ## ביקור
 
-לפני ההגעה בדקו בדף הרשמי את שעות הפתיחה, הגישה וההזמנה, לפי סוג הביקור.
+בזמן הסגירה אפשר לסייר באולמות באופן מקוון ב־[Google Arts & Culture](https://artsandculture.google.com/partner/museo-della-civilta-romana). לעדכונים על פתיחת המוזיאון מחדש, ראו את [הודעת המוזיאון](https://www.museociviltaromana.it/it/informazioni_pratiche/orari_e_indirizzi/museo_della_civilta_romana).
 
 ## מקורות
 
 - [Gismondi model, scale, materials, uncertain residential areas](https://www.museociviltaromana.it/it/collezioni/percorsi_per_sale/plastico_di_roma_imperiale)
-- [Museum closure still posted, digital collection](https://museociviltaromana.it/)
+- [הודעת הסגירה של המוזיאון](https://www.museociviltaromana.it/it/informazioni_pratiche/orari_e_indirizzi/museo_della_civilta_romana)
