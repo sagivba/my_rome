@@ -1,3 +1,4 @@
+import PlaceMapLinks from "./quartz/components/PlaceMapLinks"
 import { Explorer } from "@quartz-community/explorer/components"
 import { componentRegistry } from "./quartz/components/registry"
 import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/config-loader"
@@ -79,6 +80,7 @@ export const layout = await loadQuartzLayout({
     beforeBody: [
       ...beforeBody.slice(0, titleEnd),
       ...(components.visitStatus ? [VisitStatus()] : []),
+      PlaceMapLinks(),
       ...beforeBody.slice(titleEnd),
       ...(components.routeMap ? [RouteMap()] : []),
     ],

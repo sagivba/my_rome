@@ -1,0 +1,646 @@
+{
+  "01-Destination/ancient/Aqua-Virgo-Segment.md": {
+    "location": {
+      "lat": 41.902657,
+      "lon": 12.483866,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/vergine-aqueduct-del-nazareno"
+    },
+    "catalogId": "PLACE-1001"
+  },
+  "01-Destination/ancient/Basilica-of-Maxentius.md": {
+    "location": {
+      "lat": 41.8912446,
+      "lon": 12.4902994,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/basilica-maxentius"
+    },
+    "catalogId": "PLACE-0023"
+  },
+  "01-Destination/ancient/Baths-of-Caracalla.md": {
+    "location": {
+      "lat": 41.8813868950987,
+      "lon": 12.492822668774886,
+      "kind": "catalog",
+      "source": "https://turismoroma.it/en/places/baths-caracalla"
+    },
+    "catalogId": "PLACE-0021"
+  },
+  "01-Destination/ancient/Circus-Maximus-Mithraeum.md": {
+    "location": {
+      "lat": 41.888559,
+      "lon": 12.481712,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/mithraeum-ara-massima-di-ercole-mithraeum-circus-maximus"
+    },
+    "catalogId": "PLACE-1017"
+  },
+  "01-Destination/ancient/Circus-Maximus.md": {
+    "location": {
+      "lat": 41.884308,
+      "lon": 12.488681,
+      "kind": "catalog",
+      "source": "https://turismoroma.it/en/places/torre-della-moletta-and-archaeological-area-%E2%80%8B%E2%80%8B-circus-maximus"
+    },
+    "catalogId": "PLACE-0025"
+  },
+  "01-Destination/ancient/Domus-Aurea.md": {
+    "location": {
+      "lat": 41.890839,
+      "lon": 12.495374,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/domus-aurea"
+    },
+    "catalogId": "PLACE-0022"
+  },
+  "01-Destination/ancient/Insula-Ara-Coeli.md": {
+    "location": {
+      "lat": 41.894134,
+      "lon": 12.481329,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/node/1104"
+    },
+    "catalogId": "PLACE-1011"
+  },
+  "01-Destination/ancient/Knights-of-Rhodes.md": {
+    "location": {
+      "lat": 41.894719,
+      "lon": 12.486963,
+      "kind": "catalog",
+      "source": "https://turismoroma.it/en/node/1440"
+    },
+    "catalogId": "PLACE-1007"
+  },
+  "01-Destination/ancient/Ludus-Magnus.md": {
+    "location": {
+      "lat": 41.890324,
+      "lon": 12.495008,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/ludus-magnus"
+    },
+    "catalogId": "PLACE-1014"
+  },
+  "01-Destination/ancient/Piazza-del-Campidoglio.md": {
+    "location": {
+      "lat": 41.893366,
+      "lon": 12.482923,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/piazza-del-campidoglio-capitoline-hill"
+    },
+    "catalogId": "PLACE-0004"
+  },
+  "01-Destination/ancient/Roman-Forum-and-Palatine.md": {
+    "location": {
+      "lat": 41.890248098303,
+      "lon": 12.49020861444,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/roman-forum-and-palatine"
+    },
+    "catalogId": "PLACE-0002",
+    "navigation": {
+      "lat": 41.8875179,
+      "lon": 12.4900753,
+      "kind": "entrance",
+      "source": "https://turismoroma.it/en/node/1048",
+      "evidence": "The municipal visitor portal identifies the Via di San Gregorio entrance at number 30."
+    }
+  },
+  "01-Destination/appia/Appia-Regional-Park.md": {
+    "location": {
+      "lat": 41.868383589147,
+      "lon": 12.502451543631,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/it/luoghi/parco-regionale-dellappia-antica"
+    },
+    "catalogId": "PLACE-1086"
+  },
+  "01-Destination/appia/Caffarella.md": {
+    "location": {
+      "lat": 41.867242600021534,
+      "lon": 12.525652291369093,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/caffarella-park"
+    },
+    "catalogId": "PLACE-1066"
+  },
+  "01-Destination/appia/Casina-Bessarione.md": {
+    "location": {
+      "lat": 41.8774116,
+      "lon": 12.4988005,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/casina-del-cardinal-bessarione"
+    },
+    "catalogId": "PLACE-1008"
+  },
+  "01-Destination/appia/Park-of-the-Aqueducts.md": {
+    "location": {
+      "lat": 41.849195107018,
+      "lon": 12.561981633626,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/park-aqueducts"
+    },
+    "catalogId": "PLACE-0041"
+  },
+  "01-Destination/appia/Tomb-of-the-Scipios.md": {
+    "location": {
+      "lat": 41.8775933,
+      "lon": 12.4986702,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/archaeological-area-tomb-scipios"
+    },
+    "catalogId": "PLACE-1002"
+  },
+  "01-Destination/appia/Tor-Fiscale.md": {
+    "location": {
+      "lat": 41.85765,
+      "lon": 12.54612,
+      "kind": "catalog",
+      "source": "https://mapcarta.com/36723510"
+    },
+    "catalogId": "PLACE-1067"
+  },
+  "01-Destination/appia/Villa-delle-Vignacce.md": {
+    "location": {
+      "lat": 41.852298,
+      "lon": 12.559109,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/so-called-villa-delle-vignacce"
+    },
+    "catalogId": "PLACE-1080"
+  },
+  "01-Destination/appia/Villa-of-Maxentius.md": {
+    "location": {
+      "lat": 41.85369795,
+      "lon": 12.5189378,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/villa-maxentius"
+    },
+    "catalogId": "PLACE-0040"
+  },
+  "01-Destination/center/Campo-de-Fiori.md": {
+    "location": {
+      "lat": 41.8955258,
+      "lon": 12.4722219,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/campo-de%E2%80%99-fiori"
+    },
+    "catalogId": "PLACE-0039"
+  },
+  "01-Destination/center/Fountain-of-Four-Rivers.md": {
+    "location": {
+      "lat": 41.89895954049886,
+      "lon": 12.473092922521056,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/fountain-four-rivers"
+    },
+    "catalogId": "PLACE-0035"
+  },
+  "01-Destination/center/Insula-San-Paolo-Regola.md": {
+    "location": {
+      "lat": 41.893352,
+      "lon": 12.473156,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/san-paolo-alla-regola-roman-insula"
+    },
+    "catalogId": "PLACE-1012"
+  },
+  "01-Destination/center/Pantheon.md": {
+    "location": {
+      "lat": 41.898996,
+      "lon": 12.476993,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/pantheon"
+    },
+    "catalogId": "PLACE-0009"
+  },
+  "01-Destination/center/Piazza-Farnese.md": {
+    "location": {
+      "lat": 41.8952411,
+      "lon": 12.4708389,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/piazza-farnese"
+    },
+    "catalogId": "PLACE-1112"
+  },
+  "01-Destination/center/Piazza-Navona.md": {
+    "location": {
+      "lat": 41.899004,
+      "lon": 12.473061,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/navona-square"
+    },
+    "catalogId": "PLACE-0033"
+  },
+  "01-Destination/center/Piazza-Venezia.md": {
+    "location": {
+      "lat": 41.896043,
+      "lon": 12.482468,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/piazza-venezia"
+    },
+    "catalogId": "PLACE-0006"
+  },
+  "01-Destination/center/Piazza-del-Popolo.md": {
+    "location": {
+      "lat": 41.9106148,
+      "lon": 12.4763459,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/piazza-del-popolo"
+    },
+    "catalogId": "PLACE-0046"
+  },
+  "01-Destination/center/Piazza-di-Pietra.md": {
+    "location": {
+      "lat": 41.8999402,
+      "lon": 12.4791537,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/node/1521"
+    },
+    "catalogId": "PLACE-0008"
+  },
+  "01-Destination/center/Piazza-di-Spagna.md": {
+    "location": {
+      "lat": 41.905894,
+      "lon": 12.482442,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/piazza-di-spagna"
+    },
+    "catalogId": "PLACE-0010"
+  },
+  "01-Destination/center/San-Luigi-dei-Francesi.md": {
+    "location": {
+      "lat": 41.899528,
+      "lon": 12.474979,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/san-luigi-dei-francesi-st-louis-french"
+    },
+    "catalogId": "PLACE-1113"
+  },
+  "01-Destination/center/Sant-Agnese-in-Agone.md": {
+    "location": {
+      "lat": 41.899237,
+      "lon": 12.472799,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/church-santagnese-agone"
+    },
+    "catalogId": "PLACE-0036"
+  },
+  "01-Destination/center/Spanish-Steps.md": {
+    "location": {
+      "lat": 41.905973,
+      "lon": 12.482529,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/spanish-steps"
+    },
+    "catalogId": "PLACE-0029"
+  },
+  "01-Destination/center/Stadium-of-Domitian.md": {
+    "location": {
+      "lat": 41.9002993,
+      "lon": 12.4725179,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/stadium-domitian-archaeological-area"
+    },
+    "catalogId": "PLACE-0034"
+  },
+  "01-Destination/center/Teatro-Argentina-Museum.md": {
+    "location": {
+      "lat": 41.895993,
+      "lon": 12.476782,
+      "kind": "catalog",
+      "source": "https://turismoroma.it/en/places/museum-teatro-argentina"
+    },
+    "catalogId": "PLACE-1020"
+  },
+  "01-Destination/center/Trevi-Fountain.md": {
+    "location": {
+      "lat": 41.900765,
+      "lon": 12.483238,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/trevi-fountain"
+    },
+    "catalogId": "PLACE-0007"
+  },
+  "01-Destination/east/Mausoleum-of-Helena.md": {
+    "location": {
+      "lat": 41.878552,
+      "lon": 12.548661,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/it/luoghi/mausoleo-di-santelena"
+    },
+    "catalogId": "PLACE-1048"
+  },
+  "01-Destination/jewish/Great-Synagogue.md": {
+    "location": {
+      "lat": 41.89182962336932,
+      "lon": 12.47784993324253,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/node/57"
+    },
+    "catalogId": "PLACE-0015"
+  },
+  "01-Destination/jewish/Portico-of-Octavia.md": {
+    "location": {
+      "lat": 41.892527674076,
+      "lon": 12.478586661298,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/portico-octavia"
+    },
+    "catalogId": "PLACE-0014"
+  },
+  "01-Destination/jewish/San-Gregorio-Divina-Pieta.md": {
+    "location": {
+      "lat": 41.89139,
+      "lon": 12.47887,
+      "kind": "catalog",
+      "source": "https://mapcarta.com/W123530523"
+    },
+    "catalogId": "PLACE-1110"
+  },
+  "01-Destination/jewish/Theatre-of-Marcellus.md": {
+    "location": {
+      "lat": 41.892202,
+      "lon": 12.479938,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/theatre-marcellus"
+    },
+    "catalogId": "PLACE-0012"
+  },
+  "01-Destination/jewish/Turtle-Fountain.md": {
+    "location": {
+      "lat": 41.893782,
+      "lon": 12.477456,
+      "kind": "catalog",
+      "source": "https://turismoroma.it/en/places/turtle-fountain"
+    },
+    "catalogId": "PLACE-0011"
+  },
+  "01-Destination/museums/Ara-Pacis.md": {
+    "location": {
+      "lat": 41.906099,
+      "lon": 12.475483,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/it/luoghi/museo-dellara-pacis"
+    },
+    "catalogId": "PLACE-1028"
+  },
+  "01-Destination/museums/Capitoline-Museums.md": {
+    "location": {
+      "lat": 41.893485,
+      "lon": 12.482211,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/capitoline-museums"
+    },
+    "catalogId": "PLACE-0005"
+  },
+  "01-Destination/museums/Galleria-Arte-Moderna.md": {
+    "location": {
+      "lat": 41.9038158,
+      "lon": 12.48574344,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/rome-modern-art-gallery"
+    },
+    "catalogId": "PLACE-1034"
+  },
+  "01-Destination/museums/Museo-Barracco.md": {
+    "location": {
+      "lat": 41.896845,
+      "lon": 12.4725106,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/giovanni-barracco-museum-ancient-sculpture"
+    },
+    "catalogId": "PLACE-0038"
+  },
+  "01-Destination/museums/Museo-Napoleonico.md": {
+    "location": {
+      "lat": 41.901913,
+      "lon": 12.471862,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/napoleonic-museum"
+    },
+    "catalogId": "PLACE-1033"
+  },
+  "01-Destination/museums/Museo-di-Roma.md": {
+    "location": {
+      "lat": 41.8977819,
+      "lon": 12.4730975,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/museo-di-roma-%E2%80%93-palazzo-braschi"
+    },
+    "catalogId": "PLACE-0037"
+  },
+  "01-Destination/museums/Trajans-Markets.md": {
+    "location": {
+      "lat": 41.8962514,
+      "lon": 12.4860984,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/node/208"
+    },
+    "catalogId": "PLACE-0028"
+  },
+  "01-Destination/north/Anna-Perenna.md": {
+    "location": {
+      "lat": 41.927433,
+      "lon": 12.47991,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/it/luoghi/fonte-di-anna-perenna"
+    },
+    "catalogId": "PLACE-1045"
+  },
+  "01-Destination/north/Borghese-Gallery.md": {
+    "location": {
+      "lat": 41.914250190325,
+      "lon": 12.4920583663,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/borghese-gallery"
+    },
+    "catalogId": "PLACE-0045"
+  },
+  "01-Destination/north/Carlo-Bilotti.md": {
+    "location": {
+      "lat": 41.91359,
+      "lon": 12.4836,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/carlo-bilotti-museum"
+    },
+    "catalogId": "PLACE-1039"
+  },
+  "01-Destination/north/Museo-Zoologia.md": {
+    "location": {
+      "lat": 41.91923365,
+      "lon": 12.48881816,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/civic-museum-zoology"
+    },
+    "catalogId": "PLACE-1041"
+  },
+  "01-Destination/north/Pietro-Canonica.md": {
+    "location": {
+      "lat": 41.914872,
+      "lon": 12.486934,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/pietro-canonica-museum"
+    },
+    "catalogId": "PLACE-1035"
+  },
+  "01-Destination/north/Santa-Maria-della-Vittoria.md": {
+    "location": {
+      "lat": 41.9045242,
+      "lon": 12.4943365,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/church-santa-maria-della-vittoria"
+    },
+    "catalogId": "PLACE-1115"
+  },
+  "01-Destination/north/Via-Vittorio-Veneto.md": {
+    "location": {
+      "lat": 41.904274,
+      "lon": 12.488528,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/vittorio-veneto"
+    },
+    "catalogId": "PLACE-1114"
+  },
+  "01-Destination/north/Villa-Borghese.md": {
+    "location": {
+      "lat": 41.91004389650766,
+      "lon": 12.488896213492488,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/villa-borghese"
+    },
+    "catalogId": "PLACE-0044"
+  },
+  "01-Destination/north/Villa-Torlonia-Museums.md": {
+    "location": {
+      "lat": 41.91470852564307,
+      "lon": 12.511090065828563,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/villa-torlonia-museums"
+    },
+    "catalogId": "PLACE-1037"
+  },
+  "01-Destination/outskirts/Casal-de-Pazzi.md": {
+    "location": {
+      "lat": 41.928295,
+      "lon": 12.564025,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/casal-de%E2%80%99-pazzi-museum-journey-rome%E2%80%99s-distant-past"
+    },
+    "catalogId": "PLACE-1031"
+  },
+  "01-Destination/south/Centrale-Montemartini.md": {
+    "location": {
+      "lat": 41.867001884583566,
+      "lon": 12.479000528836389,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/centrale-montemartini"
+    },
+    "catalogId": "PLACE-0056"
+  },
+  "01-Destination/south/Emporium.md": {
+    "location": {
+      "lat": 41.8815357,
+      "lon": 12.4740737,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/emporium-ancient-river-port-testaccio"
+    },
+    "catalogId": "PLACE-0027"
+  },
+  "01-Destination/south/Monte-Testaccio.md": {
+    "location": {
+      "lat": 41.87711,
+      "lon": 12.476164,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/monte-dei-cocci"
+    },
+    "catalogId": "PLACE-0054"
+  },
+  "01-Destination/south/Museo-Civilta-Romana.md": {
+    "location": {
+      "lat": 41.8316659,
+      "lon": 12.4778505,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/it/luoghi/museo-della-civilt%C3%A0-romana"
+    },
+    "catalogId": "PLACE-1029"
+  },
+  "01-Destination/south/Orange-Garden.md": {
+    "location": {
+      "lat": 41.88441,
+      "lon": 12.480147,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/savello-park-or-orange-garden"
+    },
+    "catalogId": "PLACE-0048"
+  },
+  "01-Destination/south/Pyramid-of-Cestius.md": {
+    "location": {
+      "lat": 41.876761,
+      "lon": 12.480905,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/pyramid-caius-cestius"
+    },
+    "catalogId": "PLACE-0052"
+  },
+  "01-Destination/south/Santa-Sabina.md": {
+    "location": {
+      "lat": 41.884186,
+      "lon": 12.479953,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/basilica-saint-sabina-allaventino"
+    },
+    "catalogId": "PLACE-0049"
+  },
+  "01-Destination/vatican/Castel-Sant-Angelo.md": {
+    "location": {
+      "lat": 41.90262909,
+      "lon": 12.46638831,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/santangelo-castle"
+    },
+    "catalogId": "PLACE-0032"
+  },
+  "01-Destination/vatican/Palazzo-di-Giustizia.md": {
+    "location": {
+      "lat": 41.904977,
+      "lon": 12.469734,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/palace-justice"
+    },
+    "catalogId": "PLACE-1117"
+  },
+  "01-Destination/vatican/St-Peters-Basilica.md": {
+    "location": {
+      "lat": 41.90237429734816,
+      "lon": 12.453915240232783,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/basilica-st-peter-vatican"
+    },
+    "catalogId": "PLACE-0030"
+  },
+  "01-Destination/vatican/Vatican-Museums.md": {
+    "location": {
+      "lat": 41.906949,
+      "lon": 12.453317,
+      "kind": "catalog",
+      "source": "https://www.turismoroma.it/en/places/vatican-museums-and-sistine-chapel"
+    },
+    "catalogId": "PLACE-0031",
+    "navigation": {
+      "lat": 41.906994,
+      "lon": 12.453481,
+      "kind": "entrance",
+      "source": "https://commons.wikimedia.org/wiki/Category:Vatican_Museums_-_Entrance",
+      "evidence": "The entrance photo category is geocoded at the Viale Vaticano access confirmed by the museum."
+    }
+  },
+  "02-Day-Trips/ostia/Ostia-Synagogue.md": {
+    "location": {
+      "lat": 41.74885,
+      "lon": 12.28858,
+      "kind": "catalog",
+      "source": "https://mapcarta.com/W218815234"
+    },
+    "catalogId": "PLACE-0060"
+  }
+}
