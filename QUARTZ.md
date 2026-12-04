@@ -36,3 +36,11 @@ QUARTZ_BASE_URL=localhost:8080/travel bash scripts/serve-site.sh --baseDir trave
 - Graph ב־Quartz 5 טוען D3 ו־PixiJS מ־jsDelivr עם בדיקת SRI. יש לבדוק את טעינת הגרף גם בסביבות עם גישה מוגבלת ל־CDN.
 
 [מדריך המיגרציה הרשמי ל־Quartz 5](https://github.com/jackyzha0/quartz/blob/v5.4.2/docs/getting-started/migrating.md)
+
+## קישורי מפה וניווט רגלי
+
+הרכיב `PlaceMapLinks` מופיע בדפי המקומות הרשומים ב־`quartz-overrides/quartz/components/placeMapLocations.json`. המפתח הוא הנתיב המדויק של קובץ ה־Markdown ב־Vault. לכל מקום שומרים `location` עם קואורדינטות WGS84 ומקור. אם ידועה כניסה או נקודת גישה מתועדת, מוסיפים `navigation`. בהיעדרה קישור ההליכה משתמש ב־`location`.
+
+אחרי בנייה, אפשר לבדוק את כל הדפים והקישורים בפקודה `python scripts/check-place-map-links.py --expected-count 70`. כשמרחיבים את הרשימה, אפשר לעדכן את המספר או להשמיט את הדגל.
+
+חלק מהקואורדינטות מבוססות על [נתוני OpenStreetMap contributors](https://www.openstreetmap.org/copyright). המקור לכל נקודה רשום ליד הקואורדינטות.
