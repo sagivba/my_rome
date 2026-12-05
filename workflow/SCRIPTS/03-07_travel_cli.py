@@ -30,6 +30,7 @@ from travel_track_b.indexes import write_index
 from travel_track_b.links import audit_links
 from travel_track_b.markdown import parse as parse_note
 from travel_track_b.quality import catalog_fingerprint, evaluate, fingerprint
+from travel_track_b.release_exceptions import imperial_rome_advisory
 from travel_track_b.routes import RecordedProvider, measure
 
 PREFIX = {'place':'PLACE','topic':'TOPIC','person':'PERSON','species':'NATURE','route':'ROUTE','day-trip':'DAYTRIP'}
@@ -64,7 +65,9 @@ def catalog_check(catalog,root=None):
             exceptional[group]+=1
             require(exceptional[group]<=2,f'{eid}: more than two exceptional species in {group}')
         if kind=='route' and e['publication_status'] in ('eligible','published'):
-            require(e['maturity'] in ('R3','R4'),f'{eid}: route below R3')
+            require(e['maturity'] in ('R3','R4') or
+                    (e['publication_status'] == 'published' and imperial_rome_advisory(e)),
+                    f'{eid}: route below R3')
     for scope in scopes.values():
         for eid in scope['entry_ids']:
             require(eid in entries and entries[eid]['scope_id']==scope['id'],f"{scope['id']}: inconsistent member {eid}")

@@ -62,6 +62,42 @@ class ReleaseCatalogTests(unittest.TestCase):
             self.assertEqual(published['id'], 'NATURE-0001')
             self.assertEqual(published['publication_status'], 'published')
 
+    def test_named_advisory_preserves_r2_and_access_gap_and_requires_warning(self):
+        with self.fixture() as (root, catalog, manifest, _):
+            data = json.loads(catalog.read_text())
+            entry = data['entries'][0]
+            relative = '80-Routes/routes/Imperial-Rome.md'
+            entry.update(id='ROUTE-0009', kind='route', maturity='R2',
+                         implementation_status='implemented', path=relative,
+                         gaps=['Q4 ACCESS-01: not verified'])
+            note = root / relative
+            note.parent.mkdir(parents=True)
+            text = ('---\nentry_id: ROUTE-0009\ntype: route\nroute_access_notice: metro-c\n'
+                    'workflow_status: implemented\ncontent_status: reviewed\ndraft: false\n---\n\n'
+                    '> **הערה למטיילים** המעקף טרם אומת. התחילו בתחנה 3.\n\n'
+                    '## תוואי וניווט\n\n## מקורות\n')
+
+            def save():
+                catalog.write_text(json.dumps(data))
+                note.write_text(text, encoding='utf-8')
+                manifest.write_text(json.dumps({'schema_version': 1, 'entries': [
+                    {'id': entry['id'], 'sha256': sha256(text.encode()).hexdigest()},
+                ]}))
+
+            save()
+            out = public_catalog(root)['entries'][0]
+            self.assertEqual(out['publication_status'], 'published')
+            self.assertEqual(out['maturity'], 'R2')
+            self.assertEqual(out['gaps'], entry['gaps'])
+            text = text.replace('המעקף טרם אומת', 'מעקף')
+            save()
+            with self.assertRaisesRegex(Invalid, 'missing access notice'):
+                public_catalog(root)
+            entry['id'] = 'ROUTE-9999'
+            save()
+            with self.assertRaisesRegex(Invalid, 'not a supported'):
+                public_catalog(root)
+
     def test_missing_manifest_rejects_public_stub(self):
         with self.fixture() as (root, _, manifest, _):
             manifest.unlink()

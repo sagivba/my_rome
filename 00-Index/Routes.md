@@ -1,8 +1,8 @@
 ---
-draft: true
+title: מסלולי הליכה ברומא
+draft: false
 type: index
 tags: [index, route]
 ---
-# מסלולים
 
-הוסיפו כאן מסלולים מסודרים מתוך `80-Routes/`.
+1. **[[80-Routes/routes/Imperial-Rome|רומא הקיסרית]]** <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="color:#dc2626;vertical-align:text-bottom" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v4m0 4h.01"></path></svg> **אזהרת מעבר:** קישורי הניווט מתחילים בתחנה 3, פורום אוגוסטוס. ראו את ההערה בראש המסלול.

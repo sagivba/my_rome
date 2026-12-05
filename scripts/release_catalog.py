@@ -8,6 +8,8 @@ from tempfile import TemporaryDirectory
 
 from travel_track_b.common import frontmatter, is_private, require, safe_path
 
+from travel_track_b.release_exceptions import imperial_rome_advisory
+
 CATALOG = 'content-planning/04_CATALOG.json'
 MANIFEST = 'content-planning/08_PUBLIC_RELEASES.json'
 
@@ -34,9 +36,11 @@ def public_catalog(root):
         require(eid in known and eid not in seen, f'unknown or duplicate public release ID: {eid}')
         seen.add(eid)
         entry = known[eid]
-        require(entry['kind'] in ('place', 'topic', 'person', 'species')
-                and entry['implementation_status'] == 'stub'
-                and entry['publication_status'] == 'draft', f'{eid}: not a supported baseline stub')
+        advisory = imperial_rome_advisory(entry)
+        baseline = (entry['kind'] in ('place', 'topic', 'person', 'species')
+                    and entry['implementation_status'] == 'stub')
+        require((baseline or advisory) and entry['publication_status'] == 'draft',
+                f'{eid}: not a supported baseline stub or named advisory release')
         path = safe_path(root, entry['path'])
         text = path.read_text(encoding='utf-8')
         require(sha256(text.encode()).hexdigest() == row['sha256'], f'{eid}: public page hash differs')
@@ -48,8 +52,16 @@ def public_catalog(root):
                 and bool(re.search(r'^## מקורות\s*$', body, re.M))
                 and '<!-- workflow: generated stub' not in body,
                 f'{eid}: invalid public page metadata or body')
+        if advisory:
+            lead, marker, _ = body.partition('## תוואי וניווט')
+            require(meta.get('route_access_notice') == 'metro-c' and marker
+                    and lead.lstrip().startswith('> **הערה למטיילים')
+                    and 'המעקף טרם אומת' in lead and 'התחילו בתחנה 3' in lead,
+                    f'{eid}: missing access notice before map and navigation')
+        else:
+            entry['gaps'] = []
         entry.update(publication_status='published', implementation_status='implemented',
-                     research_status='reviewed', gaps=[])
+                     research_status='reviewed')
     for eid, entry in known.items():
         if entry['publication_status'] != 'draft':
             continue
