@@ -27,7 +27,9 @@ species_group: plants
 
 הסיכוי לפגוש את השיח גבוה יותר בחורש החופי של שמורת Litorale Romano מאשר במרכז העיר. רשות [[01-Destination/appia/Appia-Regional-Park|פארק דרך אפיה]] מציינת שהוא גדל גם בראש כמה מהחורבות. אפשר להתבונן בצמחייה שעל הקירות מהשביל. העלווה נשארת כל השנה, ומאגר הצמחייה המקומי מציין פריחה במרץ–מאי.
 
-## מסורת הפקת המסטיק בכיוס
+## פולקלור ושימושים מסורתיים
+
+### מסורת הפקת המסטיק בכיוס
 
 מסטיק הוא השרף הריחני של הצמח. באי היווני כיוס נוהגים לחרוץ את הקליפה ולאסוף את טיפות השרף שהתייבשו. אונסקו הכיר בידע המסורתי הזה כמורשת תרבותית בלתי מוחשית בשנת 2014.
 
@@ -43,3 +45,4 @@ species_group: plants
 - [רשות פארקי לאציו – צמחיית חוף רומא](https://www.parchilazio.it/litoraleromano-natura)
 - [אונסקו – מסורת הפקת המסטיק בכיוס](https://ich.unesco.org/en/RL/know-how-of-cultivating-mastic-on-the-island-of-chios-00993)
 - [מחוז פיימונטה – מדריך עצים ושיחים, עמ׳ 118–119](https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2019-11/Alberi_e_arbusti%20pagg%2074-151.pdf#page=45)
+- [אונסק״ו, החלטה 9.COM 10.18 על מסורת המסטיק בכיוס](https://ich.unesco.org/en/d%C3%A9cisions/9.COM/10.18)

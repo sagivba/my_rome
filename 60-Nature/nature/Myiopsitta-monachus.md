@@ -29,6 +29,8 @@ species_group: birds
 
 מוצאו של התוכי הנזירי בדרום אמריקה. ברומא, העצים שניטעו לנוי מספקים לו מקומות קינון גבוהים.
 
+אותו מחקר תיעד קינים גם על [[60-Nature/nature/Pinus-pinea|אורן הצנובר]]. עץ שמזוהה עם נוף העיר משמש כך גם מין שהתבסס בה בעת החדשה.
+
 ![תוכי נזירי עם פנים וחזה אפורים ומקור בהיר](https://upload.wikimedia.org/wikipedia/commons/8/8c/Myiopsitta_monachus.jpg)
 
 תוכי נזירי בשבי. בתצלום נראים החזה האפור והמקור הבהיר. צילום מאת ZooFari, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). ללא שינוי. [מקור ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Myiopsitta_monachus.jpg)
@@ -39,3 +41,4 @@ species_group: birds
 - [אוניברסיטת Roma Tre – סקר קינון של התוכי הנזירי בפארקים ברומא](https://iris.uniroma3.it/handle/11590/545316)
 - [World Parrot Trust – זיהוי, תפוצה ולינה קבוצתית](https://parrots.org/encyclopedia/monk-parakeet/)
 - [World Parrot Trust – זיהוי דררה](https://parrots.org/encyclopedia/rose-ringed-parakeet/)
+- [בטיסטי, לופו וסקאליצ׳י, קינון תוכים נזיריים בפארקים של רומא (2026)](https://reference-global.com/download/article/10.2478/foecol-2026-0003.pdf)

@@ -1,0 +1,40 @@
+{
+  "stage": "Q2",
+  "status": "partial",
+  "scope_count": 19,
+  "problem_count": 2,
+  "blocking_percentage": 20,
+  "problem_percentage": 10.526315789473685,
+  "approved_ids": [
+    "NATURE-0001",
+    "NATURE-0002",
+    "NATURE-0003",
+    "NATURE-0004",
+    "NATURE-0005",
+    "NATURE-0006",
+    "NATURE-0007",
+    "NATURE-0008",
+    "NATURE-0009",
+    "NATURE-0010",
+    "NATURE-0011",
+    "NATURE-0016",
+    "NATURE-0017",
+    "NATURE-0021",
+    "NATURE-0044",
+    "NATURE-0046",
+    "NATURE-0047"
+  ],
+  "backlog": [
+    {
+      "entry_id": "NATURE-0043",
+      "status": "needs_review",
+      "evidence": "חיפוש ממוקד לפי שמות המין באיטלקית, במילונים ובמקורות העוסקים במסורות ציפורים. לא נמצא מקור שמייחס מסורת איטלקית או רומית לירגזי כחול במפורש."
+    },
+    {
+      "entry_id": "NATURE-0045",
+      "status": "needs_review",
+      "evidence": "חיפוש ממוקד לפי שמות המין באיטלקית, במילונים ובמקורות העוסקים במסורות ציפורים. לא נמצא מקור שמייחס מסורת איטלקית או רומית לירגזי מצוי במפורש."
+    }
+  ],
+  "systemic_findings": []
+}

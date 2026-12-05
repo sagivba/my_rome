@@ -33,8 +33,15 @@ species_group: birds
 
 בתצלום נראים הפס הכהה בראש, המקור והנוצות האפורות. צילום מאת Ebla-ebla, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). ללא שינוי. [מקור ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ardea_cinerea_or_Grey_Heron.jpg)
 
+## פולקלור ושימושים מסורתיים
+
+### האנפה שעלתה מאפר ארדאה
+
+ארדאה, מדרום לרומא, מופיעה בסיפורי המלחמה של איניאס בלאציו. אובידיוס מספר שאחרי נפילתה נשרפה העיר, ומערמת האפר עלה עוף שהכה בכנפיו בגחלים. קולו, רזונו וחיוורונו הזכירו את העיר החרבה. גם השם נשאר: *ardea*, המילה הלטינית לאנפה. בעיני המשורר, העיר עצמה מבכה את גורלה בכנפיה. הזיהוי כאן הוא של עוף מקבוצת האנפות. הטקסט אינו מבחין באנפה אפורה כמין.
+
 ## מקורות
 
 - [רשות פארקי לאציו – הטבע בפארק דרך אפיה](https://www.parchilazio.it/appiaantica-natura)
 - [LIPU – זיהוי האנפה האפורה, בית גידול ונדידה](https://www.lipu.it/uccelli/conoscerli-proteggerli/airone-cenerino)
 - [Italian Botanical Heritage – נוכחות אנפה אפורה במקטע הטיבר](https://luoghi.italianbotanicalheritage.com/oasi-urbana-del-tevere/)
+- [אובידיוס, מטמורפוזות י״ד, 566–580](https://latin.packhum.org/loc/959/6/220/282-286%2C1195-1199%2C1221-1225)
