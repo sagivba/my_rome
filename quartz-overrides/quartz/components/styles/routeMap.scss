@@ -15,3 +15,30 @@
   text-decoration: none;
 }
 .route-map__note, .route-map__source { font-size: 0.9rem; color: var(--darkgray); }
+
+.route-map__canvas {
+  position: relative;
+  isolation: isolate;
+  direction: ltr;
+  height: clamp(16rem, 65vw, 25rem);
+  border: 1px solid var(--lightgray);
+  border-radius: 0.55rem;
+  overflow: hidden;
+  background: var(--light);
+}
+
+.route-map__marker {
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--light);
+  border-radius: 50%;
+  background: var(--secondary);
+  color: var(--light);
+  font-weight: 700;
+  box-shadow: 0 1px 4px #0006;
+  box-sizing: border-box;
+}
+
+.route-map__trace [data-route-map-fallback][hidden] {
+  display: none !important;
+}
