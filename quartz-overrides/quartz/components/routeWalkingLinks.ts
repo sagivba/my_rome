@@ -39,8 +39,8 @@ export function isReviewedWalkingUrl(href: string): boolean {
 // Only links deliberately authored in the navigation section are eligible.
 // Copy the exact href, including reviewed waypoints; never generate a route across a gap.
 // The content review/release gate, not URL syntax, establishes whether a link is appropriate.
-export function reviewedWalkingLinks(tree: Node): WalkingLink[] {
-  const links: WalkingLink[] = []
+function reviewedWalkingAnchors(tree: Node): { link: WalkingLink; anchor: Element }[] {
+  const links: { link: WalkingLink; anchor: Element }[] = []
   const seen = new Set<string>()
   let inNavigation = false
   const collect = (node: Node) => {
@@ -49,7 +49,7 @@ export function reviewedWalkingLinks(tree: Node): WalkingLink[] {
       const label = text(node).trim()
       if (typeof href === "string" && label && !seen.has(href) && isReviewedWalkingUrl(href)) {
         seen.add(href)
-        links.push({ label, url: href })
+        links.push({ link: { label, url: href }, anchor: node })
       }
     } else {
       children(node).forEach(collect)
@@ -63,4 +63,20 @@ export function reviewedWalkingLinks(tree: Node): WalkingLink[] {
     }
   }
   return links
+}
+
+export function reviewedWalkingLinks(tree: Node): WalkingLink[] {
+  return reviewedWalkingAnchors(tree).map(({ link }) => link)
+}
+
+// Legacy routes have their Leaflet canvas and SVG fallback in the Markdown body.
+// Style the existing reviewed links in place, below that map; do not duplicate them.
+export function markLegacyWalkingButtons(tree: Node): void {
+  for (const { anchor } of reviewedWalkingAnchors(tree)) {
+    const original = anchor.properties.className
+    const classes = Array.isArray(original) ? original : typeof original === "string" ? original.split(/\s+/) : []
+    anchor.properties.className = [...new Set([...classes, "route-map__button"])]
+    anchor.properties.target = "_blank"
+    anchor.properties.rel = ["noopener"]
+  }
 }

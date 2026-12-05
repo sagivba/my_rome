@@ -42,3 +42,6 @@
 .route-map__trace [data-route-map-fallback][hidden] {
   display: none !important;
 }
+
+/* Legacy navigation links are retained in the body immediately below the map. */
+article a.route-map__button { margin-block: 0.25rem; text-decoration: none; }

@@ -33,10 +33,14 @@ class RouteButtons(HTMLParser):
     def __init__(self):
         super().__init__()
         self.urls = []
+        self.has_canvas = False
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
-        if tag == 'a' and 'route-map__button' in (attrs.get('class') or '').split():
+        classes = (attrs.get('class') or '').split()
+        if 'route-map__canvas' in classes:
+            self.has_canvas = True
+        if tag == 'a' and 'route-map__button' in classes:
             self.urls.append(attrs.get('href'))
 
 
@@ -47,16 +51,23 @@ def check_reviewed_route_buttons():
         source = ROOT / '80-Routes/routes' / (slug + '.md')
         expected = re.findall(r'https://www\.google\.com/maps/dir/\?[^)\s]+',
                               source.read_text(encoding='utf-8'))
-        base = ROOT / OUTPUT / '80-routes/routes' / slug.lower()
-        candidates = (base.with_suffix('.html'), base / 'index.html')
-        page = next((p for p in candidates if p.is_file()), None)
-        if page is None:
-            raise ValueError(f'Rendered route missing: {slug}')
-        parser = RouteButtons()
-        parser.feed(page.read_text(encoding='utf-8'))
-        if not expected or parser.urls != expected:
-            raise ValueError(f'Reviewed walking buttons differ: {slug}: {parser.urls!r}')
-        print(f'Reviewed walking buttons: {slug}: {len(parser.urls)}')
+        # Quartz may emit a case-normalized alias as well as the canonical page.
+        # Select real content by its map canvas, not an alias/redirect.
+        bases = (ROOT / OUTPUT / '80-Routes/routes' / slug,
+                 ROOT / OUTPUT / '80-routes/routes' / slug.lower())
+        pages = set(p for base in bases for p in (base.with_suffix('.html'), base / 'index.html')
+                    if p.is_file())
+        rendered = []
+        for page in sorted(pages):
+            parser = RouteButtons()
+            parser.feed(page.read_text(encoding='utf-8'))
+            if parser.has_canvas:
+                rendered.append(page)
+                if not expected or parser.urls != expected:
+                    raise ValueError(f'Reviewed walking buttons differ: {page}: {parser.urls!r}')
+        if not rendered:
+            raise ValueError(f'Rendered route with map missing: {slug}')
+        print(f'Reviewed walking buttons: {slug}: {len(expected)}')
 
 
 def check_build():

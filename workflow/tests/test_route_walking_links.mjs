@@ -1,6 +1,6 @@
 import test from "node:test"
 import assert from "node:assert/strict"
-import { reviewedWalkingLinks, isReviewedWalkingUrl } from "../../quartz-overrides/quartz/components/routeWalkingLinks.ts"
+import { reviewedWalkingLinks, isReviewedWalkingUrl, markLegacyWalkingButtons } from "../../quartz-overrides/quartz/components/routeWalkingLinks.ts"
 
 const text = (value) => ({ type: "text", value })
 const el = (tagName, children = [], properties = {}) => ({ type: "element", tagName, properties, children })
@@ -30,4 +30,21 @@ test("only exact HTTPS Google walking URLs with coordinate endpoints and at most
     prefix + "&waypoints=1%2C2%7C3%2C4%7C5%2C6%7C7%2C8", prefix + "&waypoints=",
     prefix + "&extra=1", prefix + "#fragment", prefix.replace("api=1", "api=0"),
   ]) assert.equal(isReviewedWalkingUrl(url), false, url)
+})
+
+test("legacy route buttons preserve original links, labels and classes; ignore unrelated links", () => {
+  const outside = anchor(first)
+  const approved = anchor(second, "חלק שני")
+  approved.properties.className = ["external"]
+  const invalid = anchor(prefix.replace("walking", "driving"))
+  const tree = root(outside, heading("תוואי וניווט"), el("div", []),
+    el("ul", [el("li", [approved]), el("li", [invalid])]), heading("מקורות"))
+  markLegacyWalkingButtons(tree)
+  markLegacyWalkingButtons(tree)
+  assert.deepEqual(approved.properties, {
+    href: second, className: ["external", "route-map__button"], target: "_blank", rel: ["noopener"],
+  })
+  assert.equal(outside.properties.className, undefined)
+  assert.equal(invalid.properties.className, undefined)
+  assert.equal(approved.children[0].value, "חלק שני")
 })
