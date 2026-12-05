@@ -45,6 +45,12 @@ CITY_GUIDE_STOPS = (
 )
 
 
+# Only these two coordinate-bounded walks are approved; neither spans an open access finding.
+CITY_GUIDE_WALKING_URLS = (
+    'https://www.google.com/maps/dir/?api=1&origin=41.8893961%2C12.4705225&destination=41.889965%2C12.46904&travelmode=walking',
+    'https://www.google.com/maps/dir/?api=1&origin=41.8951577%2C12.4707785&destination=41.8920437%2C12.4783208&travelmode=walking&waypoints=41.8932741%2C12.4732967%7C41.8937885%2C12.4774487%7C41.8924874%2C12.4783429',
+)
+
 def check_city_guide(meta, body, lead):
     """Check the Vienna-style guide exception without implying route verification."""
     map_data = meta.get('route_map')
@@ -74,8 +80,16 @@ def check_city_guide(meta, body, lead):
     require('קו הליכה להמחשה' in lead and 'הרווח' in lead and 'פונטה סיסטו' in lead and 'אומדן לתכנון' in lead
             and 'access-notice' in meta.get('tags', []),
             'ROUTE-0010: city guide needs crossing warning and planning estimate')
-    require(not re.search(r'google\.[^/]+/maps/dir|google\.[^/]+/maps\?[^)\s]*dirflg|maps\.app\.goo\.gl|<\s*(?:iframe|script)\b|data-segments',body,re.I),
-            'ROUTE-0010: city guide cannot contain continuous directions or an embedded trace')
+    walking_links = re.findall(r'https://www\.google\.com/maps/dir/\?[^)\s]+', body)
+    require(tuple(walking_links) == CITY_GUIDE_WALKING_URLS,
+            'ROUTE-0010: city guide must use only the two approved walking links, not continuous directions')
+    remaining_body = body
+    for url in CITY_GUIDE_WALKING_URLS:
+        remaining_body = remaining_body.replace(url, '', 1)
+    require(not re.search(
+        r'google\.[^/]+/maps/dir|google\.[^/]+/maps\?[^)\s]*dirflg|maps\.app\.goo\.gl'
+        r'|<\s*(?:iframe|script)\b|data-segments', remaining_body, re.I),
+        'ROUTE-0010: city guide cannot contain continuous directions or an embedded trace')
 
 
 def public_catalog(root):
