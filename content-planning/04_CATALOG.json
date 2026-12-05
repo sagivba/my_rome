@@ -346,7 +346,7 @@
     },
     {
       "id": "routes",
-      "description": "מועמדים למסלולים בלבד, ללא תכנון או אימות ניתוב",
+      "description": "מסלולי הליכה ומועמדים למסלולים",
       "denominator_known": false,
       "entry_ids": [
         "ROUTE-0001",
@@ -355,7 +355,8 @@
         "ROUTE-0004",
         "ROUTE-0005",
         "ROUTE-0006",
-        "ROUTE-0007"
+        "ROUTE-0007",
+        "ROUTE-0009"
       ]
     }
   ],
@@ -2405,6 +2406,12 @@
       "url": "https://www.rspb.org.uk/birds-and-wildlife/mallard",
       "checked_at": "2026-12-04",
       "verified_claim": "Field identification, including the speculum and fading male breeding plumage."
+    },
+    {
+      "id": "SRC-IMPERIAL-ROME-OSM",
+      "url": "https://www.openstreetmap.org/copyright",
+      "checked_at": "2026-12-04",
+      "verified_claim": "Map measurement of the six-stop exterior route, 1181.6 m."
     }
   ],
   "entries": [
@@ -9947,6 +9954,34 @@
       "gaps": [],
       "last_verified": "2026-12-04",
       "species_group": "birds",
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "ROUTE-0009",
+      "kind": "route",
+      "name_he": "רומא הקיסרית",
+      "name": "Imperial Rome",
+      "name_local": "Roma imperiale",
+      "aliases": [],
+      "area": "Centro storico",
+      "path": "80-Routes/routes/Imperial-Rome.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "SRC-IMPERIAL-ROME-OSM"
+      ],
+      "scope_id": "routes",
+      "research_status": "partial",
+      "implementation_status": "implemented",
+      "maturity": "R2",
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "Q4 ACCESS-01: approximately 30 m of the measured alignment near Trajan’s Column overlaps a mapped fenced Metro C work area. Q5 has not verified an open pedestrian passage."
+      ],
+      "last_verified": "2026-12-04",
+      "species_group": null,
       "exceptional_species": false,
       "exception_reason": null
     }
