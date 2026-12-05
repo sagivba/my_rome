@@ -21,3 +21,7 @@
 ### ROUTE-0014 — Vatican city guide
 
 Scope: the four-stop visitor guide only, with an illustrative map, dashed Piazza Pia advisory trace and two bounded walking links. The Piazza Pia connection is excluded from navigation; Viale Ceccarelli garden access and Passetto are not pedestrian shortcuts. The R2 research and Q4/Q5 gaps remain open. This separately named exception neither changes the existing Trastevere guard nor approves continuous navigation. See `evidence/route-0014/REVIEW.md`.
+
+## מדריך ביקור עירוני: מטרווי למדרגות הספרדיות (ROUTE-0022)
+
+ב־5 בדצמבר 2026 אישר בעל האתר את פרסום מדריך R02 במודל וינה, לרבות חריג אורך של 1.612 ק״מ. המדריך מציג מפת תחנות בלבד, ללא קו או קישורי ניווט רציף. התצפית ברחוב נצארנו מותנית; Rinascente והגלריה מוצגות בנפרד, ודי פייטרה כהארכה. דירוג המחקר R1 נשמר לצד מדידת רשת OSM; Q4/Q5 לא אושרו. אין שינוי בכללי יתר המסלולים. ראו `evidence/route-0022/REVIEW.md`.
