@@ -46,8 +46,12 @@ class ReleaseCatalogTests(unittest.TestCase):
             self.assertEqual(content, catalog.read_bytes())
 
     def test_city_guide_does_not_offer_continuous_navigation(self):
-        lead = '> **הערה למטיילים: מפת תחנות בלבד** פונטה סיסטו. אומדן לתכנון.'
-        meta = {'route_map': {'verified': False, 'segments': [],
+        lead = '> **הערה למטיילים: קו הליכה להמחשה** הרווח בפונטה סיסטו. אומדן לתכנון.'
+        trace = [{'points': [[41.9, 12.47], [41.91, 12.48]], 'advisory': i in (0, 1, 2, 7)}
+                 for i in range(8)]
+        trace[1]['points'][-1] = [41.891847, 12.470332]
+        trace[2]['points'][0] = [41.891953, 12.470319]
+        meta = {'route_map': {'verified': False, 'segments': trace,
                               'stops': [{'page': p, 'label': p, 'lat': 41.9, 'lon': 12.47}
                                         for p in CITY_GUIDE_STOPS]},
                 'tags': ['access-notice']}
@@ -55,9 +59,13 @@ class ReleaseCatalogTests(unittest.TestCase):
         with self.assertRaisesRegex(Invalid, 'continuous directions'):
             check_city_guide(meta, lead + ' [directions](https://www.google.com/maps/dir/?api=1)', lead)
         meta['route_map']['segments'] = [{'points': [[41.9, 12.47], [41.91, 12.48]]}]
-        with self.assertRaisesRegex(Invalid, 'stops-only map'):
+        with self.assertRaisesRegex(Invalid, 'distinguish uncertain legs'):
             check_city_guide(meta, lead, lead)
-        meta['route_map']['segments'] = []
+        meta['route_map']['segments'] = trace
+        trace[1]['points'][-1] = [41.891909, 12.470255]
+        with self.assertRaisesRegex(Invalid, 'gap at the west crossing'):
+            check_city_guide(meta, lead, lead)
+        trace[1]['points'][-1] = [41.891847, 12.470332]
         meta['route_map']['stops'].reverse()
         with self.assertRaisesRegex(Invalid, 'stop order'):
             check_city_guide(meta, lead, lead)

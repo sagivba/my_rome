@@ -20,6 +20,6 @@ tags: [index]
 
 1. [[80-Routes/routes/Imperial-Rome|רומא הקיסרית]]
 2. [[80-Routes/routes/Central-Rome-Squares|כיכרות מרכז רומא]] · מטרווי לסן פאולו אלה רגולה בשני חלקים נפרדים.
-3. [[80-Routes/routes/Trastevere-Jewish-Quarter|מטרסטוורה לרובע היהודי]] · מדריך ביקור עם מפת תחנות.
+3. [[80-Routes/routes/Trastevere-Jewish-Quarter|מטרסטוורה לרובע היהודי]] · מפת הליכה להמחשה והערות גישה.
 
 זו גרסה ראשונה של המדריך. ערכים ומסלולים נוספים יתווספו בהמשך.
