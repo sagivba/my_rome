@@ -23,6 +23,8 @@ recheck_before_visit:
 
 ## תוואי וניווט
 
+> **אזהרת מעבר בין עמוד טריאנוס לפורום אוגוסטוס.** קטע מהתוואי המדוד חופף לשטח עבודות של המטרו שמסומן כמגודר. המעבר בקטע הזה טרם אומת. אין להסתמך על החלק הראשון של הניווט כדי לעבור בו. יש להישאר על מדרכות ומעברי חצייה פתוחים ולפעול לפי השילוט במקום.
+
 <svg class="imperial-rome-trace" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 352" style="display:block;width:100%;max-width:32rem;height:auto;margin-inline:auto" role="img" aria-label="התוואי המדוד, מכיכר ונציה בצפון־מערב עד שער קונסטנטינוס בדרום. המספרים תואמים את סדר התחנות ברשימה.">
 <rect width="432" height="352" rx="12" fill="#efe5d7"></rect>
 <path d="M397 57V31m-6 8 6-8 6 8" fill="none" stroke="#493a33" stroke-width="2"></path>
