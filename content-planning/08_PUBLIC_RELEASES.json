@@ -628,6 +628,18 @@
     {
       "id": "ROUTE-0021",
       "sha256": "fc586a8de2d9b6afbeaedd669a2729b0c668954919e5b345e5ae16ee45a980e6"
+    },
+    {
+      "id": "PLACE-0055",
+      "sha256": "b899b38fc6acd49916fc25a0522348460f4143515cb54e110152b7ee5b8008a7"
+    },
+    {
+      "id": "PLACE-1036",
+      "sha256": "2b3dcd6922cf71d2e2b7f21770d45e61610abb9fb691e3eb4d52bd0033378f5f"
+    },
+    {
+      "id": "PLACE-0042",
+      "sha256": "621c1d32338f56db54f8b26bee50f654f1d8a8f378c5a2f39c387e49ed8bd70a"
     }
   ]
 }

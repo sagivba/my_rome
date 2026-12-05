@@ -45,7 +45,7 @@ location:
 
 ## ביקור מעשי
 
-כיכר ציבורית פתוחה ללא כרטיס לכיכר עצמה; אירועים והסדרים זמניים עשויים להשפיע על הגישה. נקודת הייחוס העירונית היא 41.8893784, 12.4701817; נקודת המזרקה העירונית היא 41.889348, 12.470233. אלו שתי נקודות ייחוס, לא כניסה לכנסייה ולא אישור אוטומטי לנקודת העצירה של המסלול. עצירה מומלצת במרחב הציבורי לצד המזרקה, תוך השארת מעבר פנוי.  אומדן ביקור עצמאי: 10–20 דקות בחוץ. אין להבטיח גישה לכנסייה בזמן תפילה או אירוע.
+כיכר ציבורית פתוחה ללא כרטיס לכיכר עצמה; אירועים והסדרים זמניים עשויים להשפיע על הגישה. נקודת הייחוס העירונית היא 41.8893784, 12.4701817; נקודת המזרקה העירונית היא 41.889348, 12.470233. אלו שתי נקודות ייחוס, לא כניסה לכנסייה ולא אישור אוטומטי לנקודת העצירה של המסלול. עצירה מומלצת במרחב הציבורי לצד המזרקה, תוך השארת מעבר פנוי. אומדן ביקור עצמאי: 10–20 דקות בחוץ. אין להבטיח גישה לכנסייה בזמן תפילה או אירוע.
 
 ## מה נמצא לידנו
 
@@ -56,10 +56,10 @@ location:
 
 ![המזרקה בכיכר סנטה מריה אין טרסטוורה](<https://upload.wikimedia.org/wikipedia/commons/d/de/Santa_Maria_in_Trastevere_fountain.jpg>)
 
-Jensens — Wikimedia Commons — [Public Domain](<https://commons.wikimedia.org/wiki/File:Santa_Maria_in_Trastevere_fountain.jpg#Licensing>) · [מקור](<https://commons.wikimedia.org/wiki/File:Santa_Maria_in_Trastevere_fountain.jpg>)
+Jensens · Wikimedia Commons · [מקור](<https://commons.wikimedia.org/wiki/File:Santa_Maria_in_Trastevere_fountain.jpg>) · [Public Domain](<https://commons.wikimedia.org/wiki/File:Santa_Maria_in_Trastevere_fountain.jpg#Licensing>)
 
 ## מקורות
 
-- https://www.turismoroma.it/it/luoghi/piazza-di-santa-maria-trastevere — הכיכר, הבזיליקה והארמון; השתמשנו בגרסה האיטלקית משום שבאנגלית מופיע שיבוש בשם הבזיליקה.
+- https://www.turismoroma.it/it/luoghi/piazza-di-santa-maria-trastevere — הכיכר, הבזיליקה והארמון.
 - https://www.turismoroma.it/en/places/fountain-piazza-santa-maria-trastevere — תולדות המזרקה ונקודת המיקום.
 - https://commons.wikimedia.org/wiki/File:Santa_Maria_in_Trastevere_fountain.jpg — מחבר והצהרת זכויות.
