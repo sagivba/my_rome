@@ -54,6 +54,7 @@ For every archaeological illustration or historical reconstruction, including AI
 - Keep Quartz pinned unless an explicit upgrade task validates a newer version.
 - Do not move the vault into the runtime. Build scripts create a temporary content copy.
 - For layout/configuration changes, validate both Obsidian authoring and rendered RTL pages.
+- Use the shared Leaflet/OpenStreetMap route map on every published route. Follow the map requirements in [stage 05C](workflow/05C_ROUTE_VERIFICATION.md).
 
 ## Scope discipline
 

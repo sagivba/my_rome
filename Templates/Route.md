@@ -10,6 +10,7 @@ physical_effort:
 route_map:
   verified:
   source:
+  segments: []
   stops:
     - page: Place-One
       label: תחנה ראשונה

@@ -1,16 +1,19 @@
 import { loadLeaflet, osmTiles, type Coordinate, type LeafletMap } from "./leaflet"
 
 type RouteStop = { lat: number; lon: number; label: string }
+export type RouteSegment = { points: Coordinate[]; advisory?: boolean }
 
 export async function renderRouteMap(section: HTMLElement) {
   const canvas = section.querySelector<HTMLElement>(".route-map__canvas")
   const status = section.querySelector<HTMLElement>(".route-map__status")
-  const fallback = section.querySelector<SVGElement>("[data-route-map-fallback]")
+  const fallback = section.querySelector("[data-route-map-fallback]")
   if (!canvas || !status || canvas.dataset.mapInitialized) return
   canvas.dataset.mapInitialized = "true"
 
   const showFailure = () => {
-    status.textContent = "מפת הרקע אינה זמינה כרגע. אפשר להשתמש בתרשים וברשימת התחנות."
+    status.textContent = fallback
+      ? "מפת הרקע אינה זמינה כרגע. אפשר להשתמש בתרשים וברשימת התחנות."
+      : "מפת הרקע אינה זמינה כרגע. אפשר להשתמש ברשימת התחנות."
     status.hidden = false
     fallback?.removeAttribute("hidden")
   }
@@ -24,9 +27,7 @@ export async function renderRouteMap(section: HTMLElement) {
 
   try {
     const stops: RouteStop[] = JSON.parse(canvas.dataset.stops ?? "[]")
-    const path: Coordinate[] = JSON.parse(canvas.dataset.path ?? "[]")
-    const advisory: [number, number] | undefined = canvas.dataset.advisory
-      ? JSON.parse(canvas.dataset.advisory) : undefined
+    const segments: RouteSegment[] = JSON.parse(canvas.dataset.segments ?? "[]")
     const leaflet = await loadLeaflet()
     if (!active || !section.isConnected) return
 
@@ -44,14 +45,8 @@ export async function renderRouteMap(section: HTMLElement) {
 
     const points: Coordinate[] = stops.map(({ lat, lon }) => [lat, lon])
     const color = getComputedStyle(canvas).getPropertyValue("--secondary").trim()
-    if (advisory) {
-      const [start, end] = advisory
-      leaflet.polyline(path.slice(0, start + 1), { color }).addTo(renderedMap)
-      leaflet.polyline(path.slice(start, end + 1), { color, dashArray: "5 7" }).addTo(renderedMap)
-      leaflet.polyline(path.slice(end), { color }).addTo(renderedMap)
-    } else {
-      const measured = path.length >= 2
-      leaflet.polyline(measured ? path : points, { color, dashArray: measured ? undefined : "5 7" })
+    for (const segment of segments) {
+      leaflet.polyline(segment.points, { color, dashArray: segment.advisory ? "5 7" : undefined })
         .addTo(renderedMap)
     }
     stops.forEach(({ label }, index) => {
@@ -60,7 +55,9 @@ export async function renderRouteMap(section: HTMLElement) {
       const icon = leaflet.divIcon({ className: "route-map__marker", html: number, iconSize: [26, 26] })
       leaflet.marker(points[index], { icon, title: `${index + 1}. ${label}` }).addTo(renderedMap)
     })
-    renderedMap.fitBounds([...path, ...points], { padding: [18, 18], maxZoom: 17 })
+    renderedMap.fitBounds([...segments.flatMap(({ points }) => points), ...points], {
+      padding: [18, 18], maxZoom: 17,
+    })
   } catch {
     map?.remove()
     map = undefined
