@@ -2,6 +2,7 @@ import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } fro
 import style from "./styles/routeMap.scss"
 import { FilePath, resolveRelative, slugifyFilePath } from "../util/path"
 import type { RouteSegment } from "./scripts/routeMap"
+import { reviewedWalkingLinks } from "./routeWalkingLinks"
 
 type MapStop = { page?: string; label: string; lat: number; lon: number }
 type RouteMapData = { stops?: MapStop[]; segments?: RouteSegment[]; verified?: string | boolean; source?: string }
@@ -38,7 +39,9 @@ const RouteMap: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps)
   const hasAdvisory = measured.some(({ advisory }) => advisory)
 
   const segments: MapStop[][] = []
-  if (verified !== false && !hasAdvisory && !fileData.frontmatter?.route_access_notice) {
+  const automaticNavigation = verified !== false && !hasAdvisory && !fileData.frontmatter?.route_access_notice
+  const reviewedLinks = automaticNavigation ? [] : reviewedWalkingLinks(fileData.frontmatter?.route_reviewed_walking_links)
+  if (automaticNavigation) {
     for (let start = 0; start < stops.length - 1; start += 4) {
       segments.push(stops.slice(start, start + 5))
     }
@@ -59,7 +62,11 @@ const RouteMap: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps)
           return <li>{href ? <a href={href} class="internal">{stop.label}</a> : stop.label}</li>
         })}
       </ol>
+      {reviewedLinks.length > 0 && <p class="route-map__note">מקטעי הליכה זמינים ב-Google Maps. אין ניווט רציף דרך המקטע שבבדיקה.</p>}
       <div class="route-map__actions">
+        {reviewedLinks.map(({ url, label }) => (
+          <a class="route-map__button" href={url} target="_blank" rel="noopener">{label}</a>
+        ))}
         {segments.map((segment, index) => (
           <a class="route-map__button" href={googleDirectionsUrl(segment)} target="_blank" rel="noopener">
             {segments.length === 1 ? "פתיחת המסלול ב-Google Maps" : `פתיחת חלק ${index + 1} ב-Google Maps`}

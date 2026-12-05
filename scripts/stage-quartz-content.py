@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'workflow/SCRIPTS'))
 
 from release_catalog import public_catalog
+from reviewed_route_links import prepare_route_content
 from travel_track_b.common import frontmatter, is_private, require, safe_path, walk_files
 
 
@@ -31,13 +32,16 @@ def stage_content():
         for relative, path in walk_files(ROOT, source):
             if is_private(relative):
                 continue
+            generated = None
             if path.suffix.lower() == '.md':
-                meta, _ = frontmatter(path.read_text(encoding='utf-8-sig'))
+                text = path.read_text(encoding='utf-8-sig')
+                meta, body_start = frontmatter(text)
                 if meta.get('draft') is True or is_private(relative, meta):
                     continue
                 if published is not None and meta.get('entry_id') is not None:
                     require(published.get(relative) == meta['entry_id'],
                             f'Catalog page has no reviewed release: {relative}')
+                generated = prepare_route_content(text, meta, body_start)
                 # Dates come from the original vault, not the generated Quartz copy.
                 result = subprocess.run(
                     ["git", "log", "-1", "--format=%cs", "--", relative],
@@ -48,7 +52,10 @@ def stage_content():
                     page_updates[relative] = date
             target = content / relative
             target.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(path, target)
+            if generated is None:
+                shutil.copyfile(path, target)
+            else:
+                target.write_text(generated, encoding='utf-8', newline='\n')
     metadata = ROOT / ".quartz-runtime/quartz/util/generatedPageUpdates.ts"
     metadata.parent.mkdir(parents=True, exist_ok=True)
     metadata.write_text(
