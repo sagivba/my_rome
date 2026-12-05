@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "id": "ROUTE-0021",
+  "route_revision": "research-20261203-03-access-review",
+  "base_commit": "75e02a5c39629b173e4d3e5d96fa18ace1dd16fa",
+  "stops": [
+    {
+      "entry_id": "PLACE-0007",
+      "point": {
+        "lat": 41.9007623,
+        "lon": 12.4832284,
+        "point_type": "viewpoint",
+        "source_ref": "OSM",
+        "accuracy": "OSM node 1702662851, mapped reference point. See access evidence; no survey accuracy claimed."
+      },
+      "visit_minutes": 15
+    },
+    {
+      "entry_id": "PLACE-0008",
+      "point": {
+        "lat": 41.8999682,
+        "lon": 12.4791901,
+        "point_type": "viewpoint",
+        "source_ref": "OSM",
+        "accuracy": "OSM node 2176100592, mapped reference point. See access evidence; no survey accuracy claimed."
+      },
+      "visit_minutes": 10
+    },
+    {
+      "entry_id": "PLACE-0009",
+      "point": {
+        "lat": 41.8990262,
+        "lon": 12.4771849,
+        "point_type": "viewpoint",
+        "source_ref": "OSM",
+        "accuracy": "OSM node 343870939, mapped reference point. See access evidence; no survey accuracy claimed."
+      },
+      "visit_minutes": 15
+    },
+    {
+      "entry_id": "PLACE-1113",
+      "point": {
+        "lat": 41.899469,
+        "lon": 12.4749724,
+        "point_type": "viewpoint",
+        "source_ref": "OSM",
+        "accuracy": "OSM node 1443767476, mapped reference point. See access evidence; no survey accuracy claimed."
+      },
+      "visit_minutes": 10
+    },
+    {
+      "entry_id": "PLACE-0034",
+      "point": {
+        "lat": 41.9002877,
+        "lon": 12.4725037,
+        "point_type": "viewpoint",
+        "source_ref": "OSM",
+        "accuracy": "OSM node 12804017321, mapped reference point. See access evidence; no survey accuracy claimed."
+      },
+      "visit_minutes": 10
+    },
+    {
+      "entry_id": "PLACE-0035",
+      "point": {
+        "lat": 41.8991124,
+        "lon": 12.47325,
+        "point_type": "viewpoint",
+        "source_ref": "OSM",
+        "accuracy": "OSM node 1421927302, mapped reference point. See access evidence; no survey accuracy claimed."
+      },
+      "visit_minutes": 15
+    },
+    {
+      "entry_id": "PLACE-0039",
+      "point": {
+        "lat": 41.8953833,
+        "lon": 12.472213,
+        "point_type": "viewpoint",
+        "source_ref": "OSM",
+        "accuracy": "OSM node 12402837736, mapped reference point. See access evidence; no survey accuracy claimed."
+      },
+      "visit_minutes": 15
+    },
+    {
+      "entry_id": "PLACE-1112",
+      "point": {
+        "lat": 41.8951577,
+        "lon": 12.4707785,
+        "point_type": "viewpoint",
+        "source_ref": "OSM",
+        "accuracy": "OSM node 1433956264, mapped reference point. See access evidence; no survey accuracy claimed."
+      },
+      "visit_minutes": 10
+    },
+    {
+      "entry_id": "PLACE-1012",
+      "point": {
+        "lat": 41.8932741,
+        "lon": 12.4732967,
+        "point_type": "viewpoint",
+        "source_ref": "OSM",
+        "accuracy": "OSM node 1411729086, mapped reference point. See access evidence; no survey accuracy claimed."
+      },
+      "visit_minutes": 10
+    }
+  ],
+  "legs": [
+    {
+      "from_id": "PLACE-0007",
+      "to_id": "PLACE-0008",
+      "mode": "walking",
+      "distance_m": 357,
+      "duration_s": 297,
+      "source_ref": "OSM",
+      "checked_at": "2026-12-02",
+      "geometry_ref": "leg-01.json",
+      "access": "verified",
+      "transit_alternative": null,
+      "transit_check": "not_required",
+      "baseline_walk_m": 357,
+      "detour_reason": null
+    },
+    {
+      "from_id": "PLACE-0008",
+      "to_id": "PLACE-0009",
+      "mode": "walking",
+      "distance_m": 225,
+      "duration_s": 188,
+      "source_ref": "OSM",
+      "checked_at": "2026-12-02",
+      "geometry_ref": "leg-02.json",
+      "access": "verified",
+      "transit_alternative": null,
+      "transit_check": "not_required",
+      "baseline_walk_m": 225,
+      "detour_reason": null
+    },
+    {
+      "from_id": "PLACE-0009",
+      "to_id": "PLACE-1113",
+      "mode": "walking",
+      "distance_m": 234,
+      "duration_s": 195,
+      "source_ref": "OSM",
+      "checked_at": "2026-12-02",
+      "geometry_ref": "leg-03.json",
+      "access": "verified",
+      "transit_alternative": null,
+      "transit_check": "not_required",
+      "baseline_walk_m": 234,
+      "detour_reason": null
+    },
+    {
+      "from_id": "PLACE-1113",
+      "to_id": "PLACE-0034",
+      "mode": "walking",
+      "distance_m": 302,
+      "duration_s": 252,
+      "source_ref": "OSM",
+      "checked_at": "2026-12-02",
+      "geometry_ref": "leg-04.json",
+      "access": "uncertain",
+      "transit_alternative": null,
+      "transit_check": "not_required",
+      "baseline_walk_m": 302,
+      "detour_reason": null
+    },
+    {
+      "from_id": "PLACE-0034",
+      "to_id": "PLACE-0035",
+      "mode": "walking",
+      "distance_m": 207,
+      "duration_s": 172,
+      "source_ref": "OSM",
+      "checked_at": "2026-12-02",
+      "geometry_ref": "leg-05.json",
+      "access": "verified",
+      "transit_alternative": null,
+      "transit_check": "not_required",
+      "baseline_walk_m": 207,
+      "detour_reason": null
+    },
+    {
+      "from_id": "PLACE-0035",
+      "to_id": "PLACE-0039",
+      "mode": "walking",
+      "distance_m": 544,
+      "duration_s": 454,
+      "source_ref": "OSM",
+      "checked_at": "2026-12-02",
+      "geometry_ref": "leg-06.json",
+      "access": "verified",
+      "transit_alternative": null,
+      "transit_check": "no_practical_alternative",
+      "baseline_walk_m": 544,
+      "detour_reason": null
+    },
+    {
+      "from_id": "PLACE-0039",
+      "to_id": "PLACE-1112",
+      "mode": "walking",
+      "distance_m": 161,
+      "duration_s": 134,
+      "source_ref": "OSM",
+      "checked_at": "2026-12-02",
+      "geometry_ref": "leg-07.json",
+      "access": "verified",
+      "transit_alternative": null,
+      "transit_check": "not_required",
+      "baseline_walk_m": 161,
+      "detour_reason": null
+    },
+    {
+      "from_id": "PLACE-1112",
+      "to_id": "PLACE-1012",
+      "mode": "walking",
+      "distance_m": 299,
+      "duration_s": 249,
+      "source_ref": "OSM",
+      "checked_at": "2026-12-02",
+      "geometry_ref": "leg-08.json",
+      "access": "verified",
+      "transit_alternative": null,
+      "transit_check": "not_required",
+      "baseline_walk_m": 299,
+      "detour_reason": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://www.turismoroma.it/en/itineraries/rome-72-hours",
+      "checked_at": "2026-12-02",
+      "verified_claim": "Day 1 ancient center to Spanish Square; day 2 Vatican to Navona, Jewish quarter and Trastevere. Source stops, not verified legs."
+    },
+    {
+      "id": "S02",
+      "url": "https://www.turismoroma.it/en/node/31554",
+      "checked_at": "2026-12-02",
+      "verified_claim": "Thematic fountains including Trevi, Four Rivers, Turtle, Barcaccia and Acqua Paola. Janiculum ascent requires separate terrain review."
+    },
+    {
+      "id": "CENT",
+      "url": "https://www.turismoroma.it/it/itinerari/roma-72-ore",
+      "checked_at": "2026-12-02",
+      "verified_claim": "מסלול 72 השעות מקבץ בין הפנתאון לנאבונה וממשיך דרך הכיכרות ההיסטוריות."
+    },
+    {
+      "id": "OSM",
+      "url": "https://www.openstreetmap.org/copyright",
+      "checked_at": "2026-12-02",
+      "verified_claim": "גרף נתיבי OpenStreetMap. מזהי צמתים, מזהי דרכים ותגי גישה בראיות."
+    },
+    {
+      "id": "KOS",
+      "url": "https://romaebraica.it/informazioni-per-i-turisti/",
+      "checked_at": "2026-12-02",
+      "verified_claim": "אתר הקהילה היהודית מפנה לעסקים עם תעודה מטעם הקהילה."
+    },
+    {
+      "id": "PANT",
+      "url": "https://direzionemuseiroma.cultura.gov.it/pantheon/",
+      "checked_at": "2026-12-02",
+      "verified_claim": "המפעיל מפרסם את כללי הגישה והכרטיסים לפנתאון."
+    },
+    {
+      "id": "GTFS",
+      "url": "https://romamobilita.it/sites/default/files/rome_static_gtfs.zip",
+      "checked_at": "2026-12-02",
+      "verified_claim": "בדיקת שירות מתוזמן במדגם 11:00. בפלט נרשמו חלון חיפוש, תחנות, נסיעה והמתנה."
+    },
+    {
+      "id": "TREVI-CITY",
+      "url": "https://www.marcoaurelio.comune.roma.it/web/guest/w/fontana-di-trevi-nuovo-sistema-di-accesso-per-uno-dei-simboli-di-roma",
+      "checked_at": "2026-12-03",
+      "verified_claim": "מגדיר אזור מבוקר ליד אגן המזרקה. עצירת המסלול מיועדת לתצפית מהכיכר."
+    },
+    {
+      "id": "CORSO-ARCH",
+      "url": "https://www.archeoroma.it/itinerari/roma-in-due-giorni/primo-giorno/",
+      "checked_at": "2026-12-03",
+      "verified_claim": "מסלול מקור מתאר חציית Via del Corso לפני Via delle Muratte."
+    },
+    {
+      "id": "CORSO-WALK",
+      "url": "https://www.estateromana.com/proposte/caffe-tazza-d-oro/",
+      "checked_at": "2026-12-03",
+      "verified_claim": "מקור משלים מתאר הליכה דרך Via delle Muratte ו־Via di Pietra משני צדי Via del Corso."
+    },
+    {
+      "id": "CITY-ORTHO",
+      "url": "https://commissari.gov.it/media/4ztb2e5g/st_st_b001_2_0_5196_localizzazione-l1-l2.pdf#page=28",
+      "checked_at": "2026-12-03",
+      "verified_claim": "האורתופוטו מראה חציות ומרחבי גישה ברחובות הסמוכים לכיכר ולגישות הגשר."
+    },
+    {
+      "id": "INSULA-CITY",
+      "url": "https://www.turismoroma.it/en/places/san-paolo-alla-regola-roman-insula",
+      "checked_at": "2026-12-03",
+      "verified_claim": "השרידים מתחת לפלאצו ספקי, Via di San Paolo alla Regola 16. הודעת סגירה זמנית לעבודות מ־1.8.2024 עדיין מופיעה."
+    }
+  ],
+  "walking_total_m": 2329,
+  "walking_total_s": 1941,
+  "visit_total_minutes": 110,
+  "transit_total_s": 0,
+  "route_summary": "מכיכר טרווי דרך פיאצה די פייטרה, הפנתאון ונאבונה, אל קמפו די פיורי, פרנזה וסן פאולו אלה רגולה. כל התחנות הן עצירות חוץ. תחנת סן פאולו עוסקת בארכאולוגיה שמתחת למבנה והשרידים דורשים ביקור נפרד.",
+  "complexity": "ordinary",
+  "extended_checks": [],
+  "material_blockers": [
+    "יש להשלים ראיית רציפות וחצייה מקומית במקטע 4 ב־Corso del Rinascimento ליד Piazza delle Cinque Lune."
+  ],
+  "recheck_before_visit": [
+    "פתיחה ומצב מעברים, חציות, כניסות, שירותי תחבורה ותוקף תעודת הכשרות לפי הצורך.",
+    "סוג בקרת החצייה ב־Via del Corso אינו מוכרע. יש לבדוק את הסימון והרמזור בשטח.",
+    "בדיקת עבודות זמניות, גידור ותורים באזור טרווי ובחציות."
+  ],
+  "maturity": "R2",
+  "independent_qa": "pending",
+  "human_approval": null,
+  "verification_method": "online",
+  "publication_status": "draft"
+}
