@@ -40,6 +40,16 @@ def vatican_city_guide(entry):
             and any(gap.startswith('Q4 PIAZZA-PIA:') for gap in entry.get('gaps', [])))
 
 
+def trevi_city_guide(entry):
+    """Owner-approved station-only R02 guide, not a verified R2/R3 walk."""
+    return (entry.get('id') == 'ROUTE-0022'
+            and entry.get('kind') == 'route'
+            and entry.get('path') == '80-Routes/routes/Trevi-Spanish-Steps.md'
+            and entry.get('implementation_status') == 'implemented'
+            and entry.get('maturity') == 'R1'
+            and any(gap.startswith('Q4 NAZARENO:') for gap in entry.get('gaps', [])))
+
+
 def segmented_advisory(entry):
     """Do not waive normal route gates for any other catalog item."""
     if imperial_rome_advisory(entry):
@@ -50,4 +60,6 @@ def segmented_advisory(entry):
         return 'city-guide'
     if vatican_city_guide(entry):
         return 'vatican-city-guide'
+    if trevi_city_guide(entry):
+        return 'trevi-city-guide'
     return None

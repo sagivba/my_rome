@@ -113,6 +113,30 @@ def check_vatican_city_guide(meta, body, lead):
             'Vatican guide contains additional navigation')
 
 
+def check_trevi_city_guide(meta, body, lead):
+    """Protect the station-only visitor guide and its unresolved access findings."""
+    data = meta.get('route_map')
+    require(isinstance(data, dict) and data.get('verified') is False
+            and data.get('segments') == [] and not meta.get('route_reviewed_walking_links'),
+            'ROUTE-0022: station-only map required')
+    expected = (
+        ('01-Destination/center/Trevi-Fountain', 41.9007623, 12.4832284),
+        ('01-Destination/ancient/Aqua-Virgo-Segment', 41.902655509, 12.483864534),
+        ('01-Destination/north/Via-Vittorio-Veneto', 41.904238873, 12.488453115),
+        ('01-Destination/center/Piazza-di-Spagna', 41.905864739, 12.482349550),
+        ('01-Destination/center/Spanish-Steps', 41.9059366, 12.4823232),
+        ('01-Destination/center/Spanish-Steps', 41.9063383, 12.4831018),
+    )
+    stops = data.get('stops')
+    require(isinstance(stops, list) and all(isinstance(s, dict) and s.get('label') for s in stops)
+            and tuple((s.get('page'), s.get('lat'), s.get('lon')) for s in stops) == expected,
+            'ROUTE-0022: unexpected stop order or coordinates')
+    require(all(s in lead for s in ('לא הוראת ניווט', 'נצארנו', 'סגור זמנית', 'התצפית מהרחוב אינה מובטחת'))
+            and 'access-notice' in meta.get('tags', []), 'ROUTE-0022: missing access warning')
+    require(not re.search(r'google\.[^\s/]+/maps|maps\.app\.goo\.gl|goo\.gl/maps|maps\.google\.|<iframe|<script|data-segments', body, re.I),
+            'ROUTE-0022: navigation links not approved')
+
+
 def public_catalog(root):
     """Return the effective catalog, or None on a checkout without a release manifest."""
     manifest_path = root / MANIFEST
@@ -163,6 +187,8 @@ def public_catalog(root):
                 check_city_guide(meta, body, lead)
             elif advisory == 'vatican-city-guide':
                 check_vatican_city_guide(meta, body, lead)
+            elif advisory == 'trevi-city-guide':
+                check_trevi_city_guide(meta, body, lead)
             else:
                 check_squares_advisory(meta, body, lead)
         else:
