@@ -45,3 +45,15 @@
 
 /* Legacy navigation links are retained in the body immediately below the map. */
 article a.route-map__button { margin-block: 0.25rem; text-decoration: none; }
+
+.route-map__legend li { margin-block: 0.45rem; }
+.route-map__location {
+  display: inline-block;
+  margin-inline-start: 0.65rem;
+  padding: 0.3rem 0.55rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 0.35rem;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+.route-map__location:focus-visible { outline: 2px solid var(--secondary); outline-offset: 2px; }

@@ -38,3 +38,20 @@ export function reviewedWalkingLinks(value: unknown): WalkingLink[] {
     return [{ label: link.label, url: link.url }]
   })
 }
+
+
+// A location is a coordinate search only, not a walking directions request.
+export function googleStopLocationUrl(lat: unknown, lon: unknown): string | undefined {
+  if (typeof lat !== "number" || typeof lon !== "number" ||
+      !Number.isFinite(lat) || !Number.isFinite(lon) ||
+      Math.abs(lat) > 90 || Math.abs(lon) > 180) return undefined
+  const params = new URLSearchParams({ api: "1", query: `${lat},${lon}` })
+  return `https://www.google.com/maps/search/?${params}`
+}
+
+// Missing, false or malformed verification never enables automatic walking.
+export function canUseAutomaticWalking(verified: unknown, hasAdvisory: boolean, hasNotice: boolean): boolean {
+  const verifiedDate = typeof verified === "string" && /^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(verified)
+    && !Number.isNaN(Date.parse(verified)) && new Date(verified).toISOString().slice(0, 10) === verified
+  return (verified === true || verifiedDate) && !hasAdvisory && !hasNotice
+}
