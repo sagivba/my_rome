@@ -98,6 +98,35 @@ class ReleaseCatalogTests(unittest.TestCase):
             with self.assertRaisesRegex(Invalid, 'not a supported'):
                 public_catalog(root)
 
+    def test_squares_exception_rejects_navigation_over_open_gap(self):
+        with self.fixture() as (root, catalog, manifest, _):
+            path = '80-Routes/routes/Central-Rome-Squares.md'
+            entry = dict(id='ROUTE-0021', kind='route', path=path, implementation_status='implemented',
+                         publication_status='draft', maturity='R2', gaps=['Corso del Rinascimento unverified'])
+            catalog.write_text(json.dumps({'entries': [entry]}))
+            note = root / path
+            note.parent.mkdir(parents=True)
+            text = (ROOT / path).read_text(encoding='utf-8')
+
+            def save(value):
+                note.write_text(value, encoding='utf-8')
+                manifest.write_text(json.dumps({'schema_version': 1, 'entries': [
+                    {'id': entry['id'], 'sha256': sha256(value.encode()).hexdigest()},
+                ]}))
+
+            save(text)
+            out = public_catalog(root)['entries'][0]
+            self.assertEqual(out['publication_status'], 'published')
+            self.assertEqual(out['maturity'], 'R2')
+            self.assertEqual(out['gaps'], entry['gaps'])
+            save(text.replace('origin=41.9002877%2C12.4725037',
+                              'origin=41.899469%2C12.4749724'))
+            with self.assertRaisesRegex(Invalid, 'unexpected navigation'):
+                public_catalog(root)
+            save(text.replace('טרם אומת', 'פתוח'))
+            with self.assertRaisesRegex(Invalid, 'missing warning'):
+                public_catalog(root)
+
     def test_missing_manifest_rejects_public_stub(self):
         with self.fixture() as (root, _, manifest, _):
             manifest.unlink()

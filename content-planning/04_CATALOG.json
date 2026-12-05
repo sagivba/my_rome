@@ -356,7 +356,8 @@
         "ROUTE-0005",
         "ROUTE-0006",
         "ROUTE-0007",
-        "ROUTE-0009"
+        "ROUTE-0009",
+        "ROUTE-0021"
       ]
     }
   ],
@@ -2412,6 +2413,18 @@
       "url": "https://www.openstreetmap.org/copyright",
       "checked_at": "2026-12-04",
       "verified_claim": "Map measurement of the six-stop exterior route, 1181.6 m."
+    },
+    {
+      "id": "SRC-CENTRAL-ROME-OSM",
+      "url": "https://www.openstreetmap.org/copyright",
+      "checked_at": "2026-12-03",
+      "verified_claim": "OpenStreetMap pedestrian extract OSM-25537d933b73412d7a95"
+    },
+    {
+      "id": "SRC-CENTRAL-ROME-TURISMO",
+      "url": "https://turismoroma.it/en/itineraries/rome-72-hours",
+      "checked_at": "2026-12-03",
+      "verified_claim": "Turismo Roma: Rome in 72 hours"
     }
   ],
   "entries": [
@@ -9981,6 +9994,37 @@
         "Q4 ACCESS-01: approximately 30 m of the measured alignment near Trajan’s Column overlaps a mapped fenced Metro C work area. Q5 has not verified an open pedestrian passage."
       ],
       "last_verified": "2026-12-04",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "ROUTE-0021",
+      "kind": "route",
+      "name_he": "כיכרות מרכז רומא",
+      "name": "Central Rome Squares",
+      "name_local": "Piazze del centro di Roma",
+      "aliases": [
+        "מטרווי לסן פאולו אלה רגולה"
+      ],
+      "area": "Centro storico",
+      "path": "80-Routes/routes/Central-Rome-Squares.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "SRC-CENTRAL-ROME-OSM",
+        "SRC-CENTRAL-ROME-TURISMO"
+      ],
+      "scope_id": "routes",
+      "research_status": "partial",
+      "implementation_status": "implemented",
+      "maturity": "R2",
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "יש להשלים ראיית רציפות וחצייה מקומית במקטע 4 ב־Corso del Rinascimento ליד Piazza delle Cinque Lune."
+      ],
+      "last_verified": "2026-12-03",
       "species_group": null,
       "exceptional_species": false,
       "exception_reason": null

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "stage": "Q1",
+  "scope_ids": [
+    "ROUTE-0021"
+  ],
+  "results": [
+    {
+      "entry_id": "ROUTE-0021",
+      "status": "pass",
+      "evidence": "ROUTE-0021 is unused in main and the 20-route research inventory. Retains the nine Q1-approved and published places, order and original viewpoints; ROUTE-0009 remains Imperial Rome.",
+      "depends_on": [
+        "PLACE-0007",
+        "PLACE-0008",
+        "PLACE-0009",
+        "PLACE-1113",
+        "PLACE-0034",
+        "PLACE-0035",
+        "PLACE-0039",
+        "PLACE-1112",
+        "PLACE-1012"
+      ]
+    }
+  ],
+  "prerequisite_approvals": {
+    "PLACE-0007": "Existing Q1 approved ID, tracked public release and matching published page fingerprint.",
+    "PLACE-0008": "Existing Q1 approved ID, tracked public release and matching published page fingerprint.",
+    "PLACE-0009": "Existing Q1 approved ID, tracked public release and matching published page fingerprint.",
+    "PLACE-1113": "Existing Q1 approved ID, tracked public release and matching published page fingerprint.",
+    "PLACE-0034": "Existing Q1 approved ID, tracked public release and matching published page fingerprint.",
+    "PLACE-0035": "Existing Q1 approved ID, tracked public release and matching published page fingerprint.",
+    "PLACE-0039": "Existing Q1 approved ID, tracked public release and matching published page fingerprint.",
+    "PLACE-1112": "Existing Q1 approved ID, tracked public release and matching published page fingerprint.",
+    "PLACE-1012": "Existing Q1 approved ID, tracked public release and matching published page fingerprint."
+  },
+  "systemic_findings": [],
+  "input_sha256": "36fb8a13e6447778cb717e1c1c879351bb84f13b3aa309691751fa3cbbfcd7ed"
+}

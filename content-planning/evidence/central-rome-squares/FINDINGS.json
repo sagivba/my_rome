@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "findings": [
+    {
+      "entry_id": "ROUTE-0021",
+      "base_commit": "e77a87158148577d369dab5dd2ec0e9403361775",
+      "finding_id": "CORSO-01",
+      "gate": "Q4",
+      "severity": "minor",
+      "evidence": "ACCESS_REVIEW.md, OSM 9613292433 and vDg6avXj-c8, frames 20:10/20:20/20:30",
+      "expected": "Visually corroborate the marked crossing between Via delle Muratte and Via di Pietra without claiming signal operation.",
+      "observed": "Visible zebra on measured alignment and far sidewalk; red light visible but its pedestrian function is not established.",
+      "status": "verified",
+      "resolution": "Marked crossing verified visually; pedestrian instructions make no claim about signal operation.",
+      "verified_at": "2026-12-05T06:27:46+00:00"
+    },
+    {
+      "entry_id": "ROUTE-0021",
+      "base_commit": "e77a87158148577d369dab5dd2ec0e9403361775",
+      "finding_id": "CORSO-02",
+      "gate": "Q4",
+      "severity": "major",
+      "evidence": "ACCESS_REVIEW.md, OSM 5730658137, X6uh61p8JE4 21:40–22:30 and RyFt1O5FOuY 49:00–49:40",
+      "expected": "Dated visual evidence of the exact main-road crossing and continuous sidewalks near 41.9000773, 12.4738390.",
+      "observed": "Videos show a shared pedestrian corridor and opposite-side passage. OSM node 5730658137 is the side-street crosswalk (way 1360152144), not the main-road crossing. The measured polyline follows the side street toward the junction and turns north along Corso; exact pedestrian continuity at that alignment is not visually established.",
+      "status": "open",
+      "resolution": "Q5 recheck inconclusive. The measured segment remains dashed and excluded from route navigation. Keep draft until the crossing is visually verified.",
+      "verified_at": null
+    }
+  ]
+}

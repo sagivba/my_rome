@@ -5,13 +5,32 @@ import json
 from pathlib import Path
 import re
 from tempfile import TemporaryDirectory
+from urllib.parse import parse_qs, urlsplit
 
 from travel_track_b.common import frontmatter, is_private, require, safe_path
 
-from travel_track_b.release_exceptions import imperial_rome_advisory
+from travel_track_b.release_exceptions import segmented_advisory
 
 CATALOG = 'content-planning/04_CATALOG.json'
 MANIFEST = 'content-planning/08_PUBLIC_RELEASES.json'
+
+
+def check_squares_advisory(meta, body, lead):
+    """Publish only the two routes that never link stations 4 and 5 together."""
+    require('טרם אומת' in lead and 'בתחנה 4' in lead and 'לתחנה 5' in lead,
+            'ROUTE-0021: missing warning or separate start and end')
+    urls = re.findall(r'https://www\.google\.com/maps/dir/\?[^)\s]+', body)
+    links = [parse_qs(urlsplit(url).query) for url in urls]
+    segments = [
+        ('41.9007623,12.4832284', '41.899469,12.4749724',
+         '41.8999682,12.4791901|41.8990262,12.4771849'),
+        ('41.9002877,12.4725037', '41.8932741,12.4732967',
+         '41.8991124,12.47325|41.8953833,12.472213|41.8951577,12.4707785'),
+    ]
+    expected = [{'api': ['1'], 'travelmode': ['walking'], 'origin': [start],
+                 'destination': [end], 'waypoints': [stops]} for start, end, stops in segments]
+    require(links == expected and 'stroke-dasharray=' in body and 'access-notice' in meta.get('tags', []),
+            'ROUTE-0021: unexpected navigation, map marking or access tag')
 
 
 def public_catalog(root):
@@ -36,7 +55,7 @@ def public_catalog(root):
         require(eid in known and eid not in seen, f'unknown or duplicate public release ID: {eid}')
         seen.add(eid)
         entry = known[eid]
-        advisory = imperial_rome_advisory(entry)
+        advisory = segmented_advisory(entry)
         baseline = (entry['kind'] in ('place', 'topic', 'person', 'species')
                     and entry['implementation_status'] == 'stub')
         require((baseline or advisory) and entry['publication_status'] == 'draft',
@@ -54,10 +73,14 @@ def public_catalog(root):
                 f'{eid}: invalid public page metadata or body')
         if advisory:
             lead, marker, _ = body.partition('## תוואי וניווט')
-            require(meta.get('route_access_notice') == 'metro-c' and marker
-                    and lead.lstrip().startswith('> **הערה למטיילים')
-                    and 'המעקף טרם אומת' in lead and 'התחילו בתחנה 3' in lead,
+            require(meta.get('route_access_notice') == advisory and marker
+                    and lead.lstrip().startswith('> **הערה למטיילים'),
                     f'{eid}: missing access notice before map and navigation')
+            if advisory == 'metro-c':
+                require('המעקף טרם אומת' in lead and 'התחילו בתחנה 3' in lead,
+                        f'{eid}: missing access notice before map and navigation')
+            else:
+                check_squares_advisory(meta, body, lead)
         else:
             entry['gaps'] = []
         entry.update(publication_status='published', implementation_status='implemented',

@@ -8,3 +8,22 @@ def imperial_rome_advisory(entry):
             and entry.get('implementation_status') == 'implemented'
             and entry.get('maturity') == 'R2'
             and any(gap.startswith('Q4 ACCESS-01:') for gap in entry.get('gaps', [])))
+
+
+def central_rome_squares_advisory(entry):
+    """Owner-approved publication of the two separate portions only."""
+    return (entry.get('id') == 'ROUTE-0021'
+            and entry.get('kind') == 'route'
+            and entry.get('path') == '80-Routes/routes/Central-Rome-Squares.md'
+            and entry.get('implementation_status') == 'implemented'
+            and entry.get('maturity') == 'R2'
+            and any('Corso del Rinascimento' in gap for gap in entry.get('gaps', [])))
+
+
+def segmented_advisory(entry):
+    """Do not waive normal route gates for any other catalog item."""
+    if imperial_rome_advisory(entry):
+        return 'metro-c'
+    if central_rome_squares_advisory(entry):
+        return 'corso-rinascimento'
+    return None
