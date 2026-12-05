@@ -916,6 +916,26 @@
       "url": "https://www.openstreetmap.org/copyright",
       "checked_at": "2026-12-05",
       "verified_claim": "ייחוס מקור גרף ההליכה; לא אימות שטח"
+    },
+    {
+      "id": "R0014-METRO-OCT",
+      "url": "https://www.romametropolitane.it/articolo.asp?CodArt=246&CodMenu=245",
+      "checked_at": "2026-12-05",
+      "verified_claim": "October 2026 progress report identifies the active Piazza Pia/Castel Sant'Angelo worksite; it does not certify the entire adjacent footway."
     }
-  ]
+  ],
+  "presentation_review": {
+    "date": "2026-12-05",
+    "previous_gap_endpoints": [
+      [
+        41.9023946,
+        12.464253
+      ],
+      [
+        41.9025126,
+        12.4664098
+      ]
+    ],
+    "decision": "Owner accepted Vienna-style guide after follow-up review. Restore archived measured points as advisory dashed trace only; neither confirmed public continuity nor new routing measurement. Existing two navigation links unchanged. City notice restricts garden entry; October works update is not a footway certification."
+  }
 }

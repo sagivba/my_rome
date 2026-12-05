@@ -32,17 +32,19 @@ class VaticanGuideTest(unittest.TestCase):
         self.assertEqual(segmented_advisory(rows['ROUTE-0010']), 'city-guide')
 
     def test_reject_map_mutations(self):
-        for change in ('verified', 'gap', 'order', 'advisory'):
+        for change in ('verified', 'gap', 'order', 'advisory', 'geometry'):
             meta = copy.deepcopy(self.meta)
             m = meta['route_map']
             if change == 'verified':
                 m['verified'] = True
             elif change == 'gap':
-                m['segments'][2]['points'].append(m['segments'][3]['points'][0])
+                m['segments'][2]['points'].pop()
             elif change == 'order':
                 m['stops'].reverse()
-            else:
+            elif change == 'advisory':
                 m['segments'][2]['advisory'] = False
+            else:
+                m['segments'][2]['points'][1][0] += 0.001
             with self.subTest(change=change), self.assertRaises(ValueError):
                 check_vatican_city_guide(meta, self.body, self.lead)
 

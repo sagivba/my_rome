@@ -94,14 +94,14 @@ def check_city_guide(meta, body, lead):
 
 
 def check_vatican_city_guide(meta, body, lead):
-    """ROUTE-0014 only: protect the reviewed discontinuous map and link allowlist."""
+    """ROUTE-0014 only: protect the reviewed advisory map and link allowlist."""
     map_data = meta.get('route_map')
     require(isinstance(map_data, dict) and map_data.get('verified') is False,
             'Vatican guide must not be verified navigation')
     digest = sha256(json.dumps(map_data, sort_keys=True, ensure_ascii=False,
                                separators=(',', ':')).encode()).hexdigest()
-    require(digest == 'c13f799396db71bf9206e1c3743eb7eb019120897fcb71260031eb1b6c54a904', 'Vatican guide map changed; review gap and geometry')
-    require(all(s in lead for s in ('קו הליכה להמחשה', 'הרווח', 'Piazza Pia'))
+    require(digest == '9a5c300d72eac3e55bceb1e3afa26e8142dc84c5e1d46c86469e2ffeaa3b68c2', 'Vatican guide map changed; review advisory geometry')
+    require(all(s in lead for s in ('קו הליכה להמחשה', 'הקו המקווקו', 'Piazza Pia', 'Viale Ceccarelli', 'לא הוראת ניווט'))
             and 'access-notice' in meta.get('tags', []), 'Vatican guide warning missing')
     require('אומדן לתכנון' in body, 'Vatican guide planning estimate missing')
     urls = re.findall(r'https://www\.google\.com/maps/dir/\?[^)\s]+', body)

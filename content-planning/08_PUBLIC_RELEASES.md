@@ -20,4 +20,4 @@
 
 ### ROUTE-0014 — Vatican city guide
 
-Scope: the four-stop visitor guide only, with a discontinuous illustrative map and two bounded walking links. The Piazza Pia connection is excluded from navigation; Viale Ceccarelli garden access and Passetto are not pedestrian shortcuts. The R2 research and Q4/Q5 gaps remain open. This separately named exception neither changes the existing Trastevere guard nor approves continuous navigation. See `evidence/route-0014/REVIEW.md`.
+Scope: the four-stop visitor guide only, with an illustrative map, dashed Piazza Pia advisory trace and two bounded walking links. The Piazza Pia connection is excluded from navigation; Viale Ceccarelli garden access and Passetto are not pedestrian shortcuts. The R2 research and Q4/Q5 gaps remain open. This separately named exception neither changes the existing Trastevere guard nor approves continuous navigation. See `evidence/route-0014/REVIEW.md`.
