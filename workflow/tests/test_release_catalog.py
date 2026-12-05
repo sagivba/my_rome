@@ -9,7 +9,8 @@ import unittest
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'workflow/SCRIPTS'))
 sys.path.insert(0, str(ROOT / 'scripts'))
-from release_catalog import CATALOG, MANIFEST, effective_catalog_path, public_catalog, check_city_guide, CITY_GUIDE_STOPS
+from release_catalog import (CATALOG, MANIFEST, effective_catalog_path, public_catalog,
+                             check_city_guide, CITY_GUIDE_STOPS, CITY_GUIDE_WALKING_URLS)
 from travel_track_b.common import Invalid
 
 
@@ -55,20 +56,27 @@ class ReleaseCatalogTests(unittest.TestCase):
                               'stops': [{'page': p, 'label': p, 'lat': 41.9, 'lon': 12.47}
                                         for p in CITY_GUIDE_STOPS]},
                 'tags': ['access-notice']}
-        check_city_guide(meta, lead, lead)
-        with self.assertRaisesRegex(Invalid, 'continuous directions'):
-            check_city_guide(meta, lead + ' [directions](https://www.google.com/maps/dir/?api=1)', lead)
+        body = lead + '\n' + '\n'.join(f'[walking]({url})' for url in CITY_GUIDE_WALKING_URLS)
+        check_city_guide(meta, body, lead)
+        for invalid_body in (
+            body + ' [directions](https://www.google.com/maps/dir/?api=1)',
+            body + ' [short](https://maps.app.goo.gl/example)',
+            body.replace('41.889965%2C12.46904', '41.8951577%2C12.4707785', 1),
+            body.replace('travelmode=walking', 'travelmode=driving', 1),
+        ):
+            with self.subTest(body=invalid_body), self.assertRaisesRegex(Invalid, 'continuous directions'):
+                check_city_guide(meta, invalid_body, lead)
         meta['route_map']['segments'] = [{'points': [[41.9, 12.47], [41.91, 12.48]]}]
         with self.assertRaisesRegex(Invalid, 'distinguish uncertain legs'):
-            check_city_guide(meta, lead, lead)
+            check_city_guide(meta, body, lead)
         meta['route_map']['segments'] = trace
         trace[1]['points'][-1] = [41.891909, 12.470255]
         with self.assertRaisesRegex(Invalid, 'gap at the west crossing'):
-            check_city_guide(meta, lead, lead)
+            check_city_guide(meta, body, lead)
         trace[1]['points'][-1] = [41.891847, 12.470332]
         meta['route_map']['stops'].reverse()
         with self.assertRaisesRegex(Invalid, 'stop order'):
-            check_city_guide(meta, lead, lead)
+            check_city_guide(meta, body, lead)
 
     def test_reviewed_species_is_published(self):
         with self.fixture() as (root, catalog, manifest, _):
