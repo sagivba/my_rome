@@ -5,7 +5,7 @@ import { siteHref } from "../util/siteIdentity"
 
 export const knowledgePath = "00-Index/Knowledge"
 
-type CatalogNote = { slug: FullSlug; title: string }
+type CatalogNote = { slug: FullSlug; title: string; accessNotice: boolean }
 type CatalogProps = { current: FullSlug; allFiles: QuartzPluginData[] }
 
 const knowledgeFolders = new Set(["01-Destination", "02-Day-Trips", "60-Nature", "70-People"])
@@ -24,7 +24,7 @@ function publicCatalog(allFiles: QuartzPluginData[]) {
     if (!relativePath?.toLowerCase().endsWith(".md") || !slug || !frontmatter ||
         frontmatter.draft === true || frontmatter.type === "index" || seen.has(slug)) continue
     const folder = relativePath.split(/[/\\]/)[0]
-    const note = { slug, title: frontmatter.title || slug }
+    const note = { slug, title: frontmatter.title || slug, accessNotice: frontmatter.tags?.includes("access-notice") ?? false }
     seen.add(slug)
 
     if (folder === "80-Routes" && frontmatter.type === "route") routes.push(note)
@@ -84,8 +84,17 @@ export function KnowledgeCatalog({ current, allFiles }: CatalogProps) {
             <p>עדיין אין ערכים שפורסמו בקטגוריה זו.</p>
           ) : (
             <ul>
-              {notes.sort((left, right) => left.title.localeCompare(right.title, "he")).map(({ slug, title }) => (
-                <li key={slug}><a class="internal" href={resolveRelative(current, slug)}>{title}</a></li>
+              {notes.sort((left, right) => left.title.localeCompare(right.title, "he")).map(({ slug, title, accessNotice }) => (
+                <li key={slug}>
+                  <a class="internal" href={resolveRelative(current, slug)}>{title}</a>
+                  {id === "routes" && accessNotice && (
+                    <>{" "}<svg role="img" aria-label="אזהרת מעבר" width="18" height="18"
+                      viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2"
+                      stroke-linecap="round" style={{ verticalAlign: "text-bottom" }}>
+                      <circle cx="12" cy="12" r="10" /><path d="M12 8v4m0 4h.01" />
+                    </svg></>
+                  )}
+                </li>
               ))}
             </ul>
           )}

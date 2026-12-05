@@ -1,8 +1,8 @@
 ---
 title: מסלולי הליכה ברומא
-draft: true
+draft: false
 type: index
 tags: [index, route]
 ---
 
-1. **[[80-Routes/routes/Imperial-Rome|רומא הקיסרית]]** · מכיכר ונציה דרך הפורומים והקולוסיאום עד שער קונסטנטינוס. כ־1.2 ק״מ, 15–16 דקות הליכה נטו.
+1. **[[80-Routes/routes/Imperial-Rome|רומא הקיסרית]]** <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="color:#dc2626;vertical-align:text-bottom" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v4m0 4h.01"></path></svg> **אזהרת מעבר:** קישורי הניווט מתחילים בתחנה 3, פורום אוגוסטוס. ראו את ההערה בראש המסלול.
