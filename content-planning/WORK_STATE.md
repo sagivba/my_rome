@@ -24,3 +24,7 @@ User deferred 21 candidates to next cycle. No new entries, Git writes, branding 
 PASS: original schema copies (Draft202012Validator with formats), 207 unique IDs/paths, source references, scope reconciliation, finding references. Original CLI still not executed. No independent Q1. Gate NOT PASSED.
 
 Next: resolve Q1-0025, 0026, 0027 and 0031; independent review. Do not redo resolved repairs without changed evidence.
+
+## 2026-12-05 — 05D: פולקלור ושימושים מסורתיים
+
+הושוותה חבילת המחקר ל־19 מזהי המינים הקיימים. הוכנו 17 תוספות או התאמות לערכים קיימים, ובהן הקשר אקולוגי מודרני לתוכי הנזירי. שני הירגזים תועדו כתוצאה ללא ממצא מבוסס. המקורות, ההסתייגויות וגרסת הבסיס מתועדים ב[חבילת המחקר](research/05D_rome_folklore_01.md) וב[מניפסט](research/05D_rome_folklore_01.manifest.json). בדיקת פרסום עצמאית Q4 נשארת פתוחה לבודק של ה־PR.

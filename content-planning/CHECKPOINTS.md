@@ -80,3 +80,11 @@ Original CLI checks and report passed in the Rome checkout. Reused the existing 
 ## 05A — draft generation and Build verification — 2026-12-02
 
 The CLI dry run identified 200 new paths with zero conflicts. Applied the [stub manifest](05A_STUBS_MANIFEST.json) and generated the [draft index](../00-Index/Q1-Approved.md). Rerunning both commands produced zero changes. Original validators and all 105 Python tests passed. Clean Quartz 5.4.2 build with Node.js 24.23.0 passed. All 200 stubs and the draft index were absent from rendered HTML and Quartz search. Continue independent 05B and 05C work from their existing checkpoints and use the approved inventory at handoff.
+
+## 2026-12-05 — 05D: פולקלור ושימושים מסורתיים
+
+הושוותה חבילת המחקר ל־19 מזהי המינים הקיימים. הוכנו 17 תוספות או התאמות לערכים קיימים, ובהן הקשר אקולוגי מודרני לתוכי הנזירי. שני הירגזים תועדו כתוצאה ללא ממצא מבוסס. המקורות, ההסתייגויות וגרסת הבסיס מתועדים ב[חבילת המחקר](research/05D_rome_folklore_01.md) וב[מניפסט](research/05D_rome_folklore_01.manifest.json). בדיקת פרסום עצמאית Q4 נשארת פתוחה לבודק של ה־PR.
+
+- Q2: אישור חלקי של 17 מתוך 19 יחידות. רישומי ההמשך של שני הירגזים נשמרו באמצעות `preserve-drafts`.
+- Q3: אימות ה־Vault, הקישורים והרישיונות עבר. 121 בדיקות Python עברו ובניית Quartz 5.4.2 עברה. נבדקו 19 דפי מינים בפלט, לרבות הכותרות, סימון התרגום מלטינית והחרגת מסמכי המחקר מהאתר.
+- Q4/Q5: נדרשת ביקורת עריכה עצמאית על ההטמעה ועל ההבחנה בין מין לקבוצה. ממצאים שיירשמו יטופלו ויאומתו לפני פרסום.

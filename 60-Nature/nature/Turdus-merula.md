@@ -31,8 +31,16 @@ species_group: birds
 
 שחרור זכר בתצלום מסקוטלנד. צילום מאת caroline legg, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). ללא שינוי. [מקור התצלום](https://commons.wikimedia.org/wiki/File:Blackbird_-_Turdus_merula_-_Male.jpg)
 
+## פולקלור ושימושים מסורתיים
+
+### שלושת ימי השחרורה
+
+באיטליה מכונים שלושת הימים האחרונים של ינואר *i giorni della merla*, בתרגום מילולי ימי השחרורה. לפי האגדה, השחרורה הייתה לבנה. היא יצאה ממחבואה כשחשבה שינואר הסתיים, אך החודש שאל ימים מפברואר והחזיר את הקור. היא הסתתרה בארובה ויצאה ממנה שחורה מפיח. בגרסה אחרת גם גוזליה השחירו איתה. האגדה נקשרה לקור של סוף ינואר, והיא מתועדת גם בפארק קסטלי רומאני שבלאציו.
+
 ## מקורות
 
 - [Battisti ועמיתיו – סקר עופות מקננים בווילה דוריה פמפילי](https://www.researchgate.net/publication/406878594_Breeding_birds_in_the_largest_historical_urban_park_of_Rome_Villa_Doria_Pamphilj_community_structure_and_spatial_patterns_of_species_richness_and_occurrence)
 - [LIPU – השחרור באיטליה](https://www.lipu.it/uccelli/conoscerli-proteggerli/merlo)
 - [RSPB – זיהוי והתנהגות השחרור](https://www.rspb.org.uk/birds-and-wildlife/blackbird)
+- [רשות הפארקים של לאציו, השחרור בין טבע לאגדה](https://www.parchilazio.it/castelliromani-schede-750-il_merlo_tra_natura_e_leggenda)
+- [עיריית גומביטו, אגדת השחרורה](https://comune.gombito.cr.it/documenti/3022884/merla)

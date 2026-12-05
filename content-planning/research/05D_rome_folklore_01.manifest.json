@@ -1,0 +1,367 @@
+{
+  "schema_version": 1,
+  "batch_id": "05D_rome_folklore_01",
+  "research_type": "nature",
+  "base_commit": "7e5f3294e3caec77b1ed655fc4ed68c8bdafb060",
+  "scope_ids": [
+    "nature"
+  ],
+  "scope_entry_ids": [
+    "NATURE-0011",
+    "NATURE-0010",
+    "NATURE-0006",
+    "NATURE-0007",
+    "NATURE-0008",
+    "NATURE-0009",
+    "NATURE-0004",
+    "NATURE-0046",
+    "NATURE-0003",
+    "NATURE-0016",
+    "NATURE-0021",
+    "NATURE-0044",
+    "NATURE-0005",
+    "NATURE-0017",
+    "NATURE-0001",
+    "NATURE-0047",
+    "NATURE-0002",
+    "NATURE-0043",
+    "NATURE-0045"
+  ],
+  "results": [
+    {
+      "entry_id": "NATURE-0011",
+      "coverage": "complete",
+      "has_block": true,
+      "source_refs": [
+        "FOLK-OVID10"
+      ],
+      "gaps": [],
+      "review_status": "approved",
+      "base_file_sha256": "67e68c04cc976b5e8f87ee4f8c49849468f54d57b811d96755acffecad994281"
+    },
+    {
+      "entry_id": "NATURE-0010",
+      "coverage": "complete",
+      "has_block": true,
+      "source_refs": [
+        "FOLK-VATICAN-PINE"
+      ],
+      "gaps": [],
+      "review_status": "approved",
+      "base_file_sha256": "da6cba09336ffde403f1625d1a0d208ca85d336827748c351c28b1924d06bfd9"
+    },
+    {
+      "entry_id": "NATURE-0006",
+      "coverage": "complete",
+      "has_block": true,
+      "source_refs": [
+        "FOLK-PLINY16-CROWN"
+      ],
+      "gaps": [],
+      "review_status": "approved",
+      "base_file_sha256": "4fe5ba88154cd454b5733107594897be4c281cd2d205b12b78222d35b729afea"
+    },
+    {
+      "entry_id": "NATURE-0007",
+      "coverage": "complete",
+      "has_block": true,
+      "source_refs": [
+        "FOLK-KEW-CORK",
+        "FOLK-PLINY16-CORK"
+      ],
+      "gaps": [],
+      "review_status": "approved",
+      "base_file_sha256": "478cd281f115d540f1310cb9dc1c787089425afa382bfa4b29ba67603523ae95"
+    },
+    {
+      "entry_id": "NATURE-0008",
+      "coverage": "complete",
+      "has_block": true,
+      "source_refs": [
+        "FOLK-UNESCO-MASTIC"
+      ],
+      "gaps": [],
+      "review_status": "approved",
+      "base_file_sha256": "925321ed7cb9b7d7e59865752f1090d8e919ea874cbad4c9ad9b058a8e3b3abf"
+    },
+    {
+      "entry_id": "NATURE-0009",
+      "coverage": "complete",
+      "has_block": true,
+      "source_refs": [
+        "FOLK-DRYADES-TEREBINTH"
+      ],
+      "gaps": [
+        "לא נמצאה מסורת רומית חדשה הנוגעת דווקא למין."
+      ],
+      "review_status": "approved",
+      "base_file_sha256": "2cc5ebf1a20bf28a92a579317b6f6303463f3f83fe33025a174e90417418fff4"
+    },
+    {
+      "entry_id": "NATURE-0004",
+      "coverage": "complete",
+      "has_block": true,
+      "source_refs": [
+        "FOLK-OVID14-ARDEA"
+      ],
+      "gaps": [],
+      "review_status": "approved",
+      "base_file_sha256": "eda6e19cf7d7c25dcff874483940608863e66e953377dcf82ceea1c875bac11f"
+    },
+    {
+      "entry_id": "NATURE-0046",
+      "coverage": "complete",
+      "has_block": true,
+      "source_refs": [
+        "FOLK-OVID14-PICUS"
+      ],
+      "gaps": [],
+      "review_status": "approved",
+      "base_file_sha256": "e45146fd293b4e4270deac015d7e55155212281980fc16e10edddfdfda889e61"
+    },
+    {
+      "entry_id": "NATURE-0003",
+      "coverage": "complete",
+      "has_block": true,
+      "source_refs": [
+        "FOLK-PHAEDRUS"
+      ],
+      "gaps": [],
+      "review_status": "approved",
+      "base_file_sha256": "6c3b55b95235d07d2c1ad938dd75681b42db7d62e2717ea18c48087d2f9362d1"
+    },
+    {
+      "entry_id": "NATURE-0016",
+      "coverage": "complete",
+      "has_block": true,
+      "source_refs": [
+        "FOLK-PLINY10-CROW"
+      ],
+      "gaps": [],
+      "review_status": "approved",
+      "base_file_sha256": "e444b680d6d9ba3c0de243af367ab3f3890234a43525e2715028fa4c9cf2ff0d"
+    },
+    {
+      "entry_id": "NATURE-0021",
+      "coverage": "complete",
+      "has_block": true,
+      "source_refs": [
+        "FOLK-VIRGIL",
+        "FOLK-ZANAZZO"
+      ],
+      "gaps": [],
+      "review_status": "approved",
+      "base_file_sha256": "5bf8399b3d13d6536771d53d26ec5ad030bda373980d271bfbed85f27df52af5"
+    },
+    {
+      "entry_id": "NATURE-0044",
+      "coverage": "complete",
+      "has_block": true,
+      "source_refs": [
+        "FOLK-VIRGIL"
+      ],
+      "gaps": [
+        "לא נמצאה מסורת מקומית נפרדת על יונת עצים."
+      ],
+      "review_status": "approved",
+      "base_file_sha256": "dd72a63383bd94d45dc9672aa361ecbf43147be875665fbe4feb10f719ee744a"
+    },
+    {
+      "entry_id": "NATURE-0005",
+      "coverage": "complete",
+      "has_block": true,
+      "source_refs": [
+        "FOLK-PLINY10-KITE"
+      ],
+      "gaps": [],
+      "review_status": "approved",
+      "base_file_sha256": "91b1537cb395d1bdd328f36be8deeb7981c2e99cec1c482e70517262c5688a9e"
+    },
+    {
+      "entry_id": "NATURE-0017",
+      "coverage": "complete",
+      "has_block": true,
+      "source_refs": [
+        "FOLK-LAZIO-MERLA",
+        "FOLK-GOMBITO-MERLA"
+      ],
+      "gaps": [],
+      "review_status": "approved",
+      "base_file_sha256": "75e13997dce975789408388fc1300085e1b306e41d5663c2facb2136729ffeb9"
+    },
+    {
+      "entry_id": "NATURE-0001",
+      "coverage": "complete",
+      "has_block": true,
+      "source_refs": [
+        "FOLK-PLINY10-PARROT"
+      ],
+      "gaps": [],
+      "review_status": "approved",
+      "base_file_sha256": "d6ef3bf027c6ff6d0c946985bc9a586e08b5f1da7e311cfb1288ac9b2682e3bf"
+    },
+    {
+      "entry_id": "NATURE-0047",
+      "coverage": "complete",
+      "has_block": true,
+      "source_refs": [
+        "FOLK-COLUMELLA"
+      ],
+      "gaps": [],
+      "review_status": "approved",
+      "base_file_sha256": "05778d0f642b09e73959b416c4f797f5b6cc7bbe99cd335bee7d1c22570f19f6"
+    },
+    {
+      "entry_id": "NATURE-0002",
+      "coverage": "complete",
+      "has_block": true,
+      "source_refs": [
+        "FOLK-MONK-PARKS"
+      ],
+      "gaps": [
+        "המחקר תיעד קינון מודרני. לא הוספה מסורת קדומה."
+      ],
+      "review_status": "approved",
+      "base_file_sha256": "673fb247e1722880c061e806b97f4cfa7aa812fa6a22a15a65782e53bfc247cc"
+    },
+    {
+      "entry_id": "NATURE-0043",
+      "coverage": "no_verified_findings",
+      "has_block": false,
+      "source_refs": [],
+      "gaps": [
+        "לא נמצא מקור שמייחס מסורת איטלקית או רומית לירגזי כחול במפורש."
+      ],
+      "review_status": "pending",
+      "base_file_sha256": "edf7454eaa41a9ff5916d1c24872a43505e83875499472455c2ea4a66a7cef35"
+    },
+    {
+      "entry_id": "NATURE-0045",
+      "coverage": "no_verified_findings",
+      "has_block": false,
+      "source_refs": [],
+      "gaps": [
+        "לא נמצא מקור שמייחס מסורת איטלקית או רומית לירגזי מצוי במפורש."
+      ],
+      "review_status": "pending",
+      "base_file_sha256": "3f956b5194f62b7046b7c2047053753800a5a6b451340a49c8d5b754a25492b7"
+    }
+  ],
+  "sources": [
+    {
+      "id": "FOLK-OVID10",
+      "url": "https://bcs.fltr.ucl.ac.be/metam/met10/m10-1-142.htm",
+      "checked_at": "2026-12-05",
+      "verified_claim": "טקסט לטיני ותרגום: קיפריסוס, האייל ושינוי הצורה לברוש המסמל אבל."
+    },
+    {
+      "id": "FOLK-OVID14-ARDEA",
+      "url": "https://latin.packhum.org/loc/959/6/220/282-286%2C1195-1199%2C1221-1225",
+      "checked_at": "2026-12-05",
+      "verified_claim": "לטינית: אחרי שרפת ארדאה קם עוף מן האפר ונושא את שם העיר."
+    },
+    {
+      "id": "FOLK-OVID14-PICUS",
+      "url": "https://ovid.lib.virginia.edu/trans/Metamorph14.htm",
+      "checked_at": "2026-12-05",
+      "verified_claim": "פיקוס וקאננס, חיזורי קירקה והשינוי לנקר ביערות לאציו."
+    },
+    {
+      "id": "FOLK-VATICAN-PINE",
+      "url": "https://www.museivaticani.va/content/museivaticani/en/eventi-e-novita/iniziative/Eventi/2020/restauro-pigna.html",
+      "checked_at": "2026-12-05",
+      "verified_claim": "תיארוך, שם היוצר, אפשרות שמקור הפסל בשדה מארס והאזכור אצל דנטה."
+    },
+    {
+      "id": "FOLK-PLINY16-CROWN",
+      "url": "https://www.gutenberg.org/files/59131/59131-h/59131-h.htm",
+      "checked_at": "2026-12-05",
+      "verified_claim": "כתר אזרחי מעלי אלון, הצלת אזרח והתיאור של ilex כחומר מוקדם."
+    },
+    {
+      "id": "FOLK-PLINY16-CORK",
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/16*.html#34",
+      "checked_at": "2026-12-05",
+      "verified_claim": "קטע השעם מונה מצופים לרשתות דיג, אטימת כלים והנעלה."
+    },
+    {
+      "id": "FOLK-KEW-CORK",
+      "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296785-1/general-information",
+      "checked_at": "2026-12-05",
+      "verified_claim": "סקירה בוטנית ושימוש בקליפת השעם למצופים ולהנעלה."
+    },
+    {
+      "id": "FOLK-UNESCO-MASTIC",
+      "url": "https://ich.unesco.org/en/d%C3%A9cisions/9.COM/10.18",
+      "checked_at": "2026-12-05",
+      "verified_claim": "החלטת ההכרה מ־2014 והפקת שרף מאלת המסטיק בכיוס."
+    },
+    {
+      "id": "FOLK-DRYADES-TEREBINTH",
+      "url": "https://dryades.units.it/Roma/index.php?id=3032&num=3436&procedure=taxon_page",
+      "checked_at": "2026-12-05",
+      "verified_claim": "ערך המין המקומי ומסורת ניצול העץ והשרף."
+    },
+    {
+      "id": "FOLK-PHAEDRUS",
+      "url": "https://la.wikisource.org/wiki/Fabulae_(Phaedrus)/Liber_I#XIII._Vulpis_et_corvus.",
+      "checked_at": "2026-12-05",
+      "verified_claim": "השועל, העורב והגבינה, ובפרט שלוש שורות החנופה."
+    },
+    {
+      "id": "FOLK-PLINY10-CROW",
+      "url": "https://www.gutenberg.org/cache/epub/60230/pg60230-images.html",
+      "checked_at": "2026-12-05",
+      "verified_claim": "העורב וקולו כמבשר רעה במסורת הרומית."
+    },
+    {
+      "id": "FOLK-PLINY10-KITE",
+      "url": "https://www.gutenberg.org/cache/epub/60230/pg60230-images.html",
+      "checked_at": "2026-12-05",
+      "verified_claim": "הזנב של הדיה במעוף כדימוי למקור ההשראה להיגוי כלי שיט."
+    },
+    {
+      "id": "FOLK-PLINY10-PARROT",
+      "url": "https://www.gutenberg.org/cache/epub/60230/pg60230-images.html",
+      "checked_at": "2026-12-05",
+      "verified_claim": "תוכי הודי ירוק בעל טבעת אדומה ויכולת חיקוי דיבור."
+    },
+    {
+      "id": "FOLK-VIRGIL",
+      "url": "https://classics.fas.harvard.edu/publications/virgil-aeneid-6185%E2%80%93204-read-latin-wendell-clausen",
+      "checked_at": "2026-12-05",
+      "verified_claim": "שתי יוני ונוס מוליכות את איניאס אל הענף הזהוב."
+    },
+    {
+      "id": "FOLK-ZANAZZO",
+      "url": "https://www.romasegreta.it/roma-nella-letteratura/zanazzo-giggi/usi-costumi-e-pregiudizi-del-popolo-di-roma/usi-costumi-credenze-leggende-e-pregiudizi-del-popolo-di-roma.html",
+      "checked_at": "2026-12-05",
+      "verified_claim": "אמונה מקומית על המזל שעשוי לצאת מהבית עם יונים שהוחזקו בו."
+    },
+    {
+      "id": "FOLK-LAZIO-MERLA",
+      "url": "https://www.parchilazio.it/castelliromani-schede-750-il_merlo_tra_natura_e_leggenda",
+      "checked_at": "2026-12-05",
+      "verified_claim": "האגדה האיטלקית על ימי השחרורה וגרסת ינואר המאריך את הקור."
+    },
+    {
+      "id": "FOLK-GOMBITO-MERLA",
+      "url": "https://comune.gombito.cr.it/documenti/3022884/merla",
+      "checked_at": "2026-12-05",
+      "verified_claim": "גרסת השחרורה וגוזליה שהשחירו בארובה, וגרסה נוספת על ינואר."
+    },
+    {
+      "id": "FOLK-MONK-PARKS",
+      "url": "https://reference-global.com/download/article/10.2478/foecol-2026-0003.pdf",
+      "checked_at": "2026-12-05",
+      "verified_claim": "מחקר בחמישה פארקים, תיעוד עצי קינון ובכללם אורן הצנובר."
+    },
+    {
+      "id": "FOLK-COLUMELLA",
+      "url": "https://latin.packhum.org/loc/845/2/117",
+      "checked_at": "2026-12-05",
+      "verified_claim": "גידול כמה קבוצות של עופות מים במכלאה, איטום חומה והגנה מפני טורפים; אין זיהוי ברכייה."
+    }
+  ],
+  "created_at": "2026-12-05T12:43:48+00:00"
+}

@@ -2425,6 +2425,120 @@
       "url": "https://turismoroma.it/en/itineraries/rome-72-hours",
       "checked_at": "2026-12-03",
       "verified_claim": "Turismo Roma: Rome in 72 hours"
+    },
+    {
+      "id": "FOLK-OVID10",
+      "url": "https://bcs.fltr.ucl.ac.be/metam/met10/m10-1-142.htm",
+      "checked_at": "2026-12-05",
+      "verified_claim": "טקסט לטיני ותרגום: קיפריסוס, האייל ושינוי הצורה לברוש המסמל אבל."
+    },
+    {
+      "id": "FOLK-OVID14-ARDEA",
+      "url": "https://latin.packhum.org/loc/959/6/220/282-286%2C1195-1199%2C1221-1225",
+      "checked_at": "2026-12-05",
+      "verified_claim": "לטינית: אחרי שרפת ארדאה קם עוף מן האפר ונושא את שם העיר."
+    },
+    {
+      "id": "FOLK-OVID14-PICUS",
+      "url": "https://ovid.lib.virginia.edu/trans/Metamorph14.htm",
+      "checked_at": "2026-12-05",
+      "verified_claim": "פיקוס וקאננס, חיזורי קירקה והשינוי לנקר ביערות לאציו."
+    },
+    {
+      "id": "FOLK-VATICAN-PINE",
+      "url": "https://www.museivaticani.va/content/museivaticani/en/eventi-e-novita/iniziative/Eventi/2020/restauro-pigna.html",
+      "checked_at": "2026-12-05",
+      "verified_claim": "תיארוך, שם היוצר, אפשרות שמקור הפסל בשדה מארס והאזכור אצל דנטה."
+    },
+    {
+      "id": "FOLK-PLINY16-CROWN",
+      "url": "https://www.gutenberg.org/files/59131/59131-h/59131-h.htm",
+      "checked_at": "2026-12-05",
+      "verified_claim": "כתר אזרחי מעלי אלון, הצלת אזרח והתיאור של ilex כחומר מוקדם."
+    },
+    {
+      "id": "FOLK-PLINY16-CORK",
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/16*.html#34",
+      "checked_at": "2026-12-05",
+      "verified_claim": "קטע השעם מונה מצופים לרשתות דיג, אטימת כלים והנעלה."
+    },
+    {
+      "id": "FOLK-KEW-CORK",
+      "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296785-1/general-information",
+      "checked_at": "2026-12-05",
+      "verified_claim": "סקירה בוטנית ושימוש בקליפת השעם למצופים ולהנעלה."
+    },
+    {
+      "id": "FOLK-UNESCO-MASTIC",
+      "url": "https://ich.unesco.org/en/d%C3%A9cisions/9.COM/10.18",
+      "checked_at": "2026-12-05",
+      "verified_claim": "החלטת ההכרה מ־2014 והפקת שרף מאלת המסטיק בכיוס."
+    },
+    {
+      "id": "FOLK-DRYADES-TEREBINTH",
+      "url": "https://dryades.units.it/Roma/index.php?id=3032&num=3436&procedure=taxon_page",
+      "checked_at": "2026-12-05",
+      "verified_claim": "ערך המין המקומי ומסורת ניצול העץ והשרף."
+    },
+    {
+      "id": "FOLK-PHAEDRUS",
+      "url": "https://la.wikisource.org/wiki/Fabulae_(Phaedrus)/Liber_I#XIII._Vulpis_et_corvus.",
+      "checked_at": "2026-12-05",
+      "verified_claim": "השועל, העורב והגבינה, ובפרט שלוש שורות החנופה."
+    },
+    {
+      "id": "FOLK-PLINY10-CROW",
+      "url": "https://www.gutenberg.org/cache/epub/60230/pg60230-images.html",
+      "checked_at": "2026-12-05",
+      "verified_claim": "העורב וקולו כמבשר רעה במסורת הרומית."
+    },
+    {
+      "id": "FOLK-PLINY10-KITE",
+      "url": "https://www.gutenberg.org/cache/epub/60230/pg60230-images.html",
+      "checked_at": "2026-12-05",
+      "verified_claim": "הזנב של הדיה במעוף כדימוי למקור ההשראה להיגוי כלי שיט."
+    },
+    {
+      "id": "FOLK-PLINY10-PARROT",
+      "url": "https://www.gutenberg.org/cache/epub/60230/pg60230-images.html",
+      "checked_at": "2026-12-05",
+      "verified_claim": "תוכי הודי ירוק בעל טבעת אדומה ויכולת חיקוי דיבור."
+    },
+    {
+      "id": "FOLK-VIRGIL",
+      "url": "https://classics.fas.harvard.edu/publications/virgil-aeneid-6185%E2%80%93204-read-latin-wendell-clausen",
+      "checked_at": "2026-12-05",
+      "verified_claim": "שתי יוני ונוס מוליכות את איניאס אל הענף הזהוב."
+    },
+    {
+      "id": "FOLK-ZANAZZO",
+      "url": "https://www.romasegreta.it/roma-nella-letteratura/zanazzo-giggi/usi-costumi-e-pregiudizi-del-popolo-di-roma/usi-costumi-credenze-leggende-e-pregiudizi-del-popolo-di-roma.html",
+      "checked_at": "2026-12-05",
+      "verified_claim": "אמונה מקומית על המזל שעשוי לצאת מהבית עם יונים שהוחזקו בו."
+    },
+    {
+      "id": "FOLK-LAZIO-MERLA",
+      "url": "https://www.parchilazio.it/castelliromani-schede-750-il_merlo_tra_natura_e_leggenda",
+      "checked_at": "2026-12-05",
+      "verified_claim": "האגדה האיטלקית על ימי השחרורה וגרסת ינואר המאריך את הקור."
+    },
+    {
+      "id": "FOLK-GOMBITO-MERLA",
+      "url": "https://comune.gombito.cr.it/documenti/3022884/merla",
+      "checked_at": "2026-12-05",
+      "verified_claim": "גרסת השחרורה וגוזליה שהשחירו בארובה, וגרסה נוספת על ינואר."
+    },
+    {
+      "id": "FOLK-MONK-PARKS",
+      "url": "https://reference-global.com/download/article/10.2478/foecol-2026-0003.pdf",
+      "checked_at": "2026-12-05",
+      "verified_claim": "מחקר בחמישה פארקים, תיעוד עצי קינון ובכללם אורן הצנובר."
+    },
+    {
+      "id": "FOLK-COLUMELLA",
+      "url": "https://latin.packhum.org/loc/845/2/117",
+      "checked_at": "2026-12-05",
+      "verified_claim": "גידול כמה קבוצות של עופות מים במכלאה, איטום חומה והגנה מפני טורפים; אין זיהוי ברכייה."
     }
   ],
   "entries": [
@@ -5127,7 +5241,8 @@
       "priority": "high",
       "location": null,
       "source_refs": [
-        "SRC-0080"
+        "SRC-0080",
+        "FOLK-PLINY10-PARROT"
       ],
       "scope_id": "nature",
       "research_status": "partial",
@@ -5157,7 +5272,8 @@
       "priority": "high",
       "location": null,
       "source_refs": [
-        "SRC-0081"
+        "SRC-0081",
+        "FOLK-MONK-PARKS"
       ],
       "scope_id": "nature",
       "research_status": "partial",
@@ -5187,7 +5303,8 @@
       "priority": "medium",
       "location": null,
       "source_refs": [
-        "SRC-0082"
+        "SRC-0082",
+        "FOLK-PHAEDRUS"
       ],
       "scope_id": "nature",
       "research_status": "partial",
@@ -5217,7 +5334,8 @@
       "priority": "medium",
       "location": null,
       "source_refs": [
-        "SRC-0083"
+        "SRC-0083",
+        "FOLK-OVID14-ARDEA"
       ],
       "scope_id": "nature",
       "research_status": "partial",
@@ -5247,7 +5365,8 @@
       "priority": "medium",
       "location": null,
       "source_refs": [
-        "SRC-0083"
+        "SRC-0083",
+        "FOLK-PLINY10-KITE"
       ],
       "scope_id": "nature",
       "research_status": "partial",
@@ -5277,7 +5396,8 @@
       "priority": "high",
       "location": null,
       "source_refs": [
-        "SRC-0084"
+        "SRC-0084",
+        "FOLK-PLINY16-CROWN"
       ],
       "scope_id": "nature",
       "research_status": "partial",
@@ -5307,7 +5427,9 @@
       "priority": "medium",
       "location": null,
       "source_refs": [
-        "SRC-0084"
+        "SRC-0084",
+        "FOLK-KEW-CORK",
+        "FOLK-PLINY16-CORK"
       ],
       "scope_id": "nature",
       "research_status": "partial",
@@ -5337,7 +5459,8 @@
       "priority": "medium",
       "location": null,
       "source_refs": [
-        "SRC-0085"
+        "SRC-0085",
+        "FOLK-UNESCO-MASTIC"
       ],
       "scope_id": "nature",
       "research_status": "partial",
@@ -5367,7 +5490,8 @@
       "priority": "medium",
       "location": null,
       "source_refs": [
-        "SRC-0085"
+        "SRC-0085",
+        "FOLK-DRYADES-TEREBINTH"
       ],
       "scope_id": "nature",
       "research_status": "partial",
@@ -9681,7 +9805,9 @@
       "source_refs": [
         "SRC-NATURE-PAMPHILJ-BIRDS",
         "SRC-NATURE-PIGEON-ID",
-        "SRC-NATURE-WOODPIGEON-ID"
+        "SRC-NATURE-WOODPIGEON-ID",
+        "FOLK-VIRGIL",
+        "FOLK-ZANAZZO"
       ],
       "scope_id": "nature",
       "research_status": "reviewed",
@@ -9712,7 +9838,8 @@
         "SRC-NATURE-PAMPHILJ-BIRDS",
         "SRC-NATURE-CROW-ITALY",
         "SRC-NATURE-CROW-ID",
-        "SRC-NATURE-JACKDAW-ID"
+        "SRC-NATURE-JACKDAW-ID",
+        "FOLK-PLINY10-CROW"
       ],
       "scope_id": "nature",
       "research_status": "reviewed",
@@ -9744,7 +9871,8 @@
         "SRC-NATURE-PALATINE-TREES",
         "SRC-NATURE-PAMPHILJ-TREES",
         "SRC-NATURE-PINE-ID",
-        "SRC-NATURE-PINE-HE"
+        "SRC-NATURE-PINE-HE",
+        "FOLK-VATICAN-PINE"
       ],
       "scope_id": "nature",
       "research_status": "reviewed",
@@ -9773,7 +9901,8 @@
       "location": null,
       "source_refs": [
         "SRC-NATURE-PALATINE-TREES",
-        "SRC-NATURE-CYPRESS-ID"
+        "SRC-NATURE-CYPRESS-ID",
+        "FOLK-OVID10"
       ],
       "scope_id": "nature",
       "research_status": "reviewed",
@@ -9803,7 +9932,9 @@
       "source_refs": [
         "SRC-NATURE-PAMPHILJ-BIRDS",
         "SRC-NATURE-BLACKBIRD-ITALY",
-        "SRC-NATURE-BLACKBIRD-ID"
+        "SRC-NATURE-BLACKBIRD-ID",
+        "FOLK-LAZIO-MERLA",
+        "FOLK-GOMBITO-MERLA"
       ],
       "scope_id": "nature",
       "research_status": "reviewed",
@@ -9863,7 +9994,8 @@
       "source_refs": [
         "SRC-VIENNA-BIRDS-SURVEY",
         "SRC-VIENNA-BIRDS-0044",
-        "SRC-VIENNA-BIRDS-GUIDE-0044"
+        "SRC-VIENNA-BIRDS-GUIDE-0044",
+        "FOLK-VIRGIL"
       ],
       "scope_id": "nature",
       "research_status": "reviewed",
@@ -9924,7 +10056,8 @@
         "SRC-VIENNA-BIRDS-SURVEY",
         "SRC-VIENNA-BIRDS-0046",
         "SRC-VIENNA-BIRDS-GUIDE-0046",
-        "SRC-VIENNA-BIRDS-WOODPECKER-FIELD"
+        "SRC-VIENNA-BIRDS-WOODPECKER-FIELD",
+        "FOLK-OVID14-PICUS"
       ],
       "scope_id": "nature",
       "research_status": "reviewed",
@@ -9956,7 +10089,8 @@
         "SRC-VIENNA-BIRDS-0047",
         "SRC-VIENNA-BIRDS-GUIDE-0047",
         "SRC-VIENNA-BIRDS-PARK",
-        "SRC-VIENNA-BIRDS-MALLARD-FIELD"
+        "SRC-VIENNA-BIRDS-MALLARD-FIELD",
+        "FOLK-COLUMELLA"
       ],
       "scope_id": "nature",
       "research_status": "reviewed",
