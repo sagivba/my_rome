@@ -137,6 +137,33 @@ def check_trevi_city_guide(meta, body, lead):
             'ROUTE-0022: navigation links not approved')
 
 
+
+def check_caracalla_city_guide(meta, body, lead):
+    """Require station-only map; allow only the two optional location links."""
+    data = meta.get('route_map')
+    require(isinstance(data, dict) and data.get('verified') is False
+            and data.get('segments') == [] and not meta.get('route_reviewed_walking_links'),
+            'ROUTE-0023: station-only map required')
+    expected = (
+        ('01-Destination/ancient/Circus-Maximus', 41.8879397, 12.4832728),
+        ('01-Destination/ancient/Circus-Maximus', 41.8843258, 12.4886518),
+        ('01-Destination/ancient/Baths-of-Caracalla', 41.8812817, 12.4926164),
+    )
+    stops = data.get('stops')
+    require(isinstance(stops, list) and all(isinstance(s, dict) and s.get('label') for s in stops)
+            and tuple((s.get('page'), s.get('lat'), s.get('lon')) for s in stops) == expected,
+            'ROUTE-0023: unexpected stop order or coordinates')
+    require(all(s in lead for s in ('לא הוראת ניווט', 'תחנות בלבד', 'טרם אומתו', 'ההרחבה'))
+            and 'access-notice' in meta.get('tags', []), 'ROUTE-0023: missing access warning')
+    for url in (
+        'https://www.google.com/maps/search/?api=1&query=41.8775933,12.4986702',
+        'https://www.google.com/maps/search/?api=1&query=41.8774116,12.4988005',
+    ):
+        body = body.replace(url, '', 1)
+    require(not re.search(r'google\.[^\s/]+/maps|maps\.app\.goo\.gl|goo\.gl/maps|maps\.google\.|<iframe|<script|data-segments', body, re.I),
+            'ROUTE-0023: navigation links not approved')
+
+
 def public_catalog(root):
     """Return the effective catalog, or None on a checkout without a release manifest."""
     manifest_path = root / MANIFEST
@@ -189,6 +216,8 @@ def public_catalog(root):
                 check_vatican_city_guide(meta, body, lead)
             elif advisory == 'trevi-city-guide':
                 check_trevi_city_guide(meta, body, lead)
+            elif advisory == 'caracalla-city-guide':
+                check_caracalla_city_guide(meta, body, lead)
             else:
                 check_squares_advisory(meta, body, lead)
         else:

@@ -50,6 +50,17 @@ def trevi_city_guide(entry):
             and any(gap.startswith('Q4 NAZARENO:') for gap in entry.get('gaps', [])))
 
 
+
+def caracalla_city_guide(entry):
+    """Owner-approved station-only R06 visitor guide, not continuous navigation."""
+    return (entry.get('id') == 'ROUTE-0023'
+            and entry.get('kind') == 'route'
+            and entry.get('path') == '80-Routes/routes/Circus-Maximus-Caracalla.md'
+            and entry.get('implementation_status') == 'implemented'
+            and entry.get('maturity') == 'R1'
+            and any(gap.startswith('Q4 CARACALLA:') for gap in entry.get('gaps', [])))
+
+
 def segmented_advisory(entry):
     """Do not waive normal route gates for any other catalog item."""
     if imperial_rome_advisory(entry):
@@ -62,4 +73,6 @@ def segmented_advisory(entry):
         return 'vatican-city-guide'
     if trevi_city_guide(entry):
         return 'trevi-city-guide'
+    if caracalla_city_guide(entry):
+        return 'caracalla-city-guide'
     return None
