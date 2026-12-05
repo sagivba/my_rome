@@ -21,5 +21,6 @@ tags: [index]
 1. [[80-Routes/routes/Imperial-Rome|רומא הקיסרית]]
 2. [[80-Routes/routes/Central-Rome-Squares|כיכרות מרכז רומא]] · מטרווי לסן פאולו אלה רגולה בשני חלקים נפרדים.
 3. [[80-Routes/routes/Trastevere-Jewish-Quarter|מטרסטוורה לרובע היהודי]] · מפת הליכה להמחשה והערות גישה.
+4. [[80-Routes/routes/Vatican-Castel-Sant-Angelo|מהוותיקן לקסטל סנט׳אנג׳לו]] · מדריך ביקור והערת גישה באזור Piazza Pia.
 
 זו גרסה ראשונה של המדריך. ערכים ומסלולים נוספים יתווספו בהמשך.

@@ -358,7 +358,8 @@
         "ROUTE-0007",
         "ROUTE-0009",
         "ROUTE-0021",
-        "ROUTE-0010"
+        "ROUTE-0010",
+        "ROUTE-0014"
       ]
     }
   ],
@@ -2438,6 +2439,48 @@
       "url": "https://routing.openstreetmap.de/",
       "checked_at": "2026-12-05",
       "verified_claim": "Pedestrian routing for three revised legs; recorded measurements do not establish current access."
+    },
+    {
+      "id": "R0014-VAT",
+      "url": "https://www.museivaticani.va/content/museivaticani/en/info/come-raggiungerci.html",
+      "checked_at": "2026-12-05",
+      "verified_claim": "כניסה למוזיאונים ב-Viale Vaticano"
+    },
+    {
+      "id": "R0014-STP",
+      "url": "https://www.basilicasanpietro.va/en/entering-the-basilica",
+      "checked_at": "2026-12-05",
+      "verified_claim": "בידוק בצד ימין של הכיכר מול הבזיליקה"
+    },
+    {
+      "id": "R0014-PIA",
+      "url": "https://romamobilita.it/piani-e-progetti/piazza-pia/",
+      "checked_at": "2026-12-05",
+      "verified_claim": "מיזם המרחב להולכי רגל; אינו ראיה לגישה נוכחית"
+    },
+    {
+      "id": "R0014-METRO",
+      "url": "https://www.comune.roma.it/web/it/notizia/nuovi-cantieri-metro-c-modifiche-viabilita.page",
+      "checked_at": "2026-12-05",
+      "verified_claim": "הודעה מ-24 בפברואר 2026 על סגירת הגישה לגנים דרך Viale Ceccarelli ושינוי מעברים"
+    },
+    {
+      "id": "R0014-CAST",
+      "url": "https://direzionemuseiroma.cultura.gov.it/museo-nazionale-di-castel-santangelo/",
+      "checked_at": "2026-12-05",
+      "verified_claim": "מידע ביקור במצודה וב-Passetto di Borgo"
+    },
+    {
+      "id": "R0014-OSM",
+      "url": "https://www.openstreetmap.org/copyright",
+      "checked_at": "2026-12-05",
+      "verified_claim": "ייחוס מקור גרף ההליכה; לא אימות שטח"
+    },
+    {
+      "id": "R0014-METRO-OCT",
+      "url": "https://www.romametropolitane.it/articolo.asp?CodArt=246&CodMenu=245",
+      "checked_at": "2026-12-05",
+      "verified_claim": "October 2026 progress report identifies the active Piazza Pia/Castel Sant'Angelo worksite; it does not certify the entire adjacent footway."
     }
   ],
   "entries": [
@@ -10067,6 +10110,41 @@
         "במקטעים 1–2 יש לאמת בשטח או בתיעוד חזותי עדכני את רצף המעבר בכיכר סנט׳אג׳ידיו ואת נקודת העמידה. אישור בעל האתר אינו אימות שטח.",
         "במקטע 7 יש להשלים ראיית רצף מדרכה וחציות וכן קו ראייה לתיאטרון מרקלוס מן הנקודה המאושרת; אין להסתמך על מעבר ארכאולוגי תלוי שעות.",
         "נדרש קו ייחוס רגלי קצר ותקין עם ראיית גישה למקטעים 1, 2 ו־7, והכרעת Q4/Q5 לפני פרסום."
+      ],
+      "last_verified": "2026-12-05",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "ROUTE-0014",
+      "kind": "route",
+      "name_he": "מהוותיקן לקסטל סנט׳אנג׳לו",
+      "name": "Vatican to Castel Sant’Angelo and Piazza Cavour",
+      "name_local": "Dal Vaticano a Castel Sant’Angelo e Piazza Cavour",
+      "aliases": [],
+      "area": "Vatican / Borgo / Prati",
+      "path": "80-Routes/routes/Vatican-Castel-Sant-Angelo.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "R0014-VAT",
+        "R0014-STP",
+        "R0014-PIA",
+        "R0014-METRO",
+        "R0014-CAST",
+        "R0014-OSM",
+        "R0014-METRO-OCT"
+      ],
+      "scope_id": "routes",
+      "research_status": "partial",
+      "implementation_status": "implemented",
+      "maturity": "R2",
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "Q4 PIAZZA-PIA: garden access restricted; adjacent exterior footway likely available but current continuity not established; dashed illustrative trace only; omit navigation across stops 2–3.",
+        "Q4/Q5 remain open: no field verification, current crossing evidence, or independently verified continuous route."
       ],
       "last_verified": "2026-12-05",
       "species_group": null,

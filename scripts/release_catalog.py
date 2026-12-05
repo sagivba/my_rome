@@ -92,6 +92,27 @@ def check_city_guide(meta, body, lead):
         'ROUTE-0010: city guide cannot contain continuous directions or an embedded trace')
 
 
+
+def check_vatican_city_guide(meta, body, lead):
+    """ROUTE-0014 only: protect the reviewed advisory map and link allowlist."""
+    map_data = meta.get('route_map')
+    require(isinstance(map_data, dict) and map_data.get('verified') is False,
+            'Vatican guide must not be verified navigation')
+    digest = sha256(json.dumps(map_data, sort_keys=True, ensure_ascii=False,
+                               separators=(',', ':')).encode()).hexdigest()
+    require(digest == '9a5c300d72eac3e55bceb1e3afa26e8142dc84c5e1d46c86469e2ffeaa3b68c2', 'Vatican guide map changed; review advisory geometry')
+    require(all(s in lead for s in ('קו הליכה להמחשה', 'הקו המקווקו', 'Piazza Pia', 'Viale Ceccarelli', 'לא הוראת ניווט'))
+            and 'access-notice' in meta.get('tags', []), 'Vatican guide warning missing')
+    require('אומדן לתכנון' in body, 'Vatican guide planning estimate missing')
+    urls = re.findall(r'https://www\.google\.com/maps/dir/\?[^)\s]+', body)
+    require(urls == ['https://www.google.com/maps/dir/?api=1&origin=41.9069852%2C12.4532292&destination=41.9021662%2C12.4570556&travelmode=walking&waypoints=41.9060949%2C12.4567652', 'https://www.google.com/maps/dir/?api=1&origin=41.9025126%2C12.4664098&destination=41.905182%2C12.4701636&travelmode=walking&waypoints=41.9028228%2C12.4681404'], 'Vatican guide navigation outside reviewed sections')
+    remaining = body
+    for url in urls:
+        remaining = remaining.replace(url, '')
+    require(not re.search(r'google\.[^\s/]+/maps|maps\.app\.goo\.gl|goo\.gl/maps|maps\.google\.|<iframe|<script|data-segments', remaining, re.I),
+            'Vatican guide contains additional navigation')
+
+
 def public_catalog(root):
     """Return the effective catalog, or None on a checkout without a release manifest."""
     manifest_path = root / MANIFEST
@@ -140,6 +161,8 @@ def public_catalog(root):
                         f'{eid}: missing access notice before map and navigation')
             elif advisory == 'city-guide':
                 check_city_guide(meta, body, lead)
+            elif advisory == 'vatican-city-guide':
+                check_vatican_city_guide(meta, body, lead)
             else:
                 check_squares_advisory(meta, body, lead)
         else:
