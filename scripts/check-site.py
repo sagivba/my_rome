@@ -1,5 +1,7 @@
 """Run source and rendered-output quality gates from a repository checkout."""
 import argparse
+from html.parser import HTMLParser
+import re
 from contextlib import ExitStack
 import os
 from pathlib import Path
@@ -25,6 +27,36 @@ def run_cli(*args):
             cwd=ROOT,
             check=True,
         )
+
+
+class RouteButtons(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.urls = []
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == 'a' and 'route-map__button' in (attrs.get('class') or '').split():
+            self.urls.append(attrs.get('href'))
+
+
+def check_reviewed_route_buttons():
+    """Verify the actual rendered buttons equal the existing reviewed body links."""
+    for slug in ('Imperial-Rome', 'Central-Rome-Squares', 'Trastevere-Jewish-Quarter',
+                 'Vatican-Castel-Sant-Angelo'):
+        source = ROOT / '80-Routes/routes' / (slug + '.md')
+        expected = re.findall(r'https://www\.google\.com/maps/dir/\?[^)\s]+',
+                              source.read_text(encoding='utf-8'))
+        base = ROOT / OUTPUT / '80-routes/routes' / slug.lower()
+        candidates = (base.with_suffix('.html'), base / 'index.html')
+        page = next((p for p in candidates if p.is_file()), None)
+        if page is None:
+            raise ValueError(f'Rendered route missing: {slug}')
+        parser = RouteButtons()
+        parser.feed(page.read_text(encoding='utf-8'))
+        if not expected or parser.urls != expected:
+            raise ValueError(f'Reviewed walking buttons differ: {slug}: {parser.urls!r}')
+        print(f'Reviewed walking buttons: {slug}: {len(parser.urls)}')
 
 
 def check_build():
@@ -76,6 +108,7 @@ def check_build():
         subprocess.run([*command, '--concurrency', '1'], cwd=ROOT, env=environment, check=True)
         run_cli('check-build', '--output', OUTPUT, '--base-url', f'https://{base_url}/',
                 '--draft-canary', draft, '--private-canary', private)
+        check_reviewed_route_buttons()
 
 
 if __name__ == '__main__':
