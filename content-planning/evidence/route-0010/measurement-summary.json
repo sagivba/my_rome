@@ -1,0 +1,96 @@
+{
+  "base_commit": "4420a748ee224a10d84da0dc4c1d5760d435e211",
+  "prior_route_revision": "research-20261203-03-street-access-review",
+  "prior_route_json_sha256": "b91e5be3f0cdb1366fa72e660351c0ba2c9bc27ae71e6c4baaa02233637c2c56",
+  "unchanged_inputs_sha256": {
+    "ROUTE-0010-03-v2.json": "2771c730b006a241446ef265d150f1982cac3f929d926a54b1a2728303fb6e25",
+    "ROUTE-0010-04-v2.json": "4660ee178a24c769f49aaa304ed736382f95e20810aaedb83dded9c026e95871",
+    "ROUTE-0010-05-v2.json": "c7a87d00a45e18d6248e89896599d58d1a054023fed88a0cddd5f7316a39c143",
+    "ROUTE-0010-06-v2.json": "e5631a4bb6118979d6916d170e72f0121a7482c4b4dce68d2263a087f83dc8c1"
+  },
+  "scope": [
+    1,
+    2,
+    7
+  ],
+  "selected_on_review": {
+    "2": "Ponte Sisto east marked-in-OSM crossing way 1359686438 and Via dei Pettinari; rejected unconstrained stairs and unlabeled approach",
+    "7": "Footway 888676235 instead of stair way 123530477"
+  },
+  "join_gaps_m": [
+    0.0,
+    0.053,
+    0.0,
+    0.0,
+    0.0,
+    0.037
+  ],
+  "legs": [
+    {
+      "leg": 1,
+      "distance_m": 182.1,
+      "duration_s": 145.7,
+      "vertices": 13,
+      "snap_m": [
+        0,
+        2.644153939
+      ]
+    },
+    {
+      "leg": 2,
+      "distance_m": 832.0,
+      "duration_s": 665.0999999999999,
+      "vertices": 65,
+      "snap_m": [
+        2.644153939,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "leg": 3,
+      "distance_m": 299.11793768754734,
+      "duration_s": 249.26494807295612,
+      "vertices": 20,
+      "snap_m": null
+    },
+    {
+      "leg": 4,
+      "distance_m": 466.64032355381613,
+      "duration_s": 388.86693629484677,
+      "vertices": 54,
+      "snap_m": null
+    },
+    {
+      "leg": 5,
+      "distance_m": 203.10151084043412,
+      "duration_s": 169.2512590336951,
+      "vertices": 21,
+      "snap_m": null
+    },
+    {
+      "leg": 6,
+      "distance_m": 231.477700321113,
+      "duration_s": 192.8980836009275,
+      "vertices": 31,
+      "snap_m": null
+    },
+    {
+      "leg": 7,
+      "distance_m": 435.4,
+      "duration_s": 348.2,
+      "vertices": 70,
+      "snap_m": [
+        0,
+        0,
+        1.638620906
+      ]
+    }
+  ],
+  "total_rounded_m": 2649,
+  "total_rounded_s": 2159,
+  "total_unrounded_m": 2649.837,
+  "total_unrounded_s": 2159.281
+}

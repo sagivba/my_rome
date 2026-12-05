@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "scope_ids": [
+    "ROUTE-0010"
+  ],
+  "systemic_findings": [],
+  "input_sha256": "539590ca43ba0232ae1f2d3afced51f78c39c7fc074705861f9e7f40a3e24bf2",
+  "stage": "Q1",
+  "results": [
+    {
+      "entry_id": "ROUTE-0010",
+      "status": "pass",
+      "evidence": "05C review: unique stable ID and catalog path; eight ordered stop IDs have frozen Q1 approvals. This gate approves identity/inventory only.",
+      "depends_on": [
+        "PLACE-0055",
+        "PLACE-1036",
+        "PLACE-1112",
+        "PLACE-1012",
+        "PLACE-0011",
+        "PLACE-0014",
+        "PLACE-0042",
+        "PLACE-0012"
+      ]
+    }
+  ],
+  "prerequisite_approvals": {
+    "PLACE-0055": "content-planning/Q1_APPROVED_IDS.json; existing frozen Q1 output",
+    "PLACE-1036": "content-planning/Q1_APPROVED_IDS.json; existing frozen Q1 output",
+    "PLACE-1112": "content-planning/Q1_APPROVED_IDS.json; existing frozen Q1 output",
+    "PLACE-1012": "content-planning/Q1_APPROVED_IDS.json; existing frozen Q1 output",
+    "PLACE-0011": "content-planning/Q1_APPROVED_IDS.json; existing frozen Q1 output",
+    "PLACE-0014": "content-planning/Q1_APPROVED_IDS.json; existing frozen Q1 output",
+    "PLACE-0042": "content-planning/Q1_APPROVED_IDS.json; existing frozen Q1 output",
+    "PLACE-0012": "content-planning/Q1_APPROVED_IDS.json; existing frozen Q1 output"
+  }
+}

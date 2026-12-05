@@ -1,0 +1,13 @@
+{
+  "stage": "Q1",
+  "status": "pass",
+  "scope_count": 1,
+  "problem_count": 0,
+  "blocking_percentage": 20,
+  "problem_percentage": 0.0,
+  "approved_ids": [
+    "ROUTE-0010"
+  ],
+  "backlog": [],
+  "systemic_findings": []
+}
