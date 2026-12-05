@@ -133,7 +133,7 @@ def check_trevi_city_guide(meta, body, lead):
             'ROUTE-0022: unexpected stop order or coordinates')
     require(all(s in lead for s in ('לא הוראת ניווט', 'נצארנו', 'סגור זמנית', 'התצפית מהרחוב אינה מובטחת'))
             and 'access-notice' in meta.get('tags', []), 'ROUTE-0022: missing access warning')
-    require(not re.search(r'google\\.[^\\s/]+/maps|maps\\.app\\.goo\\.gl|goo\\.gl/maps|maps\\.google\\.|<iframe|<script|data-segments', body, re.I),
+    require(not re.search(r'google\.[^\s/]+/maps|maps\.app\.goo\.gl|goo\.gl/maps|maps\.google\.|<iframe|<script|data-segments', body, re.I),
             'ROUTE-0022: navigation links not approved')
 
 

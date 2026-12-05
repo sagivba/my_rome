@@ -185,7 +185,7 @@ class ReleaseCatalogTests(unittest.TestCase):
             save(text.replace('verified: false', 'verified: true'))
             with self.assertRaisesRegex(Invalid, 'station-only'):
                 public_catalog(root)
-            save(text + '\\n[walking](https://www.google.com/maps/dir/?api=1)\\n')
+            save(text + '\n[walking](https://www.google.com/maps/dir/?api=1)\n')
             with self.assertRaisesRegex(Invalid, 'navigation links not approved'):
                 public_catalog(root)
 
