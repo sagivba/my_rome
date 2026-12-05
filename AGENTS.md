@@ -6,7 +6,7 @@
 - Follow `workflow/00-08_WORKFLOW.md`, numbered stage contracts, approved policies and schemas. The catalog is the tracking source of truth; the Markdown vault is the content source of truth.
 - Keep `workflow/`, `content-planning/` and `.travel-private/` outside the Quartz content allowlist. In a public repository, even non-published tracked files are public. Never commit personal trip data; use ignored local `.travel-private/` only.
 - Preserve the existing design, Quartz pin, source/image policies and content paths. Do not upgrade existing sites automatically.
-- Publish only eligible units after the applicable Q gates; R3 with independent Q4/Q5 and no material blocker is sufficient for a regular route. No Git writes or deployment without explicit authorization.
+- Use the city-guide format by default for urban walks: ordered places, Leaflet/OpenStreetMap stops, and explicitly approximate distance and time. Verify specific access risks proportionately; never provide directions through a known unresolved connection. A verified continuous route still requires R3 with independent Q4/Q5. See [05C](workflow/05C_ROUTE_VERIFICATION.md). No Git writes or deployment without explicit authorization.
 
 ## Purpose
 

@@ -9,7 +9,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'workflow/SCRIPTS'))
 sys.path.insert(0, str(ROOT / 'scripts'))
-from release_catalog import CATALOG, MANIFEST, effective_catalog_path, public_catalog
+from release_catalog import CATALOG, MANIFEST, effective_catalog_path, public_catalog, check_city_guide, CITY_GUIDE_STOPS
 from travel_track_b.common import Invalid
 
 
@@ -44,6 +44,23 @@ class ReleaseCatalogTests(unittest.TestCase):
                 self.assertEqual([r['publication_status'] for r in rows], ['published', 'draft'])
             self.assertFalse(path.exists())
             self.assertEqual(content, catalog.read_bytes())
+
+    def test_city_guide_does_not_offer_continuous_navigation(self):
+        lead = '> **הערה למטיילים: מפת תחנות בלבד** פונטה סיסטו. אומדן לתכנון.'
+        meta = {'route_map': {'verified': False, 'segments': [],
+                              'stops': [{'page': p, 'label': p, 'lat': 41.9, 'lon': 12.47}
+                                        for p in CITY_GUIDE_STOPS]},
+                'tags': ['access-notice']}
+        check_city_guide(meta, lead, lead)
+        with self.assertRaisesRegex(Invalid, 'continuous directions'):
+            check_city_guide(meta, lead + ' [directions](https://www.google.com/maps/dir/?api=1)', lead)
+        meta['route_map']['segments'] = [{'points': [[41.9, 12.47], [41.91, 12.48]]}]
+        with self.assertRaisesRegex(Invalid, 'stops-only map'):
+            check_city_guide(meta, lead, lead)
+        meta['route_map']['segments'] = []
+        meta['route_map']['stops'].reverse()
+        with self.assertRaisesRegex(Invalid, 'stop order'):
+            check_city_guide(meta, lead, lead)
 
     def test_reviewed_species_is_published(self):
         with self.fixture() as (root, catalog, manifest, _):

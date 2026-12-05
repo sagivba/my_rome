@@ -20,10 +20,22 @@ def central_rome_squares_advisory(entry):
             and any('Corso del Rinascimento' in gap for gap in entry.get('gaps', [])))
 
 
+def trastevere_city_guide(entry):
+    """Allow the reviewed visitor guide, not the underlying continuous itinerary."""
+    return (entry.get('id') == 'ROUTE-0010'
+            and entry.get('kind') == 'route'
+            and entry.get('path') == '80-Routes/routes/Trastevere-Jewish-Quarter.md'
+            and entry.get('implementation_status') == 'implemented'
+            and entry.get('maturity') == 'R2'
+            and bool(entry.get('gaps')))
+
+
 def segmented_advisory(entry):
     """Do not waive normal route gates for any other catalog item."""
     if imperial_rome_advisory(entry):
         return 'metro-c'
     if central_rome_squares_advisory(entry):
         return 'corso-rinascimento'
+    if trastevere_city_guide(entry):
+        return 'city-guide'
     return None
