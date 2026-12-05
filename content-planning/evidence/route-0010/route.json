@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "id": "ROUTE-0010",
+  "route_revision": "research-20261205-04-online-foot-review",
+  "base_commit": "4420a748ee224a10d84da0dc4c1d5760d435e211",
+  "stops": [
+    {
+      "entry_id": "PLACE-0055",
+      "point": {
+        "lat": 41.8893961,
+        "lon": 12.4705225,
+        "point_type": "viewpoint",
+        "source_ref": "OSM",
+        "accuracy": "OSM node 2138789543, mapped reference point. See access evidence; no survey accuracy claimed."
+      },
+      "visit_minutes": 15
+    },
+    {
+      "entry_id": "PLACE-1036",
+      "point": {
+        "lat": 41.889965,
+        "lon": 12.46904,
+        "point_type": "viewpoint",
+        "source_ref": "OSM",
+        "accuracy": "ACCEPTED_WITH_CAVEAT: coordinate retained as approved by site owner. Exact public standing point, sightline and temporary access are not independently established."
+      },
+      "visit_minutes": 10
+    },
+    {
+      "entry_id": "PLACE-1112",
+      "point": {
+        "lat": 41.8951577,
+        "lon": 12.4707785,
+        "point_type": "viewpoint",
+        "source_ref": "OSM",
+        "accuracy": "OSM node 1433956264, mapped reference point. See access evidence; no survey accuracy claimed."
+      },
+      "visit_minutes": 10
+    },
+    {
+      "entry_id": "PLACE-1012",
+      "point": {
+        "lat": 41.8932741,
+        "lon": 12.4732967,
+        "point_type": "viewpoint",
+        "source_ref": "OSM",
+        "accuracy": "OSM node 1411729086, mapped reference point. See access evidence; no survey accuracy claimed."
+      },
+      "visit_minutes": 10
+    },
+    {
+      "entry_id": "PLACE-0011",
+      "point": {
+        "lat": 41.8937885,
+        "lon": 12.4774487,
+        "point_type": "viewpoint",
+        "source_ref": "OSM",
+        "accuracy": "OSM node 1392752981, mapped reference point. See access evidence; no survey accuracy claimed."
+      },
+      "visit_minutes": 15
+    },
+    {
+      "entry_id": "PLACE-0014",
+      "point": {
+        "lat": 41.8924874,
+        "lon": 12.4783429,
+        "point_type": "viewpoint",
+        "source_ref": "OSM",
+        "accuracy": "Street-side stop at Via del Portico d’Ottavia (OSM node 1377241498)"
+      },
+      "visit_minutes": 15
+    },
+    {
+      "entry_id": "PLACE-0042",
+      "point": {
+        "lat": 41.8920437,
+        "lon": 12.4783208,
+        "point_type": "viewpoint",
+        "source_ref": "OSM",
+        "accuracy": "OSM node 13009753223, mapped reference point. See access evidence; no survey accuracy claimed."
+      },
+      "visit_minutes": 65
+    },
+    {
+      "entry_id": "PLACE-0012",
+      "point": {
+        "lat": 41.892115,
+        "lon": 12.480218,
+        "point_type": "viewpoint",
+        "source_ref": "OSM",
+        "accuracy": "ACCEPTED_WITH_CAVEAT: coordinate retained as approved by site owner. Exact public standing point, sightline and temporary access are not independently established."
+      },
+      "visit_minutes": 15
+    }
+  ],
+  "legs": [
+    {
+      "from_id": "PLACE-0055",
+      "to_id": "PLACE-1036",
+      "mode": "walking",
+      "distance_m": 182,
+      "duration_s": 146,
+      "source_ref": "FOSSGIS-FOOT",
+      "checked_at": "2026-12-05",
+      "geometry_ref": "leg-01-foot.json",
+      "access": "uncertain",
+      "transit_alternative": null,
+      "transit_check": "not_required",
+      "baseline_walk_m": 182,
+      "detour_reason": "ייחוס זמני לתוואי שהוחזר; אופטימיזציית מרחק ותנאי הגישה לא אומתו."
+    },
+    {
+      "from_id": "PLACE-1036",
+      "to_id": "PLACE-1112",
+      "mode": "walking",
+      "distance_m": 832,
+      "duration_s": 665,
+      "source_ref": "FOSSGIS-FOOT",
+      "checked_at": "2026-12-05",
+      "geometry_ref": "leg-02-foot.json",
+      "access": "uncertain",
+      "transit_alternative": null,
+      "transit_check": "no_practical_alternative",
+      "baseline_walk_m": 832,
+      "detour_reason": "ייחוס זמני לתוואי שהוחזר; אופטימיזציית מרחק ותנאי הגישה לא אומתו."
+    },
+    {
+      "from_id": "PLACE-1112",
+      "to_id": "PLACE-1012",
+      "mode": "walking",
+      "distance_m": 299,
+      "duration_s": 249,
+      "source_ref": "OSM",
+      "checked_at": "2026-12-02",
+      "geometry_ref": "ROUTE-0010-03-v2.json",
+      "access": "verified",
+      "transit_alternative": null,
+      "transit_check": "not_required",
+      "baseline_walk_m": 299,
+      "detour_reason": null
+    },
+    {
+      "from_id": "PLACE-1012",
+      "to_id": "PLACE-0011",
+      "mode": "walking",
+      "distance_m": 467,
+      "duration_s": 389,
+      "source_ref": "OSM",
+      "checked_at": "2026-12-02",
+      "geometry_ref": "ROUTE-0010-04-v2.json",
+      "access": "verified",
+      "transit_alternative": null,
+      "transit_check": "not_required",
+      "baseline_walk_m": 467,
+      "detour_reason": null
+    },
+    {
+      "from_id": "PLACE-0011",
+      "to_id": "PLACE-0014",
+      "mode": "walking",
+      "distance_m": 203,
+      "duration_s": 169,
+      "source_ref": "OSM",
+      "checked_at": "2026-12-02",
+      "geometry_ref": "ROUTE-0010-05-v2.json",
+      "access": "verified",
+      "transit_alternative": null,
+      "transit_check": "not_required",
+      "baseline_walk_m": 203,
+      "detour_reason": null
+    },
+    {
+      "from_id": "PLACE-0014",
+      "to_id": "PLACE-0042",
+      "mode": "walking",
+      "distance_m": 231,
+      "duration_s": 193,
+      "source_ref": "OSM",
+      "checked_at": "2026-12-02",
+      "geometry_ref": "ROUTE-0010-06-v2.json",
+      "access": "verified",
+      "transit_alternative": null,
+      "transit_check": "not_required",
+      "baseline_walk_m": 231,
+      "detour_reason": null
+    },
+    {
+      "from_id": "PLACE-0042",
+      "to_id": "PLACE-0012",
+      "mode": "walking",
+      "distance_m": 435,
+      "duration_s": 348,
+      "source_ref": "FOSSGIS-FOOT",
+      "checked_at": "2026-12-05",
+      "geometry_ref": "leg-07-foot.json",
+      "access": "uncertain",
+      "transit_alternative": null,
+      "transit_check": "not_required",
+      "baseline_walk_m": 435,
+      "detour_reason": "ייחוס זמני לתוואי שהוחזר; אופטימיזציית מרחק ותנאי הגישה לא אומתו."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://www.turismoroma.it/en/itineraries/rome-72-hours",
+      "checked_at": "2026-12-02",
+      "verified_claim": "Day 1 ancient center to Spanish Square; day 2 Vatican to Navona, Jewish quarter and Trastevere. Source stops, not verified legs."
+    },
+    {
+      "id": "S05",
+      "url": "https://www.turismoroma.it/en/quartieri/ghetto-circomassimo",
+      "checked_at": "2026-12-02",
+      "verified_claim": "District streets and landmarks including Lorenzo Manilio house, Via della Reginella and Piazza delle Cinque Scole; source describes area, not measured route."
+    },
+    {
+      "id": "JEW",
+      "url": "https://museoebraico.roma.it/en/getting-there/",
+      "checked_at": "2026-12-02",
+      "verified_claim": "המוזיאון היהודי מפנה ל־Via Catalana במתחם בית הכנסת."
+    },
+    {
+      "id": "MAR",
+      "url": "https://turismoroma.it/it/luoghi/teatro-di-marcello",
+      "checked_at": "2026-12-02",
+      "verified_claim": "העירייה מתארת מעבר מסומן בין ויה מונטנארה לפורטיקו אוקטביה. פתיחה בפועל מחייבת בדיקה."
+    },
+    {
+      "id": "KOS",
+      "url": "https://romaebraica.it/informazioni-per-i-turisti/",
+      "checked_at": "2026-12-02",
+      "verified_claim": "אתר הקהילה היהודית מפנה לעסקים עם תעודה מטעם הקהילה."
+    },
+    {
+      "id": "OSM",
+      "url": "https://www.openstreetmap.org/copyright",
+      "checked_at": "2026-12-02",
+      "verified_claim": "גרף נתיבי OpenStreetMap. מזהי צמתים, מזהי דרכים ותגי גישה בראיות."
+    },
+    {
+      "id": "KOSLIST",
+      "url": "https://romaebraica.it/en/restaurants/",
+      "checked_at": "2026-12-02",
+      "verified_claim": "הקהילה מציגה עסקים ברובע לפי כתובת וסוג הכשרות. נדרשת בדיקת תעודה ושעות מראש."
+    },
+    {
+      "id": "GTFS",
+      "url": "https://romamobilita.it/sites/default/files/rome_static_gtfs.zip",
+      "checked_at": "2026-12-02",
+      "verified_claim": "בדיקת שירות מתוזמן במדגם 11:00. בפלט נרשמו חלון חיפוש, תחנות, נסיעה והמתנה."
+    },
+    {
+      "id": "JEW2",
+      "url": "https://www.sovraintendenzaroma.it/i_luoghi/roma_antica/monumenti/teatro_di_marcello",
+      "checked_at": "2026-12-02",
+      "verified_claim": "The management publishes external visiting and seasonal hours. The 12–14 October 2026 closure notice was time-limited."
+    },
+    {
+      "id": "CITY-ORTHO",
+      "url": "https://commissari.gov.it/media/4ztb2e5g/st_st_b001_2_0_5196_localizzazione-l1-l2.pdf#page=28",
+      "checked_at": "2026-12-03",
+      "verified_claim": "האורתופוטו מראה חציות ומרחבי גישה ברחובות הסמוכים לכיכר ולגישות הגשר."
+    },
+    {
+      "id": "SISTO-CITY",
+      "url": "https://www.turismoroma.it/en/places/piazza-trilussa",
+      "checked_at": "2026-12-03",
+      "verified_claim": "מקשר את הכיכר לגישה המערבית לגשר."
+    },
+    {
+      "id": "JEW-MUS",
+      "url": "https://museoebraico.roma.it/en/getting-there/",
+      "checked_at": "2026-12-03",
+      "verified_claim": "כניסת המוזיאון ב־Via Catalana."
+    },
+    {
+      "id": "MARC-PASS",
+      "url": "https://sovraintendenzaroma.it/content/riapre-il-passaggio-pubblico-del-teatro-di-marcello",
+      "checked_at": "2026-12-03",
+      "verified_claim": "מתעד מעבר ציבורי דרך השטח הארכאולוגי. בגרסת הרחוב התוואי אינו תלוי בו."
+    },
+    {
+      "id": "MARC-VIEW",
+      "url": "https://www.turismoroma.it/it/luoghi/teatro-di-marcello",
+      "checked_at": "2026-12-03",
+      "verified_claim": "התיאטרון נראה חיצונית. הדף מתעד סגירה נקודתית של השטח הארכאולוגי באוקטובר 2026."
+    },
+    {
+      "id": "INSULA-CITY",
+      "url": "https://www.turismoroma.it/en/places/san-paolo-alla-regola-roman-insula",
+      "checked_at": "2026-12-03",
+      "verified_claim": "השרידים מתחת לפלאצו ספקי, Via di San Paolo alla Regola 16. הודעת סגירה זמנית לעבודות מ־1.8.2024 עדיין מופיעה."
+    },
+    {
+      "id": "FOSSGIS-FOOT",
+      "url": "https://routing.openstreetmap.de/",
+      "checked_at": "2026-12-05",
+      "verified_claim": "OSRM routed-foot results: pedestrian mode, geometry, modeled times and snap distances for legs 1, 2, 7 only. Provider did not return a dataset version. Not on-site access evidence."
+    },
+    {
+      "id": "GTFS-DEC05",
+      "url": "https://romamobilita.it/sites/default/files/rome_static_gtfs.zip",
+      "checked_at": "2026-12-05",
+      "verified_claim": "Sampled scheduled direct service and access walks for leg 2; not live arrival or visitor-date confirmation."
+    }
+  ],
+  "walking_total_m": 2649,
+  "walking_total_s": 2159,
+  "visit_total_minutes": 155,
+  "transit_total_s": 0,
+  "route_summary": "מטרסטוורה דרך מעבר Ponte Sisto, פיאצה פרנזה והרובע היהודי. מסיימים בנקודת תצפית חיצונית על תיאטרון מרקלוס, דרך רחובות העיר, מחוץ למעבר הארכאולוגי.",
+  "complexity": "ordinary",
+  "extended_checks": [],
+  "material_blockers": [
+    "במקטעים 1–2 יש לאמת בשטח או בתיעוד חזותי עדכני את רצף המעבר בכיכר סנט׳אג׳ידיו ואת נקודת העמידה. אישור בעל האתר אינו אימות שטח.",
+    "במקטע 7 יש להשלים ראיית רצף מדרכה וחציות וכן קו ראייה לתיאטרון מרקלוס מן הנקודה המאושרת; אין להסתמך על מעבר ארכאולוגי תלוי שעות.",
+    "נדרש קו ייחוס רגלי קצר ותקין עם ראיית גישה למקטעים 1, 2 ו־7, והכרעת Q4/Q5 לפני פרסום."
+  ],
+  "recheck_before_visit": [
+    "יש לבדוק שיפועים, אבני ריצוף, שפת מדרכה ושינויים זמניים בחציות. תכננו את המוזיאון כעצירה נפרדת.",
+    "זמינות זמנית של גישות Ponte Sisto, עבודות, שפת מדרכה וריצוף אבן.",
+    "ביקור נפרד במוזיאון דרך Via Catalana לפי זמינות ובידוק.",
+    "האינסולה של סן פאולו אלה רגולה: עצירה חיצונית בלבד. יש לוודא מרחב עמידה ציבורי פנוי ליד מספר 16."
+  ],
+  "maturity": "R2",
+  "independent_qa": "pending",
+  "human_approval": null,
+  "verification_method": "online",
+  "publication_status": "draft"
+}

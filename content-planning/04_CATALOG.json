@@ -357,7 +357,8 @@
         "ROUTE-0006",
         "ROUTE-0007",
         "ROUTE-0009",
-        "ROUTE-0021"
+        "ROUTE-0021",
+        "ROUTE-0010"
       ]
     }
   ],
@@ -2425,6 +2426,18 @@
       "url": "https://turismoroma.it/en/itineraries/rome-72-hours",
       "checked_at": "2026-12-03",
       "verified_claim": "Turismo Roma: Rome in 72 hours"
+    },
+    {
+      "id": "R0010-TOUR",
+      "url": "https://www.turismoroma.it/en/itineraries/rome-72-hours",
+      "checked_at": "2026-12-02",
+      "verified_claim": "Municipal itinerary provides context and places; not an assertion of the measured route."
+    },
+    {
+      "id": "R0010-FOOT",
+      "url": "https://routing.openstreetmap.de/",
+      "checked_at": "2026-12-05",
+      "verified_claim": "Pedestrian routing for three revised legs; recorded measurements do not establish current access."
     }
   ],
   "entries": [
@@ -10025,6 +10038,37 @@
         "יש להשלים ראיית רציפות וחצייה מקומית במקטע 4 ב־Corso del Rinascimento ליד Piazza delle Cinque Lune."
       ],
       "last_verified": "2026-12-03",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "ROUTE-0010",
+      "kind": "route",
+      "name_he": "מטרסטוורה לרובע היהודי דרך כיכר פרנזה",
+      "name": "Trastevere to the Jewish Quarter via Piazza Farnese",
+      "name_local": "Da Trastevere al Ghetto passando per Piazza Farnese",
+      "aliases": [],
+      "area": "Trastevere / Regola / Sant’Angelo",
+      "path": "80-Routes/routes/Trastevere-Jewish-Quarter.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "R0010-TOUR",
+        "R0010-FOOT"
+      ],
+      "scope_id": "routes",
+      "research_status": "partial",
+      "implementation_status": "implemented",
+      "maturity": "R2",
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "במקטעים 1–2 יש לאמת בשטח או בתיעוד חזותי עדכני את רצף המעבר בכיכר סנט׳אג׳ידיו ואת נקודת העמידה. אישור בעל האתר אינו אימות שטח.",
+        "במקטע 7 יש להשלים ראיית רצף מדרכה וחציות וכן קו ראייה לתיאטרון מרקלוס מן הנקודה המאושרת; אין להסתמך על מעבר ארכאולוגי תלוי שעות.",
+        "נדרש קו ייחוס רגלי קצר ותקין עם ראיית גישה למקטעים 1, 2 ו־7, והכרעת Q4/Q5 לפני פרסום."
+      ],
+      "last_verified": "2026-12-05",
       "species_group": null,
       "exceptional_species": false,
       "exception_reason": null

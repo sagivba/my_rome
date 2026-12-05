@@ -33,6 +33,51 @@ def check_squares_advisory(meta, body, lead):
             'ROUTE-0021: unexpected navigation, map marking or access tag')
 
 
+CITY_GUIDE_STOPS = (
+    '01-Destination/west/Piazza-Santa-Maria-Trastevere',
+    '01-Destination/west/Museo-di-Roma-Trastevere',
+    '01-Destination/center/Piazza-Farnese',
+    '01-Destination/center/Insula-San-Paolo-Regola',
+    '01-Destination/jewish/Turtle-Fountain',
+    '01-Destination/jewish/Portico-of-Octavia',
+    '01-Destination/jewish/Jewish-Museum',
+    '01-Destination/jewish/Theatre-of-Marcellus',
+)
+
+
+def check_city_guide(meta, body, lead):
+    """Check the Vienna-style guide exception without implying route verification."""
+    map_data = meta.get('route_map')
+    require(isinstance(map_data, dict) and map_data.get('verified') is False
+            and isinstance(map_data.get('stops'), list),
+            'ROUTE-0010: city guide cannot enable automatic directions')
+    segments = map_data.get('segments')
+    require(isinstance(segments, list) and len(segments) == 8
+            and all(isinstance(seg, dict) and isinstance(seg.get('points'), list)
+                    and len(seg['points']) >= 2
+                    and all(isinstance(pt, list) and len(pt) == 2
+                            and type(pt[0]) in (int, float) and -90 <= pt[0] <= 90
+                            and type(pt[1]) in (int, float) and -180 <= pt[1] <= 180
+                            for pt in seg['points']) for seg in segments)
+            and [i for i, seg in enumerate(segments) if seg.get('advisory') is True] == [0, 1, 2, 7],
+            'ROUTE-0010: city guide trace must distinguish uncertain legs')
+    require(segments[1]['points'][-1] == [41.891847, 12.470332]
+            and segments[2]['points'][0] == [41.891953, 12.470319]
+            and [41.891909, 12.470255] not in [point for seg in segments for point in seg['points']],
+            'ROUTE-0010: city guide trace must leave a gap at the west crossing')
+    stops = map_data['stops']
+    require(all(isinstance(s, dict) and isinstance(s.get('label'), str) and s['label'].strip()
+                and type(s.get('lat')) in (int, float) and -90 <= s['lat'] <= 90
+                and type(s.get('lon')) in (int, float) and -180 <= s['lon'] <= 180 for s in stops)
+            and tuple(s.get('page') for s in stops) == CITY_GUIDE_STOPS,
+            'ROUTE-0010: city guide stop order or point metadata invalid')
+    require('קו הליכה להמחשה' in lead and 'הרווח' in lead and 'פונטה סיסטו' in lead and 'אומדן לתכנון' in lead
+            and 'access-notice' in meta.get('tags', []),
+            'ROUTE-0010: city guide needs crossing warning and planning estimate')
+    require(not re.search(r'google\.[^/]+/maps/dir|google\.[^/]+/maps\?[^)\s]*dirflg|maps\.app\.goo\.gl|<\s*(?:iframe|script)\b|data-segments',body,re.I),
+            'ROUTE-0010: city guide cannot contain continuous directions or an embedded trace')
+
+
 def public_catalog(root):
     """Return the effective catalog, or None on a checkout without a release manifest."""
     manifest_path = root / MANIFEST
@@ -79,6 +124,8 @@ def public_catalog(root):
             if advisory == 'metro-c':
                 require('המעקף טרם אומת' in lead and 'התחילו בתחנה 3' in lead,
                         f'{eid}: missing access notice before map and navigation')
+            elif advisory == 'city-guide':
+                check_city_guide(meta, body, lead)
             else:
                 check_squares_advisory(meta, body, lead)
         else:

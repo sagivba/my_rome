@@ -1,0 +1,432 @@
+{
+  "checked_on": "2026-12-05",
+  "timezone": "Europe/Rome",
+  "feed": {
+    "source_url": "https://romamobilita.it/sistemi-e-tecnologie/open-data/",
+    "download_url": "https://romamobilita.it/sites/default/files/rome_static_gtfs.zip",
+    "sha256": "4a5c34f4b6020d8da7442c3b3cbd7ecf95d80d92afdaa2ea92d514ee67a682fe",
+    "zip_entry_date": "2026-12-05",
+    "scope": "planned service, not a live prediction"
+  },
+  "walking_access": {
+    "provider": "FOSSGIS OSRM pedestrian profile (OpenStreetMap)",
+    "endpoint": "https://routing.openstreetmap.de/routed-foot/table/v1/driving/",
+    "from_wgs84_lat_lon": [
+      41.889965,
+      12.46904
+    ],
+    "to_wgs84_lat_lon": [
+      41.895158,
+      12.470778
+    ],
+    "access_distance_method": "router matrix path distance plus raw endpoint snap distances (allowance, not surveyed connectors)",
+    "pace_m_s": 1.2,
+    "radius_m_per_end": 450,
+    "prefilter_stop_count": 31,
+    "boarding_stops": {
+      "20295": [
+        "MAMELI",
+        332.723225421
+      ],
+      "20323": [
+        "MAMELI",
+        334.61920347299997
+      ],
+      "70103": [
+        "LGT FARNESINA/TRILUSSA",
+        391.944339284
+      ]
+    },
+    "alighting_stops": {
+      "70044": [
+        "C.SO VITTORIO EMANUELE/S. A. DELLA VALLE",
+        365.043150891
+      ],
+      "70049": [
+        "C.SO VITTORIO EMANUELE/NAVONA",
+        336.81143689830003
+      ],
+      "70072": [
+        "CHIESA NUOVA",
+        408.900539224
+      ],
+      "70073": [
+        "C.SO VITTORIO EMANUELE/NAVONA",
+        278.07157443799997
+      ],
+      "70149": [
+        "LGT VALLATI/PETTINARI",
+        440.8704129859
+      ],
+      "70151": [
+        "LGT TEBALDI/ARMATA",
+        245.9704129858
+      ],
+      "71957": [
+        "LGT TEBALDI/PEROSI",
+        423.55249846
+      ]
+    }
+  },
+  "screen": {
+    "direct_only": true,
+    "max_wait_s": 1800,
+    "desirable_savings_s": 60,
+    "periods_sampled": 16,
+    "matches_within_access_limit": 0,
+    "extended_pair_test": "Vallati/Pettinari 70149 to Tebaldi/Armata 70151, deliberately screened beyond boarding foot-distance cap; about 488.5m plus 246.0m, no interchange."
+  },
+  "samples": [
+    {
+      "day": "20261205",
+      "start": "10:00:00",
+      "feed_service_ids": 363,
+      "direct_matches": 0,
+      "extended_pair_best": {
+        "total_s": 1079,
+        "route": "280",
+        "trip_id": "0#5506-9",
+        "board_id": "70149",
+        "board": "LGT VALLATI/PETTINARI",
+        "board_walk_m": 488.5,
+        "departure": "10:12:54",
+        "alight_id": "70151",
+        "alight": "LGT TEBALDI/ARMATA",
+        "alight_walk_m": 246.0,
+        "arrival": "10:14:34",
+        "waiting_s": 366,
+        "ride_s": 100
+      }
+    },
+    {
+      "day": "20261205",
+      "start": "11:00:00",
+      "feed_service_ids": 363,
+      "direct_matches": 0,
+      "extended_pair_best": {
+        "total_s": 839,
+        "route": "280",
+        "trip_id": "0#5508-10",
+        "board_id": "70149",
+        "board": "LGT VALLATI/PETTINARI",
+        "board_walk_m": 488.5,
+        "departure": "11:08:54",
+        "alight_id": "70151",
+        "alight": "LGT TEBALDI/ARMATA",
+        "alight_walk_m": 246.0,
+        "arrival": "11:10:34",
+        "waiting_s": 126,
+        "ride_s": 100
+      }
+    },
+    {
+      "day": "20261205",
+      "start": "13:00:00",
+      "feed_service_ids": 363,
+      "direct_matches": 0,
+      "extended_pair_best": {
+        "total_s": 841,
+        "route": "280",
+        "trip_id": "0#5509-4",
+        "board_id": "70149",
+        "board": "LGT VALLATI/PETTINARI",
+        "board_walk_m": 488.5,
+        "departure": "13:08:36",
+        "alight_id": "70151",
+        "alight": "LGT TEBALDI/ARMATA",
+        "alight_walk_m": 246.0,
+        "arrival": "13:10:36",
+        "waiting_s": 108,
+        "ride_s": 120
+      }
+    },
+    {
+      "day": "20261205",
+      "start": "15:00:00",
+      "feed_service_ids": 363,
+      "direct_matches": 0,
+      "extended_pair_best": {
+        "total_s": 807,
+        "route": "23",
+        "trip_id": "0#5496-11",
+        "board_id": "70149",
+        "board": "LGT VALLATI/PETTINARI",
+        "board_walk_m": 488.5,
+        "departure": "15:08:08",
+        "alight_id": "70151",
+        "alight": "LGT TEBALDI/ARMATA",
+        "alight_walk_m": 246.0,
+        "arrival": "15:10:02",
+        "waiting_s": 80,
+        "ride_s": 114
+      }
+    },
+    {
+      "day": "20261206",
+      "start": "10:00:00",
+      "feed_service_ids": 285,
+      "direct_matches": 0,
+      "extended_pair_best": {
+        "total_s": 759,
+        "route": "280",
+        "trip_id": "0#5755-9",
+        "board_id": "70149",
+        "board": "LGT VALLATI/PETTINARI",
+        "board_walk_m": 488.5,
+        "departure": "10:07:36",
+        "alight_id": "70151",
+        "alight": "LGT TEBALDI/ARMATA",
+        "alight_walk_m": 246.0,
+        "arrival": "10:09:14",
+        "waiting_s": 48,
+        "ride_s": 98
+      }
+    },
+    {
+      "day": "20261206",
+      "start": "11:00:00",
+      "feed_service_ids": 285,
+      "direct_matches": 0,
+      "extended_pair_best": {
+        "total_s": 1401,
+        "route": "280",
+        "trip_id": "0#5757-4",
+        "board_id": "70149",
+        "board": "LGT VALLATI/PETTINARI",
+        "board_walk_m": 488.5,
+        "departure": "11:17:54",
+        "alight_id": "70151",
+        "alight": "LGT TEBALDI/ARMATA",
+        "alight_walk_m": 246.0,
+        "arrival": "11:19:56",
+        "waiting_s": 666,
+        "ride_s": 122
+      }
+    },
+    {
+      "day": "20261206",
+      "start": "13:00:00",
+      "feed_service_ids": 285,
+      "direct_matches": 0,
+      "extended_pair_best": {
+        "total_s": 1123,
+        "route": "280",
+        "trip_id": "0#5757-6",
+        "board_id": "70149",
+        "board": "LGT VALLATI/PETTINARI",
+        "board_walk_m": 488.5,
+        "departure": "13:13:12",
+        "alight_id": "70151",
+        "alight": "LGT TEBALDI/ARMATA",
+        "alight_walk_m": 246.0,
+        "arrival": "13:15:18",
+        "waiting_s": 384,
+        "ride_s": 126
+      }
+    },
+    {
+      "day": "20261206",
+      "start": "15:00:00",
+      "feed_service_ids": 285,
+      "direct_matches": 0,
+      "extended_pair_best": {
+        "total_s": 1131,
+        "route": "23",
+        "trip_id": "0#5748-10",
+        "board_id": "70149",
+        "board": "LGT VALLATI/PETTINARI",
+        "board_walk_m": 488.5,
+        "departure": "15:13:34",
+        "alight_id": "70151",
+        "alight": "LGT TEBALDI/ARMATA",
+        "alight_walk_m": 246.0,
+        "arrival": "15:15:26",
+        "waiting_s": 406,
+        "ride_s": 112
+      }
+    },
+    {
+      "day": "20261207",
+      "start": "10:00:00",
+      "feed_service_ids": 33,
+      "direct_matches": 0,
+      "extended_pair_best": {
+        "total_s": 1271,
+        "route": "23",
+        "trip_id": "1#1108-6",
+        "board_id": "70149",
+        "board": "LGT VALLATI/PETTINARI",
+        "board_walk_m": 488.5,
+        "departure": "10:15:32",
+        "alight_id": "70151",
+        "alight": "LGT TEBALDI/ARMATA",
+        "alight_walk_m": 246.0,
+        "arrival": "10:17:46",
+        "waiting_s": 524,
+        "ride_s": 134
+      }
+    },
+    {
+      "day": "20261207",
+      "start": "11:00:00",
+      "feed_service_ids": 33,
+      "direct_matches": 0,
+      "extended_pair_best": {
+        "total_s": 971,
+        "route": "23",
+        "trip_id": "1#1097-8",
+        "board_id": "70149",
+        "board": "LGT VALLATI/PETTINARI",
+        "board_walk_m": 488.5,
+        "departure": "11:10:32",
+        "alight_id": "70151",
+        "alight": "LGT TEBALDI/ARMATA",
+        "alight_walk_m": 246.0,
+        "arrival": "11:12:46",
+        "waiting_s": 224,
+        "ride_s": 134
+      }
+    },
+    {
+      "day": "20261207",
+      "start": "13:00:00",
+      "feed_service_ids": 33,
+      "direct_matches": 0,
+      "extended_pair_best": {
+        "total_s": 935,
+        "route": "23",
+        "trip_id": "1#1097-10",
+        "board_id": "70149",
+        "board": "LGT VALLATI/PETTINARI",
+        "board_walk_m": 488.5,
+        "departure": "13:10:06",
+        "alight_id": "70151",
+        "alight": "LGT TEBALDI/ARMATA",
+        "alight_walk_m": 246.0,
+        "arrival": "13:12:10",
+        "waiting_s": 198,
+        "ride_s": 124
+      }
+    },
+    {
+      "day": "20261207",
+      "start": "15:00:00",
+      "feed_service_ids": 33,
+      "direct_matches": 0,
+      "extended_pair_best": {
+        "total_s": 755,
+        "route": "23",
+        "trip_id": "1#1097-12",
+        "board_id": "70149",
+        "board": "LGT VALLATI/PETTINARI",
+        "board_walk_m": 488.5,
+        "departure": "15:07:06",
+        "alight_id": "70151",
+        "alight": "LGT TEBALDI/ARMATA",
+        "alight_walk_m": 246.0,
+        "arrival": "15:09:10",
+        "waiting_s": 18,
+        "ride_s": 124
+      }
+    },
+    {
+      "day": "20261209",
+      "start": "10:00:00",
+      "feed_service_ids": 32,
+      "direct_matches": 0,
+      "extended_pair_best": {
+        "total_s": 1271,
+        "route": "23",
+        "trip_id": "1#1108-6",
+        "board_id": "70149",
+        "board": "LGT VALLATI/PETTINARI",
+        "board_walk_m": 488.5,
+        "departure": "10:15:32",
+        "alight_id": "70151",
+        "alight": "LGT TEBALDI/ARMATA",
+        "alight_walk_m": 246.0,
+        "arrival": "10:17:46",
+        "waiting_s": 524,
+        "ride_s": 134
+      }
+    },
+    {
+      "day": "20261209",
+      "start": "11:00:00",
+      "feed_service_ids": 32,
+      "direct_matches": 0,
+      "extended_pair_best": {
+        "total_s": 971,
+        "route": "23",
+        "trip_id": "1#1097-8",
+        "board_id": "70149",
+        "board": "LGT VALLATI/PETTINARI",
+        "board_walk_m": 488.5,
+        "departure": "11:10:32",
+        "alight_id": "70151",
+        "alight": "LGT TEBALDI/ARMATA",
+        "alight_walk_m": 246.0,
+        "arrival": "11:12:46",
+        "waiting_s": 224,
+        "ride_s": 134
+      }
+    },
+    {
+      "day": "20261209",
+      "start": "13:00:00",
+      "feed_service_ids": 32,
+      "direct_matches": 0,
+      "extended_pair_best": {
+        "total_s": 935,
+        "route": "23",
+        "trip_id": "1#1097-10",
+        "board_id": "70149",
+        "board": "LGT VALLATI/PETTINARI",
+        "board_walk_m": 488.5,
+        "departure": "13:10:06",
+        "alight_id": "70151",
+        "alight": "LGT TEBALDI/ARMATA",
+        "alight_walk_m": 246.0,
+        "arrival": "13:12:10",
+        "waiting_s": 198,
+        "ride_s": 124
+      }
+    },
+    {
+      "day": "20261209",
+      "start": "15:00:00",
+      "feed_service_ids": 32,
+      "direct_matches": 0,
+      "extended_pair_best": {
+        "total_s": 755,
+        "route": "23",
+        "trip_id": "1#1097-12",
+        "board_id": "70149",
+        "board": "LGT VALLATI/PETTINARI",
+        "board_walk_m": 488.5,
+        "departure": "15:07:06",
+        "alight_id": "70151",
+        "alight": "LGT TEBALDI/ARMATA",
+        "alight_walk_m": 246.0,
+        "arrival": "15:09:10",
+        "waiting_s": 18,
+        "ride_s": 124
+      }
+    }
+  ],
+  "conclusion": {
+    "status": "no_practical_alternative",
+    "extended_pair_fastest_s": 755,
+    "extended_pair_slowest_best_s": 1401,
+    "walk_baseline_provisional_m": 889,
+    "walk_baseline_provisional_s": 741,
+    "limitations": "Scheduled samples only; connection and temporary service conditions not verified in the field; rerun if route measurement, departure date, or local service changes."
+  },
+  "final_foot_comparison": {
+    "distance_m": 832.0,
+    "provider_seconds": 665.1,
+    "fastest_sampled_direct_beyond_access_threshold_seconds": 755,
+    "fastest_sampled_direct_extra_seconds_vs_foot": 89.9,
+    "note": "Walking provider time compared to walking access at planning pace plus timetable wait and ride. Results are a date-limited sample, not live."
+  }
+}

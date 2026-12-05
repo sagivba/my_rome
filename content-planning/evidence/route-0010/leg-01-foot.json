@@ -1,0 +1,428 @@
+{
+  "version": 1,
+  "status": "ok",
+  "leg": 1,
+  "units": {
+    "distance": "m",
+    "duration": "s"
+  },
+  "mode": "walking",
+  "checked_at": "2026-12-05",
+  "source_ref": "FOSSGIS-FOOT",
+  "provider": "FOSSGIS OSRM routed-foot",
+  "dataset": "OpenStreetMap; provider did not expose data_version in these responses",
+  "synthetic": false,
+  "request_url": "https://routing.openstreetmap.de/routed-foot/route/v1/foot/12.4705225,41.8893961;12.46904,41.889965?overview=full&geometries=geojson&steps=true",
+  "via_positions": [],
+  "chosen": {
+    "profile": "foot",
+    "requested_positions": [
+      [
+        12.4705225,
+        41.8893961
+      ],
+      [
+        12.46904,
+        41.889965
+      ]
+    ],
+    "response": {
+      "code": "Ok",
+      "routes": [
+        {
+          "legs": [
+            {
+              "steps": [
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "entry": [
+                        true
+                      ],
+                      "bearings": [
+                        359
+                      ],
+                      "location": [
+                        12.470523,
+                        41.889396
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.470523,
+                        41.889396
+                      ],
+                      [
+                        12.470515,
+                        41.889727
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 359,
+                    "bearing_before": 0,
+                    "location": [
+                      12.470523,
+                      41.889396
+                    ],
+                    "type": "depart"
+                  },
+                  "name": "Piazza di Santa Maria in Trastevere",
+                  "mode": "walking",
+                  "weight": 3.06,
+                  "duration": 29.4,
+                  "distance": 36.8
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 2,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        90,
+                        180,
+                        270
+                      ],
+                      "location": [
+                        12.470515,
+                        41.889727
+                      ]
+                    },
+                    {
+                      "out": 2,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        0,
+                        90,
+                        270
+                      ],
+                      "location": [
+                        12.470216,
+                        41.889748
+                      ]
+                    },
+                    {
+                      "out": 1,
+                      "in": 0,
+                      "entry": [
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        90,
+                        270
+                      ],
+                      "location": [
+                        12.46996,
+                        41.889766
+                      ]
+                    },
+                    {
+                      "out": 2,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        0,
+                        90,
+                        270
+                      ],
+                      "location": [
+                        12.469657,
+                        41.889783
+                      ]
+                    },
+                    {
+                      "out": 4,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true,
+                        true,
+                        true,
+                        true
+                      ],
+                      "bearings": [
+                        45,
+                        75,
+                        165,
+                        225,
+                        240,
+                        345
+                      ],
+                      "location": [
+                        12.469196,
+                        41.889743
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.470515,
+                        41.889727
+                      ],
+                      [
+                        12.470216,
+                        41.889748
+                      ],
+                      [
+                        12.46996,
+                        41.889766
+                      ],
+                      [
+                        12.469657,
+                        41.889783
+                      ],
+                      [
+                        12.469488,
+                        41.889789
+                      ],
+                      [
+                        12.469405,
+                        41.88979
+                      ],
+                      [
+                        12.469313,
+                        41.889772
+                      ],
+                      [
+                        12.469196,
+                        41.889743
+                      ],
+                      [
+                        12.469125,
+                        41.889718
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 274,
+                    "bearing_before": 358,
+                    "location": [
+                      12.470515,
+                      41.889727
+                    ],
+                    "modifier": "left",
+                    "type": "continue"
+                  },
+                  "name": "Piazza di Santa Maria in Trastevere",
+                  "mode": "walking",
+                  "weight": 10.51,
+                  "duration": 93.6,
+                  "distance": 117.1
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 3,
+                      "in": 0,
+                      "entry": [
+                        false,
+                        true,
+                        true,
+                        true
+                      ],
+                      "bearings": [
+                        60,
+                        105,
+                        240,
+                        345
+                      ],
+                      "location": [
+                        12.469125,
+                        41.889718
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.469125,
+                        41.889718
+                      ],
+                      [
+                        12.469112,
+                        41.889739
+                      ],
+                      [
+                        12.46901,
+                        41.889957
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 338,
+                    "bearing_before": 244,
+                    "location": [
+                      12.469125,
+                      41.889718
+                    ],
+                    "modifier": "right",
+                    "type": "turn"
+                  },
+                  "name": "Piazza di Sant'Egidio",
+                  "mode": "walking",
+                  "weight": 2.35,
+                  "duration": 22.7,
+                  "distance": 28.2
+                },
+                {
+                  "intersections": [
+                    {
+                      "in": 0,
+                      "entry": [
+                        true
+                      ],
+                      "bearings": [
+                        161
+                      ],
+                      "location": [
+                        12.46901,
+                        41.889957
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.46901,
+                        41.889957
+                      ],
+                      [
+                        12.46901,
+                        41.889957
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 0,
+                    "bearing_before": 341,
+                    "location": [
+                      12.46901,
+                      41.889957
+                    ],
+                    "type": "arrive"
+                  },
+                  "name": "Piazza di Sant'Egidio",
+                  "mode": "walking",
+                  "weight": 0,
+                  "duration": 0,
+                  "distance": 0
+                }
+              ],
+              "weight": 15.92,
+              "summary": "Piazza di Santa Maria in Trastevere, Via della Paglia",
+              "duration": 145.7,
+              "distance": 182.1
+            }
+          ],
+          "weight_name": "routability",
+          "geometry": {
+            "coordinates": [
+              [
+                12.470523,
+                41.889396
+              ],
+              [
+                12.470515,
+                41.889727
+              ],
+              [
+                12.470216,
+                41.889748
+              ],
+              [
+                12.46996,
+                41.889766
+              ],
+              [
+                12.469657,
+                41.889783
+              ],
+              [
+                12.469488,
+                41.889789
+              ],
+              [
+                12.469405,
+                41.88979
+              ],
+              [
+                12.469313,
+                41.889772
+              ],
+              [
+                12.469196,
+                41.889743
+              ],
+              [
+                12.469125,
+                41.889718
+              ],
+              [
+                12.469112,
+                41.889739
+              ],
+              [
+                12.46901,
+                41.889957
+              ]
+            ],
+            "type": "LineString"
+          },
+          "weight": 15.92,
+          "duration": 145.7,
+          "distance": 182.1
+        }
+      ],
+      "waypoints": [
+        {
+          "hint": "iIhwh4qIcIddAAAAAAAAAAAAAAAAAAAAulczQQAAAAAAAAAAAAAAAFoAAAAAAAAAAAAAAAAAAAB4AAAA-0i-AHQufwL7SL4AdC5_AgAA_xAAAAAAi4hwh5GIcIcAAAAAMgEAAAAAAAAAAAAAAAAAAPEUE0IAAAAAAAAAAAAAAAAmAQAAAAAAAAAAAAB4AAAA-0i-AHQufwL7SL4AdC5_AgAAbxYAAAAAhYhwh4mIcIc_AAAAAAAAAAAAAAAAAAAADA7yQAAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAAAAAAB4AAAA-0i-AHQufwL7SL4AdC5_AgAAPwAAAAAA",
+          "location": [
+            12.470523,
+            41.889396
+          ],
+          "name": "Piazza di Santa Maria in trastevere / Piazza di Santa Maria in Trastevere / Piazza di Santa Maria in Trastevere",
+          "distance": 0
+        },
+        {
+          "hint": "_DERhpn7Z4lCAAAA1gAAADUBAAAVAAAA_RkAQb01zUE7ChVCg3skQD8AAADOAAAAKwEAABUAAAB4AAAAEkO-AKUwfwIwQ74ArTB_Ag4ADwoAAAAA",
+          "location": [
+            12.46901,
+            41.889957
+          ],
+          "name": "Piazza di Sant'Egidio",
+          "distance": 2.644153939
+        }
+      ]
+    }
+  },
+  "shortest": null,
+  "route_sha256": "d1c2dc08e5f712877f71074b4fcaafe041ae69289efe0241a3cabfc5b80acc16"
+}
