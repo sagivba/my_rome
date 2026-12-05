@@ -30,6 +30,16 @@ def trastevere_city_guide(entry):
             and bool(entry.get('gaps')))
 
 
+def vatican_city_guide(entry):
+    """Allow only the reviewed ROUTE-0014 guide; do not verify continuous walking."""
+    return (entry.get('id') == 'ROUTE-0014'
+            and entry.get('kind') == 'route'
+            and entry.get('path') == '80-Routes/routes/Vatican-Castel-Sant-Angelo.md'
+            and entry.get('implementation_status') == 'implemented'
+            and entry.get('maturity') == 'R2'
+            and any(gap.startswith('Q4 PIAZZA-PIA:') for gap in entry.get('gaps', [])))
+
+
 def segmented_advisory(entry):
     """Do not waive normal route gates for any other catalog item."""
     if imperial_rome_advisory(entry):
@@ -38,4 +48,6 @@ def segmented_advisory(entry):
         return 'corso-rinascimento'
     if trastevere_city_guide(entry):
         return 'city-guide'
+    if vatican_city_guide(entry):
+        return 'vatican-city-guide'
     return None

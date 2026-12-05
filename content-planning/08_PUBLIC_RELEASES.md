@@ -17,3 +17,7 @@
 ## מדריך ביקור עירוני: מטרסטוורה לרובע היהודי (ROUTE-0010)
 
 מדריך תחנות במודל וינה: שמונה תחנות במפה עם קו מדוד להמחשה, מקטעים מסופקים מקווקווים, רווח בגישה המערבית לפונטה סיסטו ואומדן הליכה. החיבורים שבבדיקה, ובהם גישת פונטה סיסטו מכיוון טרסטוורה, אינם מוצגים כהוראת הליכה או כקישור ניווט. הפרסום המוצע הוא של מדריך הביקור בלבד. התוואי המדוד, מלוא הראיות וממצאי הגישה נשמרים בנפרד; R2 וסטטוס Q4/Q5 של התוואי הרציף נשארים ללא שינוי. חריגי הפרסום של רומא הקיסרית וכיכרות מרכז רומא אינם משתנים.
+
+### ROUTE-0014 — Vatican city guide
+
+Scope: the four-stop visitor guide only, with a discontinuous illustrative map and two bounded walking links. The Piazza Pia connection is excluded from navigation; Viale Ceccarelli garden access and Passetto are not pedestrian shortcuts. The R2 research and Q4/Q5 gaps remain open. This separately named exception neither changes the existing Trastevere guard nor approves continuous navigation. See `evidence/route-0014/REVIEW.md`.
