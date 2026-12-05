@@ -70,6 +70,37 @@ def check_reviewed_route_buttons():
         print(f'Reviewed walking buttons: {slug}: {len(expected)}')
 
 
+class PrimaryMenuLinks(HTMLParser):
+    """Collect links from each primary menu in the rendered homepage."""
+
+    def __init__(self):
+        super().__init__()
+        self.menu = None
+        self.links = {"mobile": [], "desktop": []}
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "nav":
+            classes = (attrs.get("class") or "").split()
+            self.menu = next((mode for mode in self.links
+                              if f"primary-navigation--{mode}" in classes), None)
+        if tag == "a" and self.menu:
+            self.links[self.menu].append(attrs.get("href"))
+
+    def handle_endtag(self, tag):
+        if tag == "nav":
+            self.menu = None
+
+
+def check_route_menu():
+    menu = PrimaryMenuLinks()
+    menu.feed((ROOT / OUTPUT / "index.html").read_text(encoding="utf-8"))
+    for mode, links in menu.links.items():
+        if "./00-index/routes" not in links:
+            raise ValueError(f"The walking routes index is missing from the {mode} primary menu")
+    print("Walking routes index is linked from the mobile and desktop menus")
+
+
 def check_build():
     repository = os.environ.get('GITHUB_REPOSITORY', 'example/travel')
     owner, name = repository.split('/', 1)
@@ -120,6 +151,7 @@ def check_build():
         run_cli('check-build', '--output', OUTPUT, '--base-url', f'https://{base_url}/',
                 '--draft-canary', draft, '--private-canary', private)
         check_reviewed_route_buttons()
+    check_route_menu()
 
 
 if __name__ == '__main__':
