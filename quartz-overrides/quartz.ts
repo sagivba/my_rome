@@ -7,7 +7,6 @@ import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/conf
 import { FilePath, slugifyFilePath } from "./quartz/util/path"
 import PrimaryNavigation from "./quartz/components/PrimaryNavigation"
 import RouteMap from "./quartz/components/RouteMap"
-import { LegacyRouteButtons } from "./quartz/plugins/transformers/legacyRouteButtons"
 import VisitStatus from "./quartz/components/VisitStatus"
 import { SuppressDuplicateTitle } from "./quartz/plugins/transformers/suppressDuplicateTitle"
 import IdentityHome from "./quartz/components/IdentityHome"
@@ -37,7 +36,6 @@ const config = await loadQuartzConfig({
   baseUrl: process.env.QUARTZ_BASE_URL ?? siteIdentity.baseUrl,
 })
 config.plugins.transformers.splice(1, 0, SuppressDuplicateTitle())
-config.plugins.transformers.push(LegacyRouteButtons())
 
 const baseLayout = await loadQuartzLayout()
 const beforeBody = baseLayout.defaults.beforeBody ?? []

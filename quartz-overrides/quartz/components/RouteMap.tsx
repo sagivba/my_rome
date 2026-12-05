@@ -20,7 +20,7 @@ const googleDirectionsUrl = (stops: MapStop[]) => {
   return `https://www.google.com/maps/dir/?${params}`
 }
 
-const RouteMap: QuartzComponent = ({ fileData, allFiles, tree }: QuartzComponentProps) => {
+const RouteMap: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps) => {
   const map = fileData.frontmatter?.route_map as RouteMapData | undefined
   const stops = map?.stops?.filter((stop) => stop.label && Number.isFinite(stop.lat) && Number.isFinite(stop.lon))
   if (!stops || stops.length < 2) return null
@@ -40,7 +40,7 @@ const RouteMap: QuartzComponent = ({ fileData, allFiles, tree }: QuartzComponent
 
   const segments: MapStop[][] = []
   const automaticNavigation = verified !== false && !hasAdvisory && !fileData.frontmatter?.route_access_notice
-  const reviewedLinks = automaticNavigation ? [] : reviewedWalkingLinks(tree)
+  const reviewedLinks = automaticNavigation ? [] : reviewedWalkingLinks(fileData.frontmatter?.route_reviewed_walking_links)
   if (automaticNavigation) {
     for (let start = 0; start < stops.length - 1; start += 4) {
       segments.push(stops.slice(start, start + 5))
