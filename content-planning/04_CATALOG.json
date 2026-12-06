@@ -361,7 +361,8 @@
         "ROUTE-0010",
         "ROUTE-0014",
         "ROUTE-0022",
-        "ROUTE-0023"
+        "ROUTE-0023",
+        "ROUTE-0024"
       ]
     }
   ],
@@ -10223,6 +10224,43 @@
         "Q4/Q5: extension entrance and access unresolved; station-only visitor guide, 1.218 km core. Owner approved publication."
       ],
       "last_verified": "2026-12-05",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "ROUTE-0024",
+      "kind": "route",
+      "name_he": "וילה בורגזה — מאמנות לטבע",
+      "name": "Villa Borghese - Art and Natural History",
+      "name_local": "Villa Borghese — dall’arte alla natura",
+      "aliases": [],
+      "area": "Villa Borghese / Parioli",
+      "path": "80-Routes/routes/Villa-Borghese-Art-and-Nature.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "SRC-CENTRAL-ROME-OSM",
+        "SRC-0046",
+        "SRC-0197",
+        "SRC-0198",
+        "SRC-0189",
+        "SRC-0190",
+        "SRC-0047",
+        "SRC-0201",
+        "SRC-0202"
+      ],
+      "scope_id": "routes",
+      "research_status": "partial",
+      "implementation_status": "implemented",
+      "maturity": "R1",
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "Q4 ARANCIERA: gate opening and independent raw OSM node verification pending; map gap at gate.",
+        "Q4/Q5: visitor guide only; zoology sidewalk candidate; no continuous navigation."
+      ],
+      "last_verified": "2026-12-06",
       "species_group": null,
       "exceptional_species": false,
       "exception_reason": null

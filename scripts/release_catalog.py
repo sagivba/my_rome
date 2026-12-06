@@ -164,6 +164,44 @@ def check_caracalla_city_guide(meta, body, lead):
             'ROUTE-0023: navigation links not approved')
 
 
+def check_borghese_city_guide(meta, body, lead):
+    """Keep the reconstructed gate gap out of the visitor guide trace."""
+    data = meta.get('route_map')
+    require(isinstance(data, dict) and data.get('verified') is False
+            and not meta.get('route_reviewed_walking_links'),
+            'ROUTE-0024: unverified map required')
+    expected = (
+        ('01-Destination/north/Villa-Borghese', 41.9144133, 12.4822837),
+        ('01-Destination/north/Carlo-Bilotti', 41.9135016, 12.4836658),
+        ('01-Destination/north/Pietro-Canonica', 41.9148855, 12.4868968),
+        ('01-Destination/north/Borghese-Gallery', 41.9140384, 12.4920157),
+        ('01-Destination/north/Museo-Zoologia', 41.9193739, 12.4886889),
+    )
+    stops = data.get('stops')
+    require(isinstance(stops, list) and all(isinstance(s, dict) and s.get('label') for s in stops)
+            and tuple((s.get('page'), s.get('lat'), s.get('lon')) for s in stops) == expected,
+            'ROUTE-0024: unexpected stop order or coordinates')
+    segments = data.get('segments')
+    require(isinstance(segments, list) and len(segments) == 5
+            and all(isinstance(s, dict) and s.get('advisory') is True
+                    and isinstance(s.get('points'), list) and len(s['points']) >= 2
+                    and all(isinstance(p, list) and len(p) == 2
+                            and type(p[0]) in (int, float) and -90 <= p[0] <= 90
+                            and type(p[1]) in (int, float) and -180 <= p[1] <= 180
+                            for p in s['points']) for s in segments),
+            'ROUTE-0024: advisory segments required')
+    require(segments[1]['points'][-1] == [41.9130146, 12.4844653]
+            and segments[2]['points'][0] == [41.9127276, 12.4849483]
+            and [41.9128513, 12.4847395] not in [p for s in segments for p in s['points']],
+            'ROUTE-0024: gate gap must remain open')
+    require(all(s in lead for s in ('לא הוראת ניווט', 'רווח', 'פתיחת השער טרם אומתה'))
+            and 'access-notice' in meta.get('tags', []), 'ROUTE-0024: missing access warning')
+    for _, lat, lon in expected:
+        body = body.replace(f'https://www.google.com/maps/search/?api=1&query={lat},{lon}', '', 1)
+    require(not re.search(r'google\.[^\s/]+/maps|maps\.app\.goo\.gl|goo\.gl/maps|maps\.google\.|<iframe|<script|data-segments', body, re.I),
+            'ROUTE-0024: navigation links not approved')
+
+
 def public_catalog(root):
     """Return the effective catalog, or None on a checkout without a release manifest."""
     manifest_path = root / MANIFEST
@@ -218,6 +256,8 @@ def public_catalog(root):
                 check_trevi_city_guide(meta, body, lead)
             elif advisory == 'caracalla-city-guide':
                 check_caracalla_city_guide(meta, body, lead)
+            elif advisory == 'borghese-city-guide':
+                check_borghese_city_guide(meta, body, lead)
             else:
                 check_squares_advisory(meta, body, lead)
         else:

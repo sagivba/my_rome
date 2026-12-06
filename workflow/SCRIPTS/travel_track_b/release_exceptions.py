@@ -61,6 +61,16 @@ def caracalla_city_guide(entry):
             and any(gap.startswith('Q4 CARACALLA:') for gap in entry.get('gaps', [])))
 
 
+def borghese_city_guide(entry):
+    """Owner-approved R07 visitor guide only; no continuous walking approval."""
+    return (entry.get('id') == 'ROUTE-0024'
+            and entry.get('kind') == 'route'
+            and entry.get('path') == '80-Routes/routes/Villa-Borghese-Art-and-Nature.md'
+            and entry.get('implementation_status') == 'implemented'
+            and entry.get('maturity') == 'R1'
+            and any(gap.startswith('Q4 ARANCIERA:') for gap in entry.get('gaps', [])))
+
+
 def segmented_advisory(entry):
     """Do not waive normal route gates for any other catalog item."""
     if imperial_rome_advisory(entry):
@@ -75,4 +85,6 @@ def segmented_advisory(entry):
         return 'trevi-city-guide'
     if caracalla_city_guide(entry):
         return 'caracalla-city-guide'
+    if borghese_city_guide(entry):
+        return 'borghese-city-guide'
     return None
