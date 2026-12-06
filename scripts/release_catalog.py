@@ -139,7 +139,7 @@ def check_trevi_city_guide(meta, body, lead):
 
 
 def check_caracalla_city_guide(meta, body, lead):
-    """Require station-only map; allow only the two optional location links."""
+    """Require station-only map and exactly one separately reviewed walking link."""
     data = meta.get('route_map')
     require(isinstance(data, dict) and data.get('verified') is False
             and data.get('segments') == [] and not meta.get('route_reviewed_walking_links'),
@@ -147,7 +147,7 @@ def check_caracalla_city_guide(meta, body, lead):
     expected = (
         ('01-Destination/ancient/Circus-Maximus', 41.8879397, 12.4832728),
         ('01-Destination/ancient/Circus-Maximus', 41.8843258, 12.4886518),
-        ('01-Destination/ancient/Baths-of-Caracalla', 41.8812817, 12.4926164),
+        ('01-Destination/ancient/Baths-of-Caracalla', 41.8806379, 12.4923655),
     )
     stops = data.get('stops')
     require(isinstance(stops, list) and all(isinstance(s, dict) and s.get('label') for s in stops)
@@ -155,6 +155,10 @@ def check_caracalla_city_guide(meta, body, lead):
             'ROUTE-0023: unexpected stop order or coordinates')
     require(all(s in lead for s in ('לא הוראת ניווט', 'תחנות בלבד', 'טרם אומתו', 'ההרחבה'))
             and 'access-notice' in meta.get('tags', []), 'ROUTE-0023: missing access warning')
+    approved = 'https://www.google.com/maps/dir/?api=1&origin=41.8843258%2C12.4886518&destination=41.8806379%2C12.4923655&travelmode=walking'
+    walking_links = re.findall(r'https://www\.google\.com/maps/dir/\?[^)\s]+', body)
+    require(walking_links == [approved], 'ROUTE-0023: navigation links not approved')
+    body = body.replace(approved, '', 1)
     for url in (
         'https://www.google.com/maps/search/?api=1&query=41.8775933,12.4986702',
         'https://www.google.com/maps/search/?api=1&query=41.8774116,12.4988005',
