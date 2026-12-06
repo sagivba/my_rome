@@ -218,6 +218,38 @@ class ReleaseCatalogTests(unittest.TestCase):
             with self.assertRaisesRegex(Invalid, 'navigation links not approved'):
                 public_catalog(root)
 
+    def test_borghese_guide_advisory_exception(self):
+        with self.fixture() as (root, catalog, manifest, _):
+            path = '80-Routes/routes/Villa-Borghese-Art-and-Nature.md'
+            entry = dict(id='ROUTE-0024', kind='route', path=path,
+                         implementation_status='implemented', publication_status='draft',
+                         maturity='R1', gaps=['Q4 ARANCIERA: unverified'])
+            catalog.write_text(json.dumps({'entries': [entry]}))
+            note = root / path
+            note.parent.mkdir(parents=True)
+            text = (ROOT / path).read_text(encoding='utf-8')
+
+            def save(value):
+                note.write_text(value, encoding='utf-8')
+                manifest.write_text(json.dumps({'schema_version': 1, 'entries': [
+                    {'id': entry['id'], 'sha256': sha256(value.encode()).hexdigest()},
+                ]}))
+
+            save(text)
+            out = public_catalog(root)['entries'][0]
+            self.assertEqual(out['publication_status'], 'published')
+            self.assertEqual(out['maturity'], 'R1')
+            self.assertEqual(out['gaps'], entry['gaps'])
+            save(text.replace('verified: false', 'verified: true'))
+            with self.assertRaisesRegex(Invalid, 'unverified map'):
+                public_catalog(root)
+            save(text.replace('41.9130146', '41.9130147'))
+            with self.assertRaisesRegex(Invalid, 'gate gap'):
+                public_catalog(root)
+            save(text + '\n[walking](https://www.google.com/maps/dir/?api=1)\n')
+            with self.assertRaisesRegex(Invalid, 'navigation links not approved'):
+                public_catalog(root)
+
     def test_missing_manifest_rejects_public_stub(self):
         with self.fixture() as (root, _, manifest, _):
             manifest.unlink()
