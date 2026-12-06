@@ -18,10 +18,10 @@
         </Point>
       </Placemark>
       <Placemark>
-        <name>3. מרחצאות קרקלה — מדרכה מועמדת</name>
-        <description>נקודת תצפית מוצעת, לא שער כניסה מאומת.</description>
+        <name>3. מרחצאות קרקלה — קופת הכרטיסים</name>
+        <description>קופת הכרטיסים לפי Google Maps; הסמן מציין מיקום בלבד.</description>
         <Point>
-          <coordinates>12.4926164,41.8812817,0</coordinates>
+          <coordinates>12.4923655,41.8806379,0</coordinates>
         </Point>
       </Placemark>
     </Folder>
