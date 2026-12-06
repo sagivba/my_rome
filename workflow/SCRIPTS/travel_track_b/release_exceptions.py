@@ -52,7 +52,7 @@ def trevi_city_guide(entry):
 
 
 def caracalla_city_guide(entry):
-    """Owner-approved station-only R06 visitor guide, not continuous navigation."""
+    """Owner-approved R06 station map with one reviewed walking link, not continuous navigation."""
     return (entry.get('id') == 'ROUTE-0023'
             and entry.get('kind') == 'route'
             and entry.get('path') == '80-Routes/routes/Circus-Maximus-Caracalla.md'
