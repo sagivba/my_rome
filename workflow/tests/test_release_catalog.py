@@ -214,6 +214,13 @@ class ReleaseCatalogTests(unittest.TestCase):
             save(text.replace('verified: false', 'verified: true'))
             with self.assertRaisesRegex(Invalid, 'station-only'):
                 public_catalog(root)
+            approved = 'https://www.google.com/maps/dir/?api=1&origin=41.8843258%2C12.4886518&destination=41.8806379%2C12.4923655&travelmode=walking'
+            save(text.replace(approved, ''))
+            with self.assertRaisesRegex(Invalid, 'navigation links not approved'):
+                public_catalog(root)
+            save(text.replace('41.8806379', '41.8812817', 1))
+            with self.assertRaisesRegex(Invalid, 'unexpected stop order'):
+                public_catalog(root)
             save(text + '\n[walking](https://www.google.com/maps/dir/?api=1)\n')
             with self.assertRaisesRegex(Invalid, 'navigation links not approved'):
                 public_catalog(root)
