@@ -903,3 +903,24 @@ images:
   license: Original project artwork, cleared for use in the guide; no third-party
     attribution required.
   verification_date: '2026-12-04'
+- page: 01-Destination/west/Piazza-Santa-Maria-Trastevere.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/d/de/Santa_Maria_in_Trastevere_fountain.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Santa_Maria_in_Trastevere_fountain.jpg
+  creator: Jensens
+  license: Public Domain
+  license_url: https://commons.wikimedia.org/wiki/File:Santa_Maria_in_Trastevere_fountain.jpg#Licensing
+  verification_date: '2026-12-05'
+- page: 01-Destination/west/Museo-di-Roma-Trastevere.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/3/39/Museo_di_Roma_in_Trastevere.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Museo_di_Roma_in_Trastevere.jpg
+  creator: Jensens
+  license: Public Domain
+  license_url: https://commons.wikimedia.org/wiki/File:Museo_di_Roma_in_Trastevere.jpg#Licensing
+  verification_date: '2026-12-05'
+- page: 01-Destination/jewish/Jewish-Museum.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/8/8b/Jewish_Museum_%28Rome%29.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Jewish_Museum_%28Rome%29.jpg
+  creator: Cats' photos
+  license: CC0 1.0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  verification_date: '2026-12-05'

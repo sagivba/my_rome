@@ -28,3 +28,7 @@ Next: resolve Q1-0025, 0026, 0027 and 0031; independent review. Do not redo reso
 ## 2026-12-05 — 05D: פולקלור ושימושים מסורתיים
 
 הושוותה חבילת המחקר ל־19 מזהי המינים הקיימים. הוכנו 17 תוספות או התאמות לערכים קיימים, ובהן הקשר אקולוגי מודרני לתוכי הנזירי. שני הירגזים תועדו כתוצאה ללא ממצא מבוסס. המקורות, ההסתייגויות וגרסת הבסיס מתועדים ב[חבילת המחקר](research/05D_rome_folklore_01.md) וב[מניפסט](research/05D_rome_folklore_01.manifest.json). בדיקת פרסום עצמאית Q4 נשארת פתוחה לבודק של ה־PR.
+
+## 2026-12-07 — 05D folklore Q5 editorial corrections (PR #47)
+
+Prepared 17 nature pages on current main. Eight pages received targeted editorial/source corrections. All 165 public release records retained. The original Q2 files are historical snapshots; revised research and manifest use the _q5 suffix. NATURE-0043 and NATURE-0045 remain separate follow-ups without invented folklore. Q4/Q5 gate evaluation and current-head automated checks still required before merge. Gombito source was available as indexed municipal text but direct opening failed; corroborated by Lazio Parks and RAI News. No publication claimed.

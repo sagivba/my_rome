@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>מהקירקוס מקסימוס למרחצאות קרקלה</name>
+    <description>מפת תחנות לתכנון ביקור. הסמנים אינם מציינים תוואי הליכה או אישור גישה.</description>
+    <Folder>
+      <name>מסלול ראשי</name>
+      <Placemark>
+        <name>1. הקירקוס מקסימוס — קצה מערבי</name>
+        <Point>
+          <coordinates>12.4832728,41.8879397,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>2. מגדל מולטה — תצפית מזרחית</name>
+        <Point>
+          <coordinates>12.4886518,41.8843258,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>3. מרחצאות קרקלה — קופת הכרטיסים</name>
+        <description>קופת הכרטיסים לפי Google Maps; הסמן מציין מיקום בלבד.</description>
+        <Point>
+          <coordinates>12.4923655,41.8806379,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>הרחבה אופציונלית לדרך אפיה</name>
+      <Placemark>
+        <name>הרחבה 1. קבר הסקיפיונים</name>
+        <description>נקודת ייחוס בלבד. יש לאמת את הכניסה ולתאם ביקור.</description>
+        <Point>
+          <coordinates>12.4986702,41.8775933,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>הרחבה 2. בית הקרדינל בסריונה</name>
+        <description>נקודת ייחוס בלבד. יש לאמת את הכניסה ולתאם ביקור.</description>
+        <Point>
+          <coordinates>12.4988005,41.8774116,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

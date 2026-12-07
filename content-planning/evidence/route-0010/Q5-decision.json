@@ -1,0 +1,17 @@
+{
+  "stage": "Q5",
+  "status": "blocked",
+  "scope_count": 1,
+  "problem_count": 1,
+  "blocking_percentage": 20,
+  "problem_percentage": 100.0,
+  "approved_ids": [],
+  "backlog": [
+    {
+      "entry_id": "ROUTE-0010",
+      "status": "blocked",
+      "evidence": "See REVIEW.md. Route-specific access findings remain open; do not publish."
+    }
+  ],
+  "systemic_findings": []
+}

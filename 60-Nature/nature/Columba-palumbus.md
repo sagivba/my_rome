@@ -40,4 +40,4 @@ species_group: birds
 - [Battisti ועמיתיו – סקר עופות הקינון בווילה דוריה פמפילי](https://www.researchgate.net/publication/406878594_Breeding_birds_in_the_largest_historical_urban_park_of_Rome_Villa_Doria_Pamphilj_community_structure_and_spatial_patterns_of_species_richness_and_occurrence)
 - [LIPU – זיהוי המין ותפוצתו באיטליה](https://www.lipu.it/uccelli/conoscerli-proteggerli/colombaccio)
 - [מדריך וינה – ערך המקור](https://github.com/sagivba/Vienna-2026-tour-guide/blob/d2f5d3b760d82d37c974aae205fc325c4ff4582f/60-Nature/Birds/Common-Wood-Pigeon.md)
-- [ורגיליוס, איניאדה ו׳, 185–204, נוסח לטיני](https://classics.fas.harvard.edu/publications/virgil-aeneid-6185%E2%80%93204-read-latin-wendell-clausen)
+- [ורגיליוס, איניאדה ו׳, 185–211, נוסח לטיני, CLASP](https://clasp.ell.ox.ac.uk/db-latest/poem/%C2%A3.VERGIL.Aeneid06)

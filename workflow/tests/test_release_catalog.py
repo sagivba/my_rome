@@ -9,7 +9,8 @@ import unittest
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'workflow/SCRIPTS'))
 sys.path.insert(0, str(ROOT / 'scripts'))
-from release_catalog import CATALOG, MANIFEST, effective_catalog_path, public_catalog
+from release_catalog import (CATALOG, MANIFEST, effective_catalog_path, public_catalog,
+                             check_city_guide, CITY_GUIDE_STOPS, CITY_GUIDE_WALKING_URLS)
 from travel_track_b.common import Invalid
 
 
@@ -44,6 +45,38 @@ class ReleaseCatalogTests(unittest.TestCase):
                 self.assertEqual([r['publication_status'] for r in rows], ['published', 'draft'])
             self.assertFalse(path.exists())
             self.assertEqual(content, catalog.read_bytes())
+
+    def test_city_guide_does_not_offer_continuous_navigation(self):
+        lead = '> **הערה למטיילים: קו הליכה להמחשה** הרווח בפונטה סיסטו. אומדן לתכנון.'
+        trace = [{'points': [[41.9, 12.47], [41.91, 12.48]], 'advisory': i in (0, 1, 2, 7)}
+                 for i in range(8)]
+        trace[1]['points'][-1] = [41.891847, 12.470332]
+        trace[2]['points'][0] = [41.891953, 12.470319]
+        meta = {'route_map': {'verified': False, 'segments': trace,
+                              'stops': [{'page': p, 'label': p, 'lat': 41.9, 'lon': 12.47}
+                                        for p in CITY_GUIDE_STOPS]},
+                'tags': ['access-notice']}
+        body = lead + '\n' + '\n'.join(f'[walking]({url})' for url in CITY_GUIDE_WALKING_URLS)
+        check_city_guide(meta, body, lead)
+        for invalid_body in (
+            body + ' [directions](https://www.google.com/maps/dir/?api=1)',
+            body + ' [short](https://maps.app.goo.gl/example)',
+            body.replace('41.889965%2C12.46904', '41.8951577%2C12.4707785', 1),
+            body.replace('travelmode=walking', 'travelmode=driving', 1),
+        ):
+            with self.subTest(body=invalid_body), self.assertRaisesRegex(Invalid, 'continuous directions'):
+                check_city_guide(meta, invalid_body, lead)
+        meta['route_map']['segments'] = [{'points': [[41.9, 12.47], [41.91, 12.48]]}]
+        with self.assertRaisesRegex(Invalid, 'distinguish uncertain legs'):
+            check_city_guide(meta, body, lead)
+        meta['route_map']['segments'] = trace
+        trace[1]['points'][-1] = [41.891909, 12.470255]
+        with self.assertRaisesRegex(Invalid, 'gap at the west crossing'):
+            check_city_guide(meta, body, lead)
+        trace[1]['points'][-1] = [41.891847, 12.470332]
+        meta['route_map']['stops'].reverse()
+        with self.assertRaisesRegex(Invalid, 'stop order'):
+            check_city_guide(meta, body, lead)
 
     def test_reviewed_species_is_published(self):
         with self.fixture() as (root, catalog, manifest, _):
@@ -125,6 +158,103 @@ class ReleaseCatalogTests(unittest.TestCase):
                 public_catalog(root)
             save(text.replace('טרם אומת', 'פתוח'))
             with self.assertRaisesRegex(Invalid, 'missing warning'):
+                public_catalog(root)
+
+    def test_trevi_guide_station_only_exception(self):
+        with self.fixture() as (root, catalog, manifest, _):
+            path = '80-Routes/routes/Trevi-Spanish-Steps.md'
+            entry = dict(id='ROUTE-0022', kind='route', path=path,
+                         implementation_status='implemented', publication_status='draft',
+                         maturity='R1', gaps=['Q4 NAZARENO: unverified'])
+            catalog.write_text(json.dumps({'entries': [entry]}))
+            note = root / path
+            note.parent.mkdir(parents=True)
+            text = (ROOT / path).read_text(encoding='utf-8')
+
+            def save(value):
+                note.write_text(value, encoding='utf-8')
+                manifest.write_text(json.dumps({'schema_version': 1, 'entries': [
+                    {'id': entry['id'], 'sha256': sha256(value.encode()).hexdigest()},
+                ]}))
+
+            save(text)
+            out = public_catalog(root)['entries'][0]
+            self.assertEqual(out['publication_status'], 'published')
+            self.assertEqual(out['maturity'], 'R1')
+            self.assertEqual(out['gaps'], entry['gaps'])
+            save(text.replace('verified: false', 'verified: true'))
+            with self.assertRaisesRegex(Invalid, 'station-only'):
+                public_catalog(root)
+            save(text + '\n[walking](https://www.google.com/maps/dir/?api=1)\n')
+            with self.assertRaisesRegex(Invalid, 'navigation links not approved'):
+                public_catalog(root)
+
+    def test_caracalla_guide_station_only_exception(self):
+        with self.fixture() as (root, catalog, manifest, _):
+            path = '80-Routes/routes/Circus-Maximus-Caracalla.md'
+            entry = dict(id='ROUTE-0023', kind='route', path=path,
+                         implementation_status='implemented', publication_status='draft',
+                         maturity='R1', gaps=['Q4 CARACALLA: unverified'])
+            catalog.write_text(json.dumps({'entries': [entry]}))
+            note = root / path
+            note.parent.mkdir(parents=True)
+            text = (ROOT / path).read_text(encoding='utf-8')
+
+            def save(value):
+                note.write_text(value, encoding='utf-8')
+                manifest.write_text(json.dumps({'schema_version': 1, 'entries': [
+                    {'id': entry['id'], 'sha256': sha256(value.encode()).hexdigest()},
+                ]}))
+
+            save(text)
+            out = public_catalog(root)['entries'][0]
+            self.assertEqual(out['publication_status'], 'published')
+            self.assertEqual(out['maturity'], 'R1')
+            self.assertEqual(out['gaps'], entry['gaps'])
+            save(text.replace('verified: false', 'verified: true'))
+            with self.assertRaisesRegex(Invalid, 'station-only'):
+                public_catalog(root)
+            approved = 'https://www.google.com/maps/dir/?api=1&origin=41.8843258%2C12.4886518&destination=41.8806379%2C12.4923655&travelmode=walking'
+            save(text.replace(approved, ''))
+            with self.assertRaisesRegex(Invalid, 'navigation links not approved'):
+                public_catalog(root)
+            save(text.replace('41.8806379', '41.8812817', 1))
+            with self.assertRaisesRegex(Invalid, 'unexpected stop order'):
+                public_catalog(root)
+            save(text + '\n[walking](https://www.google.com/maps/dir/?api=1)\n')
+            with self.assertRaisesRegex(Invalid, 'navigation links not approved'):
+                public_catalog(root)
+
+    def test_borghese_guide_advisory_exception(self):
+        with self.fixture() as (root, catalog, manifest, _):
+            path = '80-Routes/routes/Villa-Borghese-Art-and-Nature.md'
+            entry = dict(id='ROUTE-0024', kind='route', path=path,
+                         implementation_status='implemented', publication_status='draft',
+                         maturity='R1', gaps=['Q4 ARANCIERA: unverified'])
+            catalog.write_text(json.dumps({'entries': [entry]}))
+            note = root / path
+            note.parent.mkdir(parents=True)
+            text = (ROOT / path).read_text(encoding='utf-8')
+
+            def save(value):
+                note.write_text(value, encoding='utf-8')
+                manifest.write_text(json.dumps({'schema_version': 1, 'entries': [
+                    {'id': entry['id'], 'sha256': sha256(value.encode()).hexdigest()},
+                ]}))
+
+            save(text)
+            out = public_catalog(root)['entries'][0]
+            self.assertEqual(out['publication_status'], 'published')
+            self.assertEqual(out['maturity'], 'R1')
+            self.assertEqual(out['gaps'], entry['gaps'])
+            save(text.replace('verified: false', 'verified: true'))
+            with self.assertRaisesRegex(Invalid, 'unverified map'):
+                public_catalog(root)
+            save(text.replace('41.9130146', '41.9130147'))
+            with self.assertRaisesRegex(Invalid, 'gate gap'):
+                public_catalog(root)
+            save(text + '\n[walking](https://www.google.com/maps/dir/?api=1)\n')
+            with self.assertRaisesRegex(Invalid, 'navigation links not approved'):
                 public_catalog(root)
 
     def test_missing_manifest_rejects_public_stub(self):

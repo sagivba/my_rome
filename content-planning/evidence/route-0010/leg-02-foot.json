@@ -1,0 +1,3448 @@
+{
+  "version": 1,
+  "status": "ok",
+  "leg": 2,
+  "units": {
+    "distance": "m",
+    "duration": "s"
+  },
+  "mode": "walking",
+  "checked_at": "2026-12-05",
+  "source_ref": "FOSSGIS-FOOT",
+  "provider": "FOSSGIS OSRM routed-foot",
+  "dataset": "OpenStreetMap; provider did not expose data_version in these responses",
+  "synthetic": false,
+  "request_url": "https://routing.openstreetmap.de/routed-foot/route/v1/foot/12.46904,41.889965;12.4713348,41.8926389;12.4714432,41.8927202;12.4717498,41.8930686;12.4707785,41.8951577?overview=full&geometries=geojson&steps=true&continue_straight=true",
+  "via_positions": [
+    [
+      12.4713348,
+      41.8926389
+    ],
+    [
+      12.4714432,
+      41.8927202
+    ],
+    [
+      12.4717498,
+      41.8930686
+    ]
+  ],
+  "chosen": {
+    "profile": "foot",
+    "requested_positions": [
+      [
+        12.46904,
+        41.889965
+      ],
+      [
+        12.4713348,
+        41.8926389
+      ],
+      [
+        12.4714432,
+        41.8927202
+      ],
+      [
+        12.4717498,
+        41.8930686
+      ],
+      [
+        12.4707785,
+        41.8951577
+      ]
+    ],
+    "response": {
+      "code": "Ok",
+      "routes": [
+        {
+          "legs": [
+            {
+              "steps": [
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "entry": [
+                        true
+                      ],
+                      "bearings": [
+                        341
+                      ],
+                      "location": [
+                        12.46901,
+                        41.889957
+                      ]
+                    },
+                    {
+                      "out": 0,
+                      "in": 2,
+                      "entry": [
+                        true,
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        75,
+                        105,
+                        165,
+                        345
+                      ],
+                      "location": [
+                        12.468803,
+                        41.890237
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.46901,
+                        41.889957
+                      ],
+                      [
+                        12.468978,
+                        41.890025
+                      ],
+                      [
+                        12.46895,
+                        41.890084
+                      ],
+                      [
+                        12.468913,
+                        41.890074
+                      ],
+                      [
+                        12.468896,
+                        41.890109
+                      ],
+                      [
+                        12.468852,
+                        41.890194
+                      ],
+                      [
+                        12.4688,
+                        41.89018
+                      ],
+                      [
+                        12.468775,
+                        41.890227
+                      ],
+                      [
+                        12.468803,
+                        41.890237
+                      ],
+                      [
+                        12.46883,
+                        41.890249
+                      ],
+                      [
+                        12.469041,
+                        41.890277
+                      ],
+                      [
+                        12.469064,
+                        41.890276
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 341,
+                    "bearing_before": 0,
+                    "location": [
+                      12.46901,
+                      41.889957
+                    ],
+                    "type": "depart"
+                  },
+                  "name": "Piazza di Sant'Egidio",
+                  "mode": "walking",
+                  "weight": 5.61,
+                  "duration": 54,
+                  "distance": 67.6
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "in": 3,
+                      "entry": [
+                        true,
+                        true,
+                        true,
+                        false
+                      ],
+                      "bearings": [
+                        0,
+                        150,
+                        225,
+                        255
+                      ],
+                      "location": [
+                        12.469064,
+                        41.890276
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.469064,
+                        41.890276
+                      ],
+                      [
+                        12.469063,
+                        41.890416
+                      ],
+                      [
+                        12.469059,
+                        41.890464
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 358,
+                    "bearing_before": 81,
+                    "location": [
+                      12.469064,
+                      41.890276
+                    ],
+                    "modifier": "left",
+                    "type": "turn"
+                  },
+                  "name": "Via della Pelliccia",
+                  "mode": "walking",
+                  "weight": 2.09,
+                  "duration": 16.7,
+                  "distance": 20.9
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "in": 2,
+                      "entry": [
+                        true,
+                        true,
+                        false,
+                        true,
+                        true
+                      ],
+                      "bearings": [
+                        30,
+                        105,
+                        180,
+                        255,
+                        330
+                      ],
+                      "location": [
+                        12.469059,
+                        41.890464
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.469059,
+                        41.890464
+                      ],
+                      [
+                        12.469121,
+                        41.890543
+                      ],
+                      [
+                        12.469304,
+                        41.890719
+                      ],
+                      [
+                        12.469695,
+                        41.891031
+                      ],
+                      [
+                        12.470157,
+                        41.891362
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 29,
+                    "bearing_before": 358,
+                    "location": [
+                      12.469059,
+                      41.890464
+                    ],
+                    "modifier": "slight right",
+                    "type": "fork"
+                  },
+                  "name": "Vicolo del Cinque",
+                  "mode": "walking",
+                  "weight": 13.56,
+                  "duration": 108.4,
+                  "distance": 135.5
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 3,
+                      "in": 2,
+                      "entry": [
+                        true,
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        90,
+                        150,
+                        225,
+                        330
+                      ],
+                      "location": [
+                        12.470157,
+                        41.891362
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.470157,
+                        41.891362
+                      ],
+                      [
+                        12.470062,
+                        41.891493
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 330,
+                    "bearing_before": 45,
+                    "location": [
+                      12.470157,
+                      41.891362
+                    ],
+                    "modifier": "left",
+                    "type": "turn"
+                  },
+                  "name": "Via del Politeama",
+                  "mode": "walking",
+                  "weight": 1.66,
+                  "duration": 13.2,
+                  "distance": 16.6
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        0,
+                        150,
+                        270
+                      ],
+                      "location": [
+                        12.470062,
+                        41.891493
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.470062,
+                        41.891493
+                      ],
+                      [
+                        12.470063,
+                        41.891517
+                      ],
+                      [
+                        12.470068,
+                        41.891648
+                      ],
+                      [
+                        12.470072,
+                        41.89166
+                      ],
+                      [
+                        12.47008,
+                        41.891671
+                      ],
+                      [
+                        12.470332,
+                        41.891847
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 0,
+                    "bearing_before": 330,
+                    "location": [
+                      12.470062,
+                      41.891493
+                    ],
+                    "modifier": "slight right",
+                    "type": "turn"
+                  },
+                  "name": "Piazza Trilussa",
+                  "mode": "walking",
+                  "weight": 4.87,
+                  "duration": 38.8,
+                  "distance": 48.6
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 2,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        135,
+                        225,
+                        315
+                      ],
+                      "location": [
+                        12.470332,
+                        41.891847
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.470332,
+                        41.891847
+                      ],
+                      [
+                        12.470255,
+                        41.891909
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 316,
+                    "bearing_before": 46,
+                    "location": [
+                      12.470332,
+                      41.891847
+                    ],
+                    "modifier": "left",
+                    "type": "continue"
+                  },
+                  "name": "Piazza Trilussa",
+                  "mode": "walking",
+                  "weight": 1.34,
+                  "duration": 7.5,
+                  "distance": 9.4
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true,
+                        true
+                      ],
+                      "bearings": [
+                        45,
+                        135,
+                        225,
+                        315
+                      ],
+                      "location": [
+                        12.470255,
+                        41.891909
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.470255,
+                        41.891909
+                      ],
+                      [
+                        12.470319,
+                        41.891953
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 46,
+                    "bearing_before": 316,
+                    "location": [
+                      12.470255,
+                      41.891909
+                    ],
+                    "modifier": "right",
+                    "type": "turn"
+                  },
+                  "name": "",
+                  "mode": "walking",
+                  "weight": 0.6,
+                  "duration": 5.8,
+                  "distance": 7.2
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 2,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        135,
+                        225,
+                        330
+                      ],
+                      "location": [
+                        12.470319,
+                        41.891953
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.470319,
+                        41.891953
+                      ],
+                      [
+                        12.470283,
+                        41.892017
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 336,
+                    "bearing_before": 46,
+                    "location": [
+                      12.470319,
+                      41.891953
+                    ],
+                    "modifier": "left",
+                    "type": "turn"
+                  },
+                  "name": "",
+                  "mode": "walking",
+                  "weight": 0.64,
+                  "duration": 6.2,
+                  "distance": 7.7
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "in": 2,
+                      "entry": [
+                        true,
+                        true,
+                        false,
+                        true,
+                        true
+                      ],
+                      "bearings": [
+                        45,
+                        135,
+                        150,
+                        300,
+                        315
+                      ],
+                      "location": [
+                        12.470283,
+                        41.892017
+                      ]
+                    },
+                    {
+                      "out": 0,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false
+                      ],
+                      "bearings": [
+                        45,
+                        225
+                      ],
+                      "location": [
+                        12.470315,
+                        41.892038
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.470283,
+                        41.892017
+                      ],
+                      [
+                        12.470315,
+                        41.892038
+                      ],
+                      [
+                        12.471226,
+                        41.892655
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 47,
+                    "bearing_before": 336,
+                    "location": [
+                      12.470283,
+                      41.892017
+                    ],
+                    "modifier": "right",
+                    "type": "turn"
+                  },
+                  "name": "Ponte Sisto",
+                  "mode": "walking",
+                  "weight": 8.79,
+                  "duration": 84.4,
+                  "distance": 105.6
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 1,
+                      "in": 2,
+                      "entry": [
+                        true,
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        45,
+                        135,
+                        225,
+                        315
+                      ],
+                      "location": [
+                        12.471226,
+                        41.892655
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.471226,
+                        41.892655
+                      ],
+                      [
+                        12.471289,
+                        41.892605
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 136,
+                    "bearing_before": 47,
+                    "location": [
+                      12.471226,
+                      41.892655
+                    ],
+                    "modifier": "right",
+                    "type": "turn"
+                  },
+                  "name": "",
+                  "mode": "walking",
+                  "weight": 0.64,
+                  "duration": 6.1,
+                  "distance": 7.6
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "in": 2,
+                      "entry": [
+                        true,
+                        true,
+                        false
+                      ],
+                      "bearings": [
+                        45,
+                        135,
+                        315
+                      ],
+                      "location": [
+                        12.471289,
+                        41.892605
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.471289,
+                        41.892605
+                      ],
+                      [
+                        12.471335,
+                        41.892639
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 45,
+                    "bearing_before": 136,
+                    "location": [
+                      12.471289,
+                      41.892605
+                    ],
+                    "modifier": "left",
+                    "type": "turn"
+                  },
+                  "name": "",
+                  "mode": "walking",
+                  "weight": 0.45,
+                  "duration": 4.3,
+                  "distance": 5.4
+                },
+                {
+                  "intersections": [
+                    {
+                      "in": 0,
+                      "entry": [
+                        true
+                      ],
+                      "bearings": [
+                        225
+                      ],
+                      "location": [
+                        12.471335,
+                        41.892639
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.471335,
+                        41.892639
+                      ],
+                      [
+                        12.471335,
+                        41.892639
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 0,
+                    "bearing_before": 45,
+                    "location": [
+                      12.471335,
+                      41.892639
+                    ],
+                    "type": "arrive"
+                  },
+                  "name": "",
+                  "mode": "walking",
+                  "weight": 0,
+                  "duration": 0,
+                  "distance": 0
+                }
+              ],
+              "weight": 40.25,
+              "summary": "Vicolo del Cinque, Ponte Sisto",
+              "duration": 345.4,
+              "distance": 432.1
+            },
+            {
+              "steps": [
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "entry": [
+                        true
+                      ],
+                      "bearings": [
+                        45
+                      ],
+                      "location": [
+                        12.471335,
+                        41.892639
+                      ]
+                    },
+                    {
+                      "out": 0,
+                      "in": 2,
+                      "entry": [
+                        true,
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        45,
+                        135,
+                        225,
+                        315
+                      ],
+                      "location": [
+                        12.47139,
+                        41.89268
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.471335,
+                        41.892639
+                      ],
+                      [
+                        12.47139,
+                        41.89268
+                      ],
+                      [
+                        12.471443,
+                        41.89272
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 45,
+                    "bearing_before": 0,
+                    "location": [
+                      12.471335,
+                      41.892639
+                    ],
+                    "type": "depart"
+                  },
+                  "name": "",
+                  "mode": "walking",
+                  "weight": 1.06,
+                  "duration": 10.2,
+                  "distance": 12.7
+                },
+                {
+                  "intersections": [
+                    {
+                      "in": 0,
+                      "entry": [
+                        true
+                      ],
+                      "bearings": [
+                        225
+                      ],
+                      "location": [
+                        12.471443,
+                        41.89272
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.471443,
+                        41.89272
+                      ],
+                      [
+                        12.471443,
+                        41.89272
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 0,
+                    "bearing_before": 45,
+                    "location": [
+                      12.471443,
+                      41.89272
+                    ],
+                    "type": "arrive"
+                  },
+                  "name": "",
+                  "mode": "walking",
+                  "weight": 0,
+                  "duration": 0,
+                  "distance": 0
+                }
+              ],
+              "weight": 1.06,
+              "summary": "",
+              "duration": 10.2,
+              "distance": 12.7
+            },
+            {
+              "steps": [
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "entry": [
+                        true
+                      ],
+                      "bearings": [
+                        35
+                      ],
+                      "location": [
+                        12.471443,
+                        41.89272
+                      ]
+                    },
+                    {
+                      "out": 0,
+                      "in": 2,
+                      "entry": [
+                        true,
+                        true,
+                        false
+                      ],
+                      "bearings": [
+                        15,
+                        135,
+                        225
+                      ],
+                      "location": [
+                        12.471456,
+                        41.892734
+                      ]
+                    },
+                    {
+                      "out": 0,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        45,
+                        210,
+                        315
+                      ],
+                      "location": [
+                        12.471491,
+                        41.892809
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.471443,
+                        41.89272
+                      ],
+                      [
+                        12.471456,
+                        41.892734
+                      ],
+                      [
+                        12.471425,
+                        41.892756
+                      ],
+                      [
+                        12.471491,
+                        41.892809
+                      ],
+                      [
+                        12.471507,
+                        41.89282
+                      ],
+                      [
+                        12.471581,
+                        41.89288
+                      ],
+                      [
+                        12.471786,
+                        41.893043
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 35,
+                    "bearing_before": 0,
+                    "location": [
+                      12.471443,
+                      41.89272
+                    ],
+                    "type": "depart"
+                  },
+                  "name": "",
+                  "mode": "walking",
+                  "weight": 4.11,
+                  "duration": 39.3,
+                  "distance": 49.2
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 2,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        135,
+                        225,
+                        315
+                      ],
+                      "location": [
+                        12.471786,
+                        41.893043
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.471786,
+                        41.893043
+                      ],
+                      [
+                        12.47175,
+                        41.893069
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 313,
+                    "bearing_before": 42,
+                    "location": [
+                      12.471786,
+                      41.893043
+                    ],
+                    "modifier": "left",
+                    "type": "end of road"
+                  },
+                  "name": "Via delle Zoccolette",
+                  "mode": "walking",
+                  "weight": 0.42,
+                  "duration": 3.3,
+                  "distance": 4.2
+                },
+                {
+                  "intersections": [
+                    {
+                      "in": 0,
+                      "entry": [
+                        true
+                      ],
+                      "bearings": [
+                        135
+                      ],
+                      "location": [
+                        12.47175,
+                        41.893069
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.47175,
+                        41.893069
+                      ],
+                      [
+                        12.47175,
+                        41.893069
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 0,
+                    "bearing_before": 313,
+                    "location": [
+                      12.47175,
+                      41.893069
+                    ],
+                    "type": "arrive"
+                  },
+                  "name": "Via delle Zoccolette",
+                  "mode": "walking",
+                  "weight": 0,
+                  "duration": 0,
+                  "distance": 0
+                }
+              ],
+              "weight": 4.53,
+              "summary": "Via delle Zoccolette",
+              "duration": 42.6,
+              "distance": 53.4
+            },
+            {
+              "steps": [
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "entry": [
+                        true
+                      ],
+                      "bearings": [
+                        45
+                      ],
+                      "location": [
+                        12.47175,
+                        41.893069
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.47175,
+                        41.893069
+                      ],
+                      [
+                        12.47263,
+                        41.893721
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 45,
+                    "bearing_before": 0,
+                    "location": [
+                      12.47175,
+                      41.893069
+                    ],
+                    "type": "depart"
+                  },
+                  "name": "Via dei Pettinari",
+                  "mode": "walking",
+                  "weight": 8.57,
+                  "duration": 82.3,
+                  "distance": 102.9
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "in": 3,
+                      "entry": [
+                        true,
+                        true,
+                        true,
+                        false
+                      ],
+                      "bearings": [
+                        15,
+                        45,
+                        135,
+                        225
+                      ],
+                      "location": [
+                        12.47263,
+                        41.893721
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.47263,
+                        41.893721
+                      ],
+                      [
+                        12.472619,
+                        41.893732
+                      ],
+                      [
+                        12.472644,
+                        41.893749
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 19,
+                    "bearing_before": 45,
+                    "location": [
+                      12.47263,
+                      41.893721
+                    ],
+                    "modifier": "slight left",
+                    "type": "turn"
+                  },
+                  "name": "Piazza della Trinità dei Pellegrini",
+                  "mode": "walking",
+                  "weight": 0.36,
+                  "duration": 3.4,
+                  "distance": 4.3
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 3,
+                      "in": 2,
+                      "entry": [
+                        true,
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        45,
+                        135,
+                        195,
+                        315
+                      ],
+                      "location": [
+                        12.472644,
+                        41.893749
+                      ]
+                    },
+                    {
+                      "out": 2,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        60,
+                        135,
+                        315
+                      ],
+                      "location": [
+                        12.472378,
+                        41.893965
+                      ]
+                    },
+                    {
+                      "out": 2,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        15,
+                        135,
+                        315
+                      ],
+                      "location": [
+                        12.472364,
+                        41.893976
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.472644,
+                        41.893749
+                      ],
+                      [
+                        12.472378,
+                        41.893965
+                      ],
+                      [
+                        12.472364,
+                        41.893976
+                      ],
+                      [
+                        12.472236,
+                        41.894061
+                      ],
+                      [
+                        12.472112,
+                        41.894163
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 316,
+                    "bearing_before": 19,
+                    "location": [
+                      12.472644,
+                      41.893749
+                    ],
+                    "modifier": "left",
+                    "type": "turn"
+                  },
+                  "name": "Via Capo di Ferro",
+                  "mode": "walking",
+                  "weight": 6.38,
+                  "duration": 51,
+                  "distance": 63.8
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 2,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true,
+                        true
+                      ],
+                      "bearings": [
+                        30,
+                        135,
+                        300,
+                        315
+                      ],
+                      "location": [
+                        12.472112,
+                        41.894163
+                      ]
+                    },
+                    {
+                      "out": 2,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        45,
+                        135,
+                        300
+                      ],
+                      "location": [
+                        12.471792,
+                        41.894364
+                      ]
+                    },
+                    {
+                      "out": 3,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true,
+                        true
+                      ],
+                      "bearings": [
+                        60,
+                        120,
+                        225,
+                        315
+                      ],
+                      "location": [
+                        12.471771,
+                        41.894374
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.472112,
+                        41.894163
+                      ],
+                      [
+                        12.472103,
+                        41.894152
+                      ],
+                      [
+                        12.471792,
+                        41.894364
+                      ],
+                      [
+                        12.471771,
+                        41.894374
+                      ],
+                      [
+                        12.471748,
+                        41.894385
+                      ],
+                      [
+                        12.471632,
+                        41.89447
+                      ],
+                      [
+                        12.47164,
+                        41.894485
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 300,
+                    "bearing_before": 317,
+                    "location": [
+                      12.472112,
+                      41.894163
+                    ],
+                    "modifier": "straight",
+                    "type": "turn"
+                  },
+                  "name": "Piazza della Quercia",
+                  "mode": "walking",
+                  "weight": 4.66,
+                  "duration": 44.8,
+                  "distance": 56
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 3,
+                      "in": 2,
+                      "entry": [
+                        true,
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        45,
+                        135,
+                        150,
+                        315
+                      ],
+                      "location": [
+                        12.47164,
+                        41.894485
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.47164,
+                        41.894485
+                      ],
+                      [
+                        12.471326,
+                        41.894691
+                      ],
+                      [
+                        12.471319,
+                        41.894696
+                      ],
+                      [
+                        12.471312,
+                        41.894699
+                      ],
+                      [
+                        12.471305,
+                        41.8947
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 310,
+                    "bearing_before": 324,
+                    "location": [
+                      12.47164,
+                      41.894485
+                    ],
+                    "modifier": "straight",
+                    "type": "turn"
+                  },
+                  "name": "Vicolo dei Venti",
+                  "mode": "walking",
+                  "weight": 3.68,
+                  "duration": 29.3,
+                  "distance": 36.7
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        15,
+                        120,
+                        240
+                      ],
+                      "location": [
+                        12.471305,
+                        41.8947
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.471305,
+                        41.8947
+                      ],
+                      [
+                        12.471314,
+                        41.89472
+                      ],
+                      [
+                        12.471323,
+                        41.894759
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 12,
+                    "bearing_before": 299,
+                    "location": [
+                      12.471305,
+                      41.8947
+                    ],
+                    "modifier": "right",
+                    "type": "turn"
+                  },
+                  "name": "Piazza Farnese",
+                  "mode": "walking",
+                  "weight": 0.57,
+                  "duration": 5.4,
+                  "distance": 6.7
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 2,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        45,
+                        195,
+                        315
+                      ],
+                      "location": [
+                        12.471323,
+                        41.894759
+                      ]
+                    },
+                    {
+                      "out": 2,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        45,
+                        135,
+                        315
+                      ],
+                      "location": [
+                        12.471038,
+                        41.894964
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.471323,
+                        41.894759
+                      ],
+                      [
+                        12.471038,
+                        41.894964
+                      ],
+                      [
+                        12.470779,
+                        41.895158
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 313,
+                    "bearing_before": 12,
+                    "location": [
+                      12.471323,
+                      41.894759
+                    ],
+                    "modifier": "left",
+                    "type": "continue"
+                  },
+                  "name": "Piazza Farnese",
+                  "mode": "walking",
+                  "weight": 5.28,
+                  "duration": 50.7,
+                  "distance": 63.3
+                },
+                {
+                  "intersections": [
+                    {
+                      "in": 0,
+                      "entry": [
+                        true
+                      ],
+                      "bearings": [
+                        135
+                      ],
+                      "location": [
+                        12.470779,
+                        41.895158
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.470779,
+                        41.895158
+                      ],
+                      [
+                        12.470779,
+                        41.895158
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 0,
+                    "bearing_before": 315,
+                    "location": [
+                      12.470779,
+                      41.895158
+                    ],
+                    "type": "arrive"
+                  },
+                  "name": "Piazza Farnese",
+                  "mode": "walking",
+                  "weight": 0,
+                  "duration": 0,
+                  "distance": 0
+                }
+              ],
+              "weight": 29.5,
+              "summary": "Via dei Pettinari, Piazza Farnese",
+              "duration": 266.9,
+              "distance": 333.8
+            }
+          ],
+          "weight_name": "routability",
+          "geometry": {
+            "coordinates": [
+              [
+                12.46901,
+                41.889957
+              ],
+              [
+                12.468978,
+                41.890025
+              ],
+              [
+                12.46895,
+                41.890084
+              ],
+              [
+                12.468913,
+                41.890074
+              ],
+              [
+                12.468896,
+                41.890109
+              ],
+              [
+                12.468852,
+                41.890194
+              ],
+              [
+                12.4688,
+                41.89018
+              ],
+              [
+                12.468775,
+                41.890227
+              ],
+              [
+                12.468803,
+                41.890237
+              ],
+              [
+                12.46883,
+                41.890249
+              ],
+              [
+                12.469041,
+                41.890277
+              ],
+              [
+                12.469064,
+                41.890276
+              ],
+              [
+                12.469063,
+                41.890416
+              ],
+              [
+                12.469059,
+                41.890464
+              ],
+              [
+                12.469121,
+                41.890543
+              ],
+              [
+                12.469304,
+                41.890719
+              ],
+              [
+                12.469695,
+                41.891031
+              ],
+              [
+                12.470157,
+                41.891362
+              ],
+              [
+                12.470062,
+                41.891493
+              ],
+              [
+                12.470063,
+                41.891517
+              ],
+              [
+                12.470068,
+                41.891648
+              ],
+              [
+                12.470072,
+                41.89166
+              ],
+              [
+                12.47008,
+                41.891671
+              ],
+              [
+                12.470332,
+                41.891847
+              ],
+              [
+                12.470255,
+                41.891909
+              ],
+              [
+                12.470319,
+                41.891953
+              ],
+              [
+                12.470283,
+                41.892017
+              ],
+              [
+                12.470315,
+                41.892038
+              ],
+              [
+                12.471226,
+                41.892655
+              ],
+              [
+                12.471289,
+                41.892605
+              ],
+              [
+                12.471335,
+                41.892639
+              ],
+              [
+                12.47139,
+                41.89268
+              ],
+              [
+                12.471443,
+                41.89272
+              ],
+              [
+                12.471456,
+                41.892734
+              ],
+              [
+                12.471425,
+                41.892756
+              ],
+              [
+                12.471491,
+                41.892809
+              ],
+              [
+                12.471507,
+                41.89282
+              ],
+              [
+                12.471581,
+                41.89288
+              ],
+              [
+                12.471786,
+                41.893043
+              ],
+              [
+                12.47175,
+                41.893069
+              ],
+              [
+                12.47263,
+                41.893721
+              ],
+              [
+                12.472619,
+                41.893732
+              ],
+              [
+                12.472644,
+                41.893749
+              ],
+              [
+                12.472378,
+                41.893965
+              ],
+              [
+                12.472364,
+                41.893976
+              ],
+              [
+                12.472236,
+                41.894061
+              ],
+              [
+                12.472112,
+                41.894163
+              ],
+              [
+                12.472103,
+                41.894152
+              ],
+              [
+                12.471792,
+                41.894364
+              ],
+              [
+                12.471771,
+                41.894374
+              ],
+              [
+                12.471748,
+                41.894385
+              ],
+              [
+                12.471632,
+                41.89447
+              ],
+              [
+                12.47164,
+                41.894485
+              ],
+              [
+                12.471326,
+                41.894691
+              ],
+              [
+                12.471319,
+                41.894696
+              ],
+              [
+                12.471312,
+                41.894699
+              ],
+              [
+                12.471305,
+                41.8947
+              ],
+              [
+                12.471314,
+                41.89472
+              ],
+              [
+                12.471323,
+                41.894759
+              ],
+              [
+                12.471038,
+                41.894964
+              ],
+              [
+                12.470779,
+                41.895158
+              ]
+            ],
+            "type": "LineString"
+          },
+          "weight": 75.34,
+          "duration": 665.1,
+          "distance": 832
+        }
+      ],
+      "waypoints": [
+        {
+          "hint": "_DERhpn7Z4lCAAAA1gAAADUBAAAVAAAA_RkAQb01zUE7ChVCg3skQD8AAADOAAAAKwEAABUAAAB4AAAAEkO-AKUwfwIwQ74ArTB_Ag4ADwoAAAAA",
+          "location": [
+            12.46901,
+            41.889957
+          ],
+          "name": "Piazza di Sant'Egidio",
+          "distance": 2.644153939
+        },
+        {
+          "hint": "AGgdh3n7l5wtAAAAAAAAAAAAAAA2AAAAldurQAAAAAAAAAAAb1rOQCsAAAAAAAAAAAAAADQAAAB4AAAAJ0y-AB87fwInTL4AHzt_AgAA3wIAAAAA",
+          "location": [
+            12.471335,
+            41.892639
+          ],
+          "name": "",
+          "distance": 0
+        },
+        {
+          "hint": "evuXnJ1xnJw0AAAAAAAAAAAAAAAQAAAA4xXIQAAAAAAAAAAAdUbyPzIAAAAAAAAAAAAAAA8AAAB4AAAAk0y-AHA7fwKTTL4AcDt_AgAAzwIAAAAA",
+          "location": [
+            12.471443,
+            41.89272
+          ],
+          "name": "",
+          "distance": 0
+        },
+        {
+          "hint": "Wl5fgKYf5YQAAAAAWQMAAAAAAAAAAAAAAAAAAAq6zUIAAAAAAAAAAAAAAAA3AwAAAAAAAAAAAAB4AAAAxk2-AM08fwLGTb4AzTx_AgAA3wIAAAAAW15fgE60lZwAAAAAWgEAAAAAAAAJAAAAAAAAAEiPCkIAAAAAFlpiPwAAAAAVAQAAAAAAAAcAAAB4AAAAxk2-AM08fwLGTb4AzTx_AgAALw4AAAAAXF5fgFK0lZwAAAAAKgAAAAAAAAAAAAAAAAAAACf8hEAAAAAAAAAAAAAAAAAhAAAAAAAAAAAAAAB4AAAAxk2-AM08fwLGTb4AzTx_AgAAbwgAAAAA",
+          "location": [
+            12.47175,
+            41.893069
+          ],
+          "name": "Via dei Pettinari / Via dei Pettinari / Via delle Zoccolette",
+          "distance": 0
+        },
+        {
+          "hint": "YzT8hGk0_IQAAAAALgEAAAAAAAAAAAAAAAAAADMjEUIAAAAAAAAAAAAAAAAiAQAAAAAAAAAAAAB4AAAA-0m-APZEfwL7Sb4A9kR_AgAAzwIAAAAAZaGUhGQ0_IQiAAAAAAAAAAoAAAAAAAAAce-DQAAAAAD_aJk_AAAAACEAAAAAAAAACgAAAAAAAAB4AAAA-0m-APZEfwL7Sb4A9kR_AgIAfwQAAAAAYjT8hGc0_IQAAAAA_gAAAAAAAAAAAAAAAAAAAEKE80EAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAB4AAAA-0m-APZEfwL7Sb4A9kR_AgAAfwgAAAAA",
+          "location": [
+            12.470779,
+            41.895158
+          ],
+          "name": "Piazza Farnese / Piazza Farnese / Piazza Farnese",
+          "distance": 0
+        }
+      ]
+    }
+  },
+  "shortest": null,
+  "rejected_default": {
+    "profile": "foot",
+    "requested_positions": [
+      [
+        12.46904,
+        41.889965
+      ],
+      [
+        12.4707785,
+        41.8951577
+      ]
+    ],
+    "response": {
+      "code": "Ok",
+      "routes": [
+        {
+          "legs": [
+            {
+              "steps": [
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "entry": [
+                        true
+                      ],
+                      "bearings": [
+                        341
+                      ],
+                      "location": [
+                        12.46901,
+                        41.889957
+                      ]
+                    },
+                    {
+                      "out": 0,
+                      "in": 2,
+                      "entry": [
+                        true,
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        75,
+                        105,
+                        165,
+                        345
+                      ],
+                      "location": [
+                        12.468803,
+                        41.890237
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.46901,
+                        41.889957
+                      ],
+                      [
+                        12.468978,
+                        41.890025
+                      ],
+                      [
+                        12.46895,
+                        41.890084
+                      ],
+                      [
+                        12.468913,
+                        41.890074
+                      ],
+                      [
+                        12.468896,
+                        41.890109
+                      ],
+                      [
+                        12.468852,
+                        41.890194
+                      ],
+                      [
+                        12.4688,
+                        41.89018
+                      ],
+                      [
+                        12.468775,
+                        41.890227
+                      ],
+                      [
+                        12.468803,
+                        41.890237
+                      ],
+                      [
+                        12.46883,
+                        41.890249
+                      ],
+                      [
+                        12.469041,
+                        41.890277
+                      ],
+                      [
+                        12.469064,
+                        41.890276
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 341,
+                    "bearing_before": 0,
+                    "location": [
+                      12.46901,
+                      41.889957
+                    ],
+                    "type": "depart"
+                  },
+                  "name": "Piazza di Sant'Egidio",
+                  "mode": "walking",
+                  "weight": 5.61,
+                  "duration": 54,
+                  "distance": 67.6
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "in": 3,
+                      "entry": [
+                        true,
+                        true,
+                        true,
+                        false
+                      ],
+                      "bearings": [
+                        0,
+                        150,
+                        225,
+                        255
+                      ],
+                      "location": [
+                        12.469064,
+                        41.890276
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.469064,
+                        41.890276
+                      ],
+                      [
+                        12.469063,
+                        41.890416
+                      ],
+                      [
+                        12.469059,
+                        41.890464
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 358,
+                    "bearing_before": 81,
+                    "location": [
+                      12.469064,
+                      41.890276
+                    ],
+                    "modifier": "left",
+                    "type": "turn"
+                  },
+                  "name": "Via della Pelliccia",
+                  "mode": "walking",
+                  "weight": 2.09,
+                  "duration": 16.7,
+                  "distance": 20.9
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "in": 2,
+                      "entry": [
+                        true,
+                        true,
+                        false,
+                        true,
+                        true
+                      ],
+                      "bearings": [
+                        30,
+                        105,
+                        180,
+                        255,
+                        330
+                      ],
+                      "location": [
+                        12.469059,
+                        41.890464
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.469059,
+                        41.890464
+                      ],
+                      [
+                        12.469121,
+                        41.890543
+                      ],
+                      [
+                        12.469304,
+                        41.890719
+                      ],
+                      [
+                        12.469695,
+                        41.891031
+                      ],
+                      [
+                        12.470157,
+                        41.891362
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 29,
+                    "bearing_before": 358,
+                    "location": [
+                      12.469059,
+                      41.890464
+                    ],
+                    "modifier": "slight right",
+                    "type": "fork"
+                  },
+                  "name": "Vicolo del Cinque",
+                  "mode": "walking",
+                  "weight": 13.56,
+                  "duration": 108.4,
+                  "distance": 135.5
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 3,
+                      "in": 2,
+                      "entry": [
+                        true,
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        90,
+                        150,
+                        225,
+                        330
+                      ],
+                      "location": [
+                        12.470157,
+                        41.891362
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.470157,
+                        41.891362
+                      ],
+                      [
+                        12.470062,
+                        41.891493
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 330,
+                    "bearing_before": 45,
+                    "location": [
+                      12.470157,
+                      41.891362
+                    ],
+                    "modifier": "left",
+                    "type": "turn"
+                  },
+                  "name": "Via del Politeama",
+                  "mode": "walking",
+                  "weight": 1.66,
+                  "duration": 13.2,
+                  "distance": 16.6
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        0,
+                        150,
+                        270
+                      ],
+                      "location": [
+                        12.470062,
+                        41.891493
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.470062,
+                        41.891493
+                      ],
+                      [
+                        12.470063,
+                        41.891517
+                      ],
+                      [
+                        12.470068,
+                        41.891648
+                      ],
+                      [
+                        12.470072,
+                        41.89166
+                      ],
+                      [
+                        12.47008,
+                        41.891671
+                      ],
+                      [
+                        12.470332,
+                        41.891847
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 0,
+                    "bearing_before": 330,
+                    "location": [
+                      12.470062,
+                      41.891493
+                    ],
+                    "modifier": "slight right",
+                    "type": "turn"
+                  },
+                  "name": "Piazza Trilussa",
+                  "mode": "walking",
+                  "weight": 4.87,
+                  "duration": 38.8,
+                  "distance": 48.6
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 2,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        135,
+                        225,
+                        315
+                      ],
+                      "location": [
+                        12.470332,
+                        41.891847
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.470332,
+                        41.891847
+                      ],
+                      [
+                        12.470255,
+                        41.891909
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 316,
+                    "bearing_before": 46,
+                    "location": [
+                      12.470332,
+                      41.891847
+                    ],
+                    "modifier": "left",
+                    "type": "continue"
+                  },
+                  "name": "Piazza Trilussa",
+                  "mode": "walking",
+                  "weight": 1.34,
+                  "duration": 7.5,
+                  "distance": 9.4
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true,
+                        true
+                      ],
+                      "bearings": [
+                        45,
+                        135,
+                        225,
+                        315
+                      ],
+                      "location": [
+                        12.470255,
+                        41.891909
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.470255,
+                        41.891909
+                      ],
+                      [
+                        12.470319,
+                        41.891953
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 46,
+                    "bearing_before": 316,
+                    "location": [
+                      12.470255,
+                      41.891909
+                    ],
+                    "modifier": "right",
+                    "type": "turn"
+                  },
+                  "name": "",
+                  "mode": "walking",
+                  "weight": 0.6,
+                  "duration": 5.8,
+                  "distance": 7.2
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 2,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        135,
+                        225,
+                        330
+                      ],
+                      "location": [
+                        12.470319,
+                        41.891953
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.470319,
+                        41.891953
+                      ],
+                      [
+                        12.470283,
+                        41.892017
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 336,
+                    "bearing_before": 46,
+                    "location": [
+                      12.470319,
+                      41.891953
+                    ],
+                    "modifier": "left",
+                    "type": "turn"
+                  },
+                  "name": "",
+                  "mode": "walking",
+                  "weight": 0.64,
+                  "duration": 6.2,
+                  "distance": 7.7
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "in": 2,
+                      "entry": [
+                        true,
+                        true,
+                        false,
+                        true,
+                        true
+                      ],
+                      "bearings": [
+                        45,
+                        135,
+                        150,
+                        300,
+                        315
+                      ],
+                      "location": [
+                        12.470283,
+                        41.892017
+                      ]
+                    },
+                    {
+                      "out": 0,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false
+                      ],
+                      "bearings": [
+                        45,
+                        225
+                      ],
+                      "location": [
+                        12.470315,
+                        41.892038
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.470283,
+                        41.892017
+                      ],
+                      [
+                        12.470315,
+                        41.892038
+                      ],
+                      [
+                        12.471226,
+                        41.892655
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 47,
+                    "bearing_before": 336,
+                    "location": [
+                      12.470283,
+                      41.892017
+                    ],
+                    "modifier": "right",
+                    "type": "turn"
+                  },
+                  "name": "Ponte Sisto",
+                  "mode": "walking",
+                  "weight": 8.79,
+                  "duration": 84.4,
+                  "distance": 105.6
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 3,
+                      "in": 2,
+                      "entry": [
+                        true,
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        45,
+                        135,
+                        225,
+                        315
+                      ],
+                      "location": [
+                        12.471226,
+                        41.892655
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.471226,
+                        41.892655
+                      ],
+                      [
+                        12.471168,
+                        41.8927
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 315,
+                    "bearing_before": 47,
+                    "location": [
+                      12.471226,
+                      41.892655
+                    ],
+                    "modifier": "left",
+                    "type": "turn"
+                  },
+                  "name": "",
+                  "mode": "walking",
+                  "weight": 0.58,
+                  "duration": 5.6,
+                  "distance": 6.9
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        45,
+                        135,
+                        315
+                      ],
+                      "location": [
+                        12.471168,
+                        41.8927
+                      ]
+                    },
+                    {
+                      "out": 0,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        15,
+                        225,
+                        315
+                      ],
+                      "location": [
+                        12.471194,
+                        41.89272
+                      ]
+                    },
+                    {
+                      "out": 0,
+                      "in": 2,
+                      "entry": [
+                        true,
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        15,
+                        135,
+                        195,
+                        315
+                      ],
+                      "location": [
+                        12.471221,
+                        41.892804
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.471168,
+                        41.8927
+                      ],
+                      [
+                        12.471194,
+                        41.89272
+                      ],
+                      [
+                        12.471207,
+                        41.89273
+                      ],
+                      [
+                        12.471221,
+                        41.892804
+                      ],
+                      [
+                        12.471232,
+                        41.892865
+                      ],
+                      [
+                        12.471238,
+                        41.892869
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 43,
+                    "bearing_before": 315,
+                    "location": [
+                      12.471168,
+                      41.8927
+                    ],
+                    "modifier": "right",
+                    "type": "turn"
+                  },
+                  "name": "",
+                  "mode": "walking",
+                  "weight": 1.71,
+                  "duration": 16.3,
+                  "distance": 20.5
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 2,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        45,
+                        195,
+                        315
+                      ],
+                      "location": [
+                        12.471238,
+                        41.892869
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.471238,
+                        41.892869
+                      ],
+                      [
+                        12.471217,
+                        41.892882
+                      ],
+                      [
+                        12.47111,
+                        41.892955
+                      ],
+                      [
+                        12.471048,
+                        41.893009
+                      ],
+                      [
+                        12.47098,
+                        41.893066
+                      ],
+                      [
+                        12.470865,
+                        41.893175
+                      ],
+                      [
+                        12.470609,
+                        41.893363
+                      ],
+                      [
+                        12.470442,
+                        41.893492
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 310,
+                    "bearing_before": 9,
+                    "location": [
+                      12.471238,
+                      41.892869
+                    ],
+                    "modifier": "left",
+                    "type": "turn"
+                  },
+                  "name": "",
+                  "mode": "walking",
+                  "weight": 7.98,
+                  "duration": 76.5,
+                  "distance": 95.8
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true,
+                        true
+                      ],
+                      "bearings": [
+                        45,
+                        135,
+                        225,
+                        330
+                      ],
+                      "location": [
+                        12.470442,
+                        41.893492
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.470442,
+                        41.893492
+                      ],
+                      [
+                        12.470451,
+                        41.893499
+                      ],
+                      [
+                        12.470503,
+                        41.893536
+                      ],
+                      [
+                        12.470531,
+                        41.893557
+                      ],
+                      [
+                        12.470575,
+                        41.893589
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 45,
+                    "bearing_before": 315,
+                    "location": [
+                      12.470442,
+                      41.893492
+                    ],
+                    "modifier": "right",
+                    "type": "turn"
+                  },
+                  "name": "",
+                  "mode": "walking",
+                  "weight": 1.36,
+                  "duration": 12.4,
+                  "distance": 15.4
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 3,
+                      "in": 2,
+                      "entry": [
+                        true,
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        45,
+                        150,
+                        225,
+                        330
+                      ],
+                      "location": [
+                        12.470575,
+                        41.893589
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.470575,
+                        41.893589
+                      ],
+                      [
+                        12.470495,
+                        41.893686
+                      ],
+                      [
+                        12.47028,
+                        41.893921
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 326,
+                    "bearing_before": 45,
+                    "location": [
+                      12.470575,
+                      41.893589
+                    ],
+                    "modifier": "left",
+                    "type": "turn"
+                  },
+                  "name": "Via Giulia",
+                  "mode": "walking",
+                  "weight": 4.43,
+                  "duration": 35.4,
+                  "distance": 44.3
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        45,
+                        150,
+                        330
+                      ],
+                      "location": [
+                        12.47028,
+                        41.893921
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.47028,
+                        41.893921
+                      ],
+                      [
+                        12.470678,
+                        41.894216
+                      ],
+                      [
+                        12.471293,
+                        41.894696
+                      ],
+                      [
+                        12.471298,
+                        41.894698
+                      ],
+                      [
+                        12.471305,
+                        41.8947
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 45,
+                    "bearing_before": 324,
+                    "location": [
+                      12.47028,
+                      41.893921
+                    ],
+                    "modifier": "right",
+                    "type": "turn"
+                  },
+                  "name": "Via del Mascherone",
+                  "mode": "walking",
+                  "weight": 12.14,
+                  "duration": 97.2,
+                  "distance": 121.4
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 0,
+                      "in": 2,
+                      "entry": [
+                        true,
+                        true,
+                        false
+                      ],
+                      "bearings": [
+                        15,
+                        120,
+                        240
+                      ],
+                      "location": [
+                        12.471305,
+                        41.8947
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.471305,
+                        41.8947
+                      ],
+                      [
+                        12.471314,
+                        41.89472
+                      ],
+                      [
+                        12.471323,
+                        41.894759
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 12,
+                    "bearing_before": 64,
+                    "location": [
+                      12.471305,
+                      41.8947
+                    ],
+                    "modifier": "left",
+                    "type": "turn"
+                  },
+                  "name": "Piazza Farnese",
+                  "mode": "walking",
+                  "weight": 0.57,
+                  "duration": 5.4,
+                  "distance": 6.7
+                },
+                {
+                  "intersections": [
+                    {
+                      "out": 2,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        45,
+                        195,
+                        315
+                      ],
+                      "location": [
+                        12.471323,
+                        41.894759
+                      ]
+                    },
+                    {
+                      "out": 2,
+                      "in": 1,
+                      "entry": [
+                        true,
+                        false,
+                        true
+                      ],
+                      "bearings": [
+                        45,
+                        135,
+                        315
+                      ],
+                      "location": [
+                        12.471038,
+                        41.894964
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.471323,
+                        41.894759
+                      ],
+                      [
+                        12.471038,
+                        41.894964
+                      ],
+                      [
+                        12.470779,
+                        41.895158
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 313,
+                    "bearing_before": 12,
+                    "location": [
+                      12.471323,
+                      41.894759
+                    ],
+                    "modifier": "left",
+                    "type": "continue"
+                  },
+                  "name": "Piazza Farnese",
+                  "mode": "walking",
+                  "weight": 5.28,
+                  "duration": 50.7,
+                  "distance": 63.3
+                },
+                {
+                  "intersections": [
+                    {
+                      "in": 0,
+                      "entry": [
+                        true
+                      ],
+                      "bearings": [
+                        135
+                      ],
+                      "location": [
+                        12.470779,
+                        41.895158
+                      ]
+                    }
+                  ],
+                  "driving_side": "right",
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        12.470779,
+                        41.895158
+                      ],
+                      [
+                        12.470779,
+                        41.895158
+                      ]
+                    ],
+                    "type": "LineString"
+                  },
+                  "maneuver": {
+                    "bearing_after": 0,
+                    "bearing_before": 315,
+                    "location": [
+                      12.470779,
+                      41.895158
+                    ],
+                    "type": "arrive"
+                  },
+                  "name": "Piazza Farnese",
+                  "mode": "walking",
+                  "weight": 0,
+                  "duration": 0,
+                  "distance": 0
+                }
+              ],
+              "weight": 73.21,
+              "summary": "Vicolo del Cinque, Via del Mascherone",
+              "duration": 634.5,
+              "distance": 793.5
+            }
+          ],
+          "weight_name": "routability",
+          "geometry": {
+            "coordinates": [
+              [
+                12.46901,
+                41.889957
+              ],
+              [
+                12.468978,
+                41.890025
+              ],
+              [
+                12.46895,
+                41.890084
+              ],
+              [
+                12.468913,
+                41.890074
+              ],
+              [
+                12.468896,
+                41.890109
+              ],
+              [
+                12.468852,
+                41.890194
+              ],
+              [
+                12.4688,
+                41.89018
+              ],
+              [
+                12.468775,
+                41.890227
+              ],
+              [
+                12.468803,
+                41.890237
+              ],
+              [
+                12.46883,
+                41.890249
+              ],
+              [
+                12.469041,
+                41.890277
+              ],
+              [
+                12.469064,
+                41.890276
+              ],
+              [
+                12.469063,
+                41.890416
+              ],
+              [
+                12.469059,
+                41.890464
+              ],
+              [
+                12.469121,
+                41.890543
+              ],
+              [
+                12.469304,
+                41.890719
+              ],
+              [
+                12.469695,
+                41.891031
+              ],
+              [
+                12.470157,
+                41.891362
+              ],
+              [
+                12.470062,
+                41.891493
+              ],
+              [
+                12.470063,
+                41.891517
+              ],
+              [
+                12.470068,
+                41.891648
+              ],
+              [
+                12.470072,
+                41.89166
+              ],
+              [
+                12.47008,
+                41.891671
+              ],
+              [
+                12.470332,
+                41.891847
+              ],
+              [
+                12.470255,
+                41.891909
+              ],
+              [
+                12.470319,
+                41.891953
+              ],
+              [
+                12.470283,
+                41.892017
+              ],
+              [
+                12.470315,
+                41.892038
+              ],
+              [
+                12.471226,
+                41.892655
+              ],
+              [
+                12.471168,
+                41.8927
+              ],
+              [
+                12.471194,
+                41.89272
+              ],
+              [
+                12.471207,
+                41.89273
+              ],
+              [
+                12.471221,
+                41.892804
+              ],
+              [
+                12.471232,
+                41.892865
+              ],
+              [
+                12.471238,
+                41.892869
+              ],
+              [
+                12.471217,
+                41.892882
+              ],
+              [
+                12.47111,
+                41.892955
+              ],
+              [
+                12.471048,
+                41.893009
+              ],
+              [
+                12.47098,
+                41.893066
+              ],
+              [
+                12.470865,
+                41.893175
+              ],
+              [
+                12.470609,
+                41.893363
+              ],
+              [
+                12.470442,
+                41.893492
+              ],
+              [
+                12.470451,
+                41.893499
+              ],
+              [
+                12.470503,
+                41.893536
+              ],
+              [
+                12.470531,
+                41.893557
+              ],
+              [
+                12.470575,
+                41.893589
+              ],
+              [
+                12.470495,
+                41.893686
+              ],
+              [
+                12.47028,
+                41.893921
+              ],
+              [
+                12.470678,
+                41.894216
+              ],
+              [
+                12.471293,
+                41.894696
+              ],
+              [
+                12.471298,
+                41.894698
+              ],
+              [
+                12.471305,
+                41.8947
+              ],
+              [
+                12.471314,
+                41.89472
+              ],
+              [
+                12.471323,
+                41.894759
+              ],
+              [
+                12.471038,
+                41.894964
+              ],
+              [
+                12.470779,
+                41.895158
+              ]
+            ],
+            "type": "LineString"
+          },
+          "weight": 73.21,
+          "duration": 634.5,
+          "distance": 793.5
+        }
+      ],
+      "waypoints": [
+        {
+          "hint": "_DERhpn7Z4lCAAAA1gAAADUBAAAVAAAA_RkAQb01zUE7ChVCg3skQD8AAADOAAAAKwEAABUAAAB4AAAAEkO-AKUwfwIwQ74ArTB_Ag4ADwoAAAAA",
+          "location": [
+            12.46901,
+            41.889957
+          ],
+          "name": "Piazza di Sant'Egidio",
+          "distance": 2.644153939
+        },
+        {
+          "hint": "YzT8hGk0_IQAAAAALgEAAAAAAAAAAAAAAAAAADMjEUIAAAAAAAAAAAAAAAAiAQAAAAAAAAAAAAB4AAAA-0m-APZEfwL7Sb4A9kR_AgAAzwIAAAAAZaGUhGQ0_IQiAAAAAAAAAAoAAAAAAAAAce-DQAAAAAD_aJk_AAAAACEAAAAAAAAACgAAAAAAAAB4AAAA-0m-APZEfwL7Sb4A9kR_AgIAfwQAAAAAYjT8hGc0_IQAAAAA_gAAAAAAAAAAAAAAAAAAAEKE80EAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAB4AAAA-0m-APZEfwL7Sb4A9kR_AgAAfwgAAAAA",
+          "location": [
+            12.470779,
+            41.895158
+          ],
+          "name": "Piazza Farnese / Piazza Farnese / Piazza Farnese",
+          "distance": 0
+        }
+      ]
+    },
+    "reason": "Route includes mapped stairs; not selected and not a verified distance baseline."
+  },
+  "transit_review": {
+    "status": "no_practical_alternative",
+    "source_ref": "GTFS-DEC05",
+    "rationale": "No direct scheduled trip in 16 samples with access walks at most 450 m each and wait at most 30 min. See transit-leg-02.json."
+  },
+  "route_sha256": "d1c2dc08e5f712877f71074b4fcaafe041ae69289efe0241a3cabfc5b80acc16"
+}

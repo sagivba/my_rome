@@ -357,7 +357,12 @@
         "ROUTE-0006",
         "ROUTE-0007",
         "ROUTE-0009",
-        "ROUTE-0021"
+        "ROUTE-0021",
+        "ROUTE-0010",
+        "ROUTE-0014",
+        "ROUTE-0022",
+        "ROUTE-0023",
+        "ROUTE-0024"
       ]
     }
   ],
@@ -2427,6 +2432,60 @@
       "verified_claim": "Turismo Roma: Rome in 72 hours"
     },
     {
+      "id": "R0010-TOUR",
+      "url": "https://www.turismoroma.it/en/itineraries/rome-72-hours",
+      "checked_at": "2026-12-02",
+      "verified_claim": "Municipal itinerary provides context and places; not an assertion of the measured route."
+    },
+    {
+      "id": "R0010-FOOT",
+      "url": "https://routing.openstreetmap.de/",
+      "checked_at": "2026-12-05",
+      "verified_claim": "Pedestrian routing for three revised legs; recorded measurements do not establish current access."
+    },
+    {
+      "id": "R0014-VAT",
+      "url": "https://www.museivaticani.va/content/museivaticani/en/info/come-raggiungerci.html",
+      "checked_at": "2026-12-05",
+      "verified_claim": "כניסה למוזיאונים ב-Viale Vaticano"
+    },
+    {
+      "id": "R0014-STP",
+      "url": "https://www.basilicasanpietro.va/en/entering-the-basilica",
+      "checked_at": "2026-12-05",
+      "verified_claim": "בידוק בצד ימין של הכיכר מול הבזיליקה"
+    },
+    {
+      "id": "R0014-PIA",
+      "url": "https://romamobilita.it/piani-e-progetti/piazza-pia/",
+      "checked_at": "2026-12-05",
+      "verified_claim": "מיזם המרחב להולכי רגל; אינו ראיה לגישה נוכחית"
+    },
+    {
+      "id": "R0014-METRO",
+      "url": "https://www.comune.roma.it/web/it/notizia/nuovi-cantieri-metro-c-modifiche-viabilita.page",
+      "checked_at": "2026-12-05",
+      "verified_claim": "הודעה מ-24 בפברואר 2026 על סגירת הגישה לגנים דרך Viale Ceccarelli ושינוי מעברים"
+    },
+    {
+      "id": "R0014-CAST",
+      "url": "https://direzionemuseiroma.cultura.gov.it/museo-nazionale-di-castel-santangelo/",
+      "checked_at": "2026-12-05",
+      "verified_claim": "מידע ביקור במצודה וב-Passetto di Borgo"
+    },
+    {
+      "id": "R0014-OSM",
+      "url": "https://www.openstreetmap.org/copyright",
+      "checked_at": "2026-12-05",
+      "verified_claim": "ייחוס מקור גרף ההליכה; לא אימות שטח"
+    },
+    {
+      "id": "R0014-METRO-OCT",
+      "url": "https://www.romametropolitane.it/articolo.asp?CodArt=246&CodMenu=245",
+      "checked_at": "2026-12-05",
+      "verified_claim": "October 2026 progress report identifies the active Piazza Pia/Castel Sant'Angelo worksite; it does not certify the entire adjacent footway."
+    },
+    {
       "id": "FOLK-OVID10",
       "url": "https://bcs.fltr.ucl.ac.be/metam/met10/m10-1-142.htm",
       "checked_at": "2026-12-05",
@@ -2434,15 +2493,15 @@
     },
     {
       "id": "FOLK-OVID14-ARDEA",
-      "url": "https://latin.packhum.org/loc/959/6/220/282-286%2C1195-1199%2C1221-1225",
-      "checked_at": "2026-12-05",
-      "verified_claim": "לטינית: אחרי שרפת ארדאה קם עוף מן האפר ונושא את שם העיר."
+      "url": "https://www.poetryintranslation.com/PITBR/Latin/Metamorph14.php",
+      "checked_at": "2026-12-07",
+      "verified_claim": "ספר י״ד 566–580, תרגום קליין: עוף עולה מאפר ארדאה ונושא את שם העיר."
     },
     {
       "id": "FOLK-OVID14-PICUS",
-      "url": "https://ovid.lib.virginia.edu/trans/Metamorph14.htm",
-      "checked_at": "2026-12-05",
-      "verified_claim": "פיקוס וקאננס, חיזורי קירקה והשינוי לנקר ביערות לאציו."
+      "url": "https://www.poetryintranslation.com/PITBR/Latin/Metamorph14.php",
+      "checked_at": "2026-12-07",
+      "verified_claim": "פיקוס הופך לנקר; צבע הגלימה בנוצות הראש והעורף, וסיכת הזהב בנוצות העורף. ספר י״ד 320–396, תרגום קליין."
     },
     {
       "id": "FOLK-VATICAN-PINE",
@@ -2483,8 +2542,8 @@
     {
       "id": "FOLK-PHAEDRUS",
       "url": "https://la.wikisource.org/wiki/Fabulae_(Phaedrus)/Liber_I#XIII._Vulpis_et_corvus.",
-      "checked_at": "2026-12-05",
-      "verified_claim": "השועל, העורב והגבינה, ובפרט שלוש שורות החנופה."
+      "checked_at": "2026-12-07",
+      "verified_claim": "משלים א׳ 13, שורות 6–8, תעתיק לטיני ב־Wikisource; corvus."
     },
     {
       "id": "FOLK-PLINY10-CROW",
@@ -2506,9 +2565,9 @@
     },
     {
       "id": "FOLK-VIRGIL",
-      "url": "https://classics.fas.harvard.edu/publications/virgil-aeneid-6185%E2%80%93204-read-latin-wendell-clausen",
-      "checked_at": "2026-12-05",
-      "verified_claim": "שתי יוני ונוס מוליכות את איניאס אל הענף הזהוב."
+      "url": "https://clasp.ell.ox.ac.uk/db-latest/poem/%C2%A3.VERGIL.Aeneid06",
+      "checked_at": "2026-12-07",
+      "verified_claim": "איניאדה ו׳ 185–211: יוני ונוס מוליכות את איניאס לענף והוא נוטל אותו."
     },
     {
       "id": "FOLK-ZANAZZO",
@@ -2536,9 +2595,15 @@
     },
     {
       "id": "FOLK-COLUMELLA",
-      "url": "https://latin.packhum.org/loc/845/2/117",
-      "checked_at": "2026-12-05",
-      "verified_claim": "גידול כמה קבוצות של עופות מים במכלאה, איטום חומה והגנה מפני טורפים; אין זיהוי ברכייה."
+      "url": "https://www.latin.it/autore/columella/res_rustica/08/15.lat",
+      "checked_at": "2026-12-07",
+      "verified_claim": "על החקלאות ח׳ 15.1–2: גידול קבוצות עופות מים, רשת והחלקת החומה בטיח; אין זיהוי ברכייה."
+    },
+    {
+      "id": "FOLK-PLINY10-CROW-LATIN",
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/10%2A.html",
+      "checked_at": "2026-12-07",
+      "verified_claim": "תולדות הטבע י׳, פרקים 14–15: הבחנה בין cornix ו־corvus בנוסח הלטיני."
     }
   ],
   "entries": [
@@ -9839,7 +9904,8 @@
         "SRC-NATURE-CROW-ITALY",
         "SRC-NATURE-CROW-ID",
         "SRC-NATURE-JACKDAW-ID",
-        "FOLK-PLINY10-CROW"
+        "FOLK-PLINY10-CROW",
+        "FOLK-PLINY10-CROW-LATIN"
       ],
       "scope_id": "nature",
       "research_status": "reviewed",
@@ -10159,6 +10225,183 @@
         "יש להשלים ראיית רציפות וחצייה מקומית במקטע 4 ב־Corso del Rinascimento ליד Piazza delle Cinque Lune."
       ],
       "last_verified": "2026-12-03",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "ROUTE-0010",
+      "kind": "route",
+      "name_he": "מטרסטוורה לרובע היהודי דרך כיכר פרנזה",
+      "name": "Trastevere to the Jewish Quarter via Piazza Farnese",
+      "name_local": "Da Trastevere al Ghetto passando per Piazza Farnese",
+      "aliases": [],
+      "area": "Trastevere / Regola / Sant’Angelo",
+      "path": "80-Routes/routes/Trastevere-Jewish-Quarter.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "R0010-TOUR",
+        "R0010-FOOT"
+      ],
+      "scope_id": "routes",
+      "research_status": "partial",
+      "implementation_status": "implemented",
+      "maturity": "R2",
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "במקטעים 1–2 יש לאמת בשטח או בתיעוד חזותי עדכני את רצף המעבר בכיכר סנט׳אג׳ידיו ואת נקודת העמידה. אישור בעל האתר אינו אימות שטח.",
+        "במקטע 7 יש להשלים ראיית רצף מדרכה וחציות וכן קו ראייה לתיאטרון מרקלוס מן הנקודה המאושרת; אין להסתמך על מעבר ארכאולוגי תלוי שעות.",
+        "נדרש קו ייחוס רגלי קצר ותקין עם ראיית גישה למקטעים 1, 2 ו־7, והכרעת Q4/Q5 לפני פרסום."
+      ],
+      "last_verified": "2026-12-05",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "ROUTE-0014",
+      "kind": "route",
+      "name_he": "מהוותיקן לקסטל סנט׳אנג׳לו",
+      "name": "Vatican to Castel Sant’Angelo and Piazza Cavour",
+      "name_local": "Dal Vaticano a Castel Sant’Angelo e Piazza Cavour",
+      "aliases": [],
+      "area": "Vatican / Borgo / Prati",
+      "path": "80-Routes/routes/Vatican-Castel-Sant-Angelo.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "R0014-VAT",
+        "R0014-STP",
+        "R0014-PIA",
+        "R0014-METRO",
+        "R0014-CAST",
+        "R0014-OSM",
+        "R0014-METRO-OCT"
+      ],
+      "scope_id": "routes",
+      "research_status": "partial",
+      "implementation_status": "implemented",
+      "maturity": "R2",
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "Q4 PIAZZA-PIA: garden access restricted; adjacent exterior footway likely available but current continuity not established; dashed illustrative trace only; omit navigation across stops 2–3.",
+        "Q4/Q5 remain open: no field verification, current crossing evidence, or independently verified continuous route."
+      ],
+      "last_verified": "2026-12-05",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "ROUTE-0022",
+      "kind": "route",
+      "name_he": "מטרווי למדרגות הספרדיות",
+      "name": "Trevi and Spanish Steps",
+      "name_local": "Da Fontana di Trevi a Piazza di Spagna",
+      "aliases": [],
+      "area": "Centro storico",
+      "path": "80-Routes/routes/Trevi-Spanish-Steps.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "SRC-CENTRAL-ROME-OSM",
+        "SRC-0007",
+        "SRC-0152",
+        "SRC-0153",
+        "SRC-0207",
+        "SRC-0208",
+        "SRC-0010",
+        "SRC-0031",
+        "SRC-0187",
+        "SRC-0188",
+        "SRC-0008"
+      ],
+      "scope_id": "routes",
+      "research_status": "partial",
+      "implementation_status": "implemented",
+      "maturity": "R1",
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "Q4 NAZARENO: street viewpoint line of sight unconfirmed; archaeological site temporarily closed.",
+        "Q4/Q5: continuous access and elevation not verified; station-only visitor guide. Owner approved length exception 1.612 km."
+      ],
+      "last_verified": "2026-12-05",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "ROUTE-0023",
+      "kind": "route",
+      "name_he": "מהקירקוס מקסימוס למרחצאות קרקלה",
+      "name": "Circus Maximus and Caracalla",
+      "name_local": "Dal Circo Massimo alle Terme di Caracalla",
+      "aliases": [],
+      "area": "Aventino / Piccolo Aventino",
+      "path": "80-Routes/routes/Circus-Maximus-Caracalla.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "SRC-CENTRAL-ROME-OSM",
+        "SRC-0023",
+        "SRC-0027",
+        "SRC-0120",
+        "SRC-0121",
+        "SRC-0130",
+        "SRC-0131"
+      ],
+      "scope_id": "routes",
+      "research_status": "partial",
+      "implementation_status": "implemented",
+      "maturity": "R1",
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "Q4 CARACALLA: Google Maps walking preview reviewed for Moletta to ticket office; individual crossings and current access not field verified; revised distance not measured.",
+        "Q4/Q5: extension entrance and access unresolved; station-only map with one separately reviewed walking link; R1 retained. Owner approved update."
+      ],
+      "last_verified": "2026-12-05",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "ROUTE-0024",
+      "kind": "route",
+      "name_he": "וילה בורגזה — מאמנות לטבע",
+      "name": "Villa Borghese - Art and Natural History",
+      "name_local": "Villa Borghese — dall’arte alla natura",
+      "aliases": [],
+      "area": "Villa Borghese / Parioli",
+      "path": "80-Routes/routes/Villa-Borghese-Art-and-Nature.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "SRC-CENTRAL-ROME-OSM",
+        "SRC-0046",
+        "SRC-0197",
+        "SRC-0198",
+        "SRC-0189",
+        "SRC-0190",
+        "SRC-0047",
+        "SRC-0201",
+        "SRC-0202"
+      ],
+      "scope_id": "routes",
+      "research_status": "partial",
+      "implementation_status": "implemented",
+      "maturity": "R1",
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "Q4 ARANCIERA: gate opening and independent raw OSM node verification pending; map gap at gate.",
+        "Q4/Q5: visitor guide only; zoology sidewalk candidate; no continuous navigation."
+      ],
+      "last_verified": "2026-12-06",
       "species_group": null,
       "exceptional_species": false,
       "exception_reason": null

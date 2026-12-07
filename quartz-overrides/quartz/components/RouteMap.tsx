@@ -2,6 +2,7 @@ import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } fro
 import style from "./styles/routeMap.scss"
 import { FilePath, resolveRelative, slugifyFilePath } from "../util/path"
 import type { RouteSegment } from "./scripts/routeMap"
+import { reviewedWalkingLinks, googleStopLocationUrl, canUseAutomaticWalking } from "./routeWalkingLinks"
 
 type MapStop = { page?: string; label: string; lat: number; lon: number }
 type RouteMapData = { stops?: MapStop[]; segments?: RouteSegment[]; verified?: string | boolean; source?: string }
@@ -21,7 +22,7 @@ const googleDirectionsUrl = (stops: MapStop[]) => {
 
 const RouteMap: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps) => {
   const map = fileData.frontmatter?.route_map as RouteMapData | undefined
-  const stops = map?.stops?.filter((stop) => stop.label && Number.isFinite(stop.lat) && Number.isFinite(stop.lon))
+  const stops = map?.stops?.filter((stop) => stop.label && googleStopLocationUrl(stop.lat, stop.lon) !== undefined)
   if (!stops || stops.length < 2) return null
 
   const slugs = allFiles.flatMap(({ slug }) => (slug ? [slug] : []))
@@ -38,7 +39,9 @@ const RouteMap: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps)
   const hasAdvisory = measured.some(({ advisory }) => advisory)
 
   const segments: MapStop[][] = []
-  if (verified !== false && !hasAdvisory && !fileData.frontmatter?.route_access_notice) {
+  const automaticNavigation = canUseAutomaticWalking(verified, hasAdvisory, Boolean(fileData.frontmatter?.route_access_notice))
+  const reviewedLinks = automaticNavigation ? [] : reviewedWalkingLinks(fileData.frontmatter?.route_reviewed_walking_links)
+  if (automaticNavigation) {
     for (let start = 0; start < stops.length - 1; start += 4) {
       segments.push(stops.slice(start, start + 5))
     }
@@ -56,10 +59,21 @@ const RouteMap: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps)
       <ol class="route-map__legend">
         {stops.map((stop) => {
           const href = stop.page ? pageHref(stop.page) : undefined
-          return <li>{href ? <a href={href} class="internal">{stop.label}</a> : stop.label}</li>
+          const locationUrl = googleStopLocationUrl(stop.lat, stop.lon)
+          return <li>
+            {href ? <a href={href} class="internal">{stop.label}</a> : stop.label}
+            {locationUrl && <a class="route-map__location" href={locationUrl} target="_blank" rel="noopener"
+              aria-label={`מיקום ב-Google Maps: ${stop.label}`}>מיקום ב-Google Maps</a>}
+          </li>
         })}
       </ol>
+      <p class="route-map__note">קישורי המיקום פותחים נקודה בלבד ב-Google Maps, לא תוואי הליכה מאומת.</p>
+      {!automaticNavigation && reviewedLinks.length === 0 && <p class="route-map__note">לא מוצע ניווט הליכה רציף: יש לבחור דרך ציבורית פתוחה ולבדוק את אזהרות הגישה.</p>}
+      {reviewedLinks.length > 0 && <p class="route-map__note">מקטעי הליכה זמינים ב-Google Maps. אין ניווט רציף דרך המקטע שבבדיקה.</p>}
       <div class="route-map__actions">
+        {reviewedLinks.map(({ url, label }) => (
+          <a class="route-map__button" href={url} target="_blank" rel="noopener">{label}</a>
+        ))}
         {segments.map((segment, index) => (
           <a class="route-map__button" href={googleDirectionsUrl(segment)} target="_blank" rel="noopener">
             {segments.length === 1 ? "פתיחת המסלול ב-Google Maps" : `פתיחת חלק ${index + 1} ב-Google Maps`}

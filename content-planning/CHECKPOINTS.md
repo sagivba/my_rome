@@ -88,3 +88,7 @@ The CLI dry run identified 200 new paths with zero conflicts. Applied the [stub 
 - Q2: אישור חלקי של 17 מתוך 19 יחידות. רישומי ההמשך של שני הירגזים נשמרו באמצעות `preserve-drafts`.
 - Q3: אימות ה־Vault, הקישורים והרישיונות עבר. 121 בדיקות Python עברו ובניית Quartz 5.4.2 עברה. נבדקו 19 דפי מינים בפלט, לרבות הכותרות, סימון התרגום מלטינית והחרגת מסמכי המחקר מהאתר.
 - Q4/Q5: נדרשת ביקורת עריכה עצמאית על ההטמעה ועל ההבחנה בין מין לקבוצה. ממצאים שיירשמו יטופלו ויאומתו לפני פרסום.
+
+## 2026-12-07 — 05D folklore Q5 editorial corrections (PR #47)
+
+Prepared 17 nature pages on current main. Eight pages received targeted editorial/source corrections. All 165 public release records retained. The original Q2 files are historical snapshots; revised research and manifest use the _q5 suffix. NATURE-0043 and NATURE-0045 remain separate follow-ups without invented folklore. Q4/Q5 gate evaluation and current-head automated checks still required before merge. Gombito source was available as indexed municipal text but direct opening failed; corroborated by Lazio Parks and RAI News. No publication claimed.

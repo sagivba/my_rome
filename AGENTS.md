@@ -6,7 +6,7 @@
 - Follow `workflow/00-08_WORKFLOW.md`, numbered stage contracts, approved policies and schemas. The catalog is the tracking source of truth; the Markdown vault is the content source of truth.
 - Keep `workflow/`, `content-planning/` and `.travel-private/` outside the Quartz content allowlist. In a public repository, even non-published tracked files are public. Never commit personal trip data; use ignored local `.travel-private/` only.
 - Preserve the existing design, Quartz pin, source/image policies and content paths. Do not upgrade existing sites automatically.
-- Publish only eligible units after the applicable Q gates; R3 with independent Q4/Q5 and no material blocker is sufficient for a regular route. No Git writes or deployment without explicit authorization.
+- Use the city-guide format by default for urban walks: ordered places, a Leaflet/OpenStreetMap map and explicitly approximate distance and time. A guidance line may illustrate the measured walk: mark uncertain stretches and break the line at known unusable or unresolved connections. Verify specific access risks proportionately; never provide directions through a known unresolved connection. A verified continuous route still requires R3 with independent Q4/Q5. See [05C](workflow/05C_ROUTE_VERIFICATION.md). No Git writes or deployment without explicit authorization.
 
 ## Purpose
 
@@ -54,7 +54,7 @@ For every archaeological illustration or historical reconstruction, including AI
 - Keep Quartz pinned unless an explicit upgrade task validates a newer version.
 - Do not move the vault into the runtime. Build scripts create a temporary content copy.
 - For layout/configuration changes, validate both Obsidian authoring and rendered RTL pages.
-- Use the shared Leaflet/OpenStreetMap route map on every published route. Follow the map requirements in [stage 05C](workflow/05C_ROUTE_VERIFICATION.md).
+- Use the shared Leaflet/OpenStreetMap route map on every published route. Provide a Google Maps coordinate-search link for every valid station, independently of walking-route verification. Keep automatic walking links limited to explicitly verified routes without access gaps, and otherwise use only separately reviewed walking links. Follow the map requirements in [stage 05C](workflow/05C_ROUTE_VERIFICATION.md).
 
 ## Scope discipline
 

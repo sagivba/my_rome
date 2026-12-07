@@ -45,5 +45,5 @@ species_group: birds
 - [Battisti ועמיתיו – סקר עופות מקננים בווילה דוריה פמפילי](https://www.researchgate.net/publication/406878594_Breeding_birds_in_the_largest_historical_urban_park_of_Rome_Villa_Doria_Pamphilj_community_structure_and_spatial_patterns_of_species_richness_and_occurrence)
 - [RSPB – יונת סלעים ויונת העיר](https://www.rspb.org.uk/birds-and-wildlife/rock-dove-feral-pigeon)
 - [RSPB – סימני זיהוי של יונת העצים](https://www.rspb.org.uk/birds-and-wildlife/woodpigeon)
-- [ורגיליוס, איניאדה ו׳, 185–204, נוסח לטיני](https://classics.fas.harvard.edu/publications/virgil-aeneid-6185%E2%80%93204-read-latin-wendell-clausen)
+- [ורגיליוס, איניאדה ו׳, 185–211, נוסח לטיני, CLASP](https://clasp.ell.ox.ac.uk/db-latest/poem/%C2%A3.VERGIL.Aeneid06)
 - [ג׳יג׳י זנאצו, מנהגים ואמונות של תושבי רומא, סעיף 131 על היונים](https://www.romasegreta.it/roma-nella-letteratura/zanazzo-giggi/usi-costumi-e-pregiudizi-del-popolo-di-roma/usi-costumi-credenze-leggende-e-pregiudizi-del-popolo-di-roma.html)

@@ -44,4 +44,4 @@ species_group: mammals
 - [רשות פארקי לאציו – הטבע בפארק דרך אפיה](https://www.parchilazio.it/appiaantica-natura)
 - [אוניברסיטת מישיגן – זיהוי השועל המצוי והתנהגותו](https://animaldiversity.org/accounts/Vulpes_vulpes/)
 - [LIPU – בעלי החיים בשמורת Castel di Guido](https://www.lipu.it/oasi-riserve/oasi-castel-guido)
-- [פדרוס, משלים א׳, 13, נוסח לטיני](https://la.wikisource.org/wiki/Fabulae_(Phaedrus)/Liber_I#XIII._Vulpis_et_corvus.)
+- [פדרוס, משלים א׳, 13, נוסח לטיני בתעתיק Wikisource](https://la.wikisource.org/wiki/Fabulae_(Phaedrus)/Liber_I#XIII._Vulpis_et_corvus.)

@@ -1,0 +1,7 @@
+# ROUTE-0024 / R07 visitor guide — release review
+
+Owner explicitly approved publication on 2026-12-06. Five station notes already in the reviewed public manifest: PLACE-0044, PLACE-1039, PLACE-1035, PLACE-0045, PLACE-1041. Research state R1; Q4/Q5 for continuous walking not passed. Base 91956d037371fefaa386520ead923a7283c3dae6.
+
+Measured/reconstructed network legs: 152.9, 425.8, 589.1, 930.9 m; sum 2098.7 m, model 1.2 m/s ~29 min, excludes access to lake and interior visits. Offline OSM dataset OSM-25537d933b73412d7a95, archive MY_ROME_05C_06_ROUTES_REVIEW.zip, graph SHA-256 fbab49a1da75c8ae292b5084017bceb1b2a460b6e4882a7707a56c88bd6b220e. © OpenStreetMap contributors, ODbL 1.0. https://www.openstreetmap.org/copyright
+
+The user supplied Grok-reported node 1421051128 (41.9128513,12.4847395), way 196195192; 11/11 ordered node IDs and 10/10 known coordinates match retained graph. Calculated adjacent edges 29.06 + 22.08 = 51.14 m. Raw OSM API response not independently retrieved; no proof of opening hours for the individual gate. Official technical document describes east gate: https://www.comune.roma.it/web-resources/cms/documents/Z743117658_Relazione_Tecnica_opere.pdf#page=31 . No route trace across the unresolved gap, no walking links. All displayed segments advisory. Zoology operator address Via Ulisse Aldrovandi 18; stop is candidate public sidewalk, not verified door. CI build required before merge.

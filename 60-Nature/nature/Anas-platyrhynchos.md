@@ -42,4 +42,4 @@ species_group: birds
 - [מדריך וינה – ערך המקור](https://github.com/sagivba/Vienna-2026-tour-guide/blob/d2f5d3b760d82d37c974aae205fc325c4ff4582f/60-Nature/Birds/Mallard.md)
 - [עיריית רומא – וילה דוריה פמפילי והאגם הגדול](https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF77018)
 - [RSPB – סימני זיהוי של הברכייה](https://www.rspb.org.uk/birds-and-wildlife/mallard)
-- [קולומלה, על החקלאות ח׳, 15, נוסח לטיני](https://latin.packhum.org/loc/845/2/117)
+- [קולומלה, על החקלאות ח׳, 15.1–2, נוסח לטיני](https://www.latin.it/autore/columella/res_rustica/08/15.lat)

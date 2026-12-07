@@ -18,6 +18,10 @@
       "slug": "00-Index/Destination"
     },
     {
+      "label": "מסלולי הליכה",
+      "slug": "00-Index/Routes"
+    },
+    {
       "label": "מדריך ויטרוביוס",
       "slug": "static/guides/vitruvius-rome.html"
     },

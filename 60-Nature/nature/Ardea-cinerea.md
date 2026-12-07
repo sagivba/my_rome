@@ -44,4 +44,4 @@ species_group: birds
 - [רשות פארקי לאציו – הטבע בפארק דרך אפיה](https://www.parchilazio.it/appiaantica-natura)
 - [LIPU – זיהוי האנפה האפורה, בית גידול ונדידה](https://www.lipu.it/uccelli/conoscerli-proteggerli/airone-cenerino)
 - [Italian Botanical Heritage – נוכחות אנפה אפורה במקטע הטיבר](https://luoghi.italianbotanicalheritage.com/oasi-urbana-del-tevere/)
-- [אובידיוס, מטמורפוזות י״ד, 566–580](https://latin.packhum.org/loc/959/6/220/282-286%2C1195-1199%2C1221-1225)
+- [אובידיוס, מטמורפוזות י״ד, 566–580, תרגום א׳ ס׳ קליין](https://www.poetryintranslation.com/PITBR/Latin/Metamorph14.php)

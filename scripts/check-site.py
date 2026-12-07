@@ -1,5 +1,7 @@
 """Run source and rendered-output quality gates from a repository checkout."""
 import argparse
+from html.parser import HTMLParser
+import re
 from contextlib import ExitStack
 import os
 from pathlib import Path
@@ -25,6 +27,78 @@ def run_cli(*args):
             cwd=ROOT,
             check=True,
         )
+
+
+class RouteButtons(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.urls = []
+        self.has_canvas = False
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        classes = (attrs.get('class') or '').split()
+        if 'route-map__canvas' in classes:
+            self.has_canvas = True
+        if tag == 'a' and 'route-map__button' in classes:
+            self.urls.append(attrs.get('href'))
+
+
+def check_reviewed_route_buttons():
+    """Verify the actual rendered buttons equal the existing reviewed body links."""
+    for slug in ('Imperial-Rome', 'Central-Rome-Squares', 'Trastevere-Jewish-Quarter',
+                 'Vatican-Castel-Sant-Angelo'):
+        source = ROOT / '80-Routes/routes' / (slug + '.md')
+        expected = re.findall(r'https://www\.google\.com/maps/dir/\?[^)\s]+',
+                              source.read_text(encoding='utf-8'))
+        # Quartz may emit a case-normalized alias as well as the canonical page.
+        # Select real content by its map canvas, not an alias/redirect.
+        bases = (ROOT / OUTPUT / '80-Routes/routes' / slug,
+                 ROOT / OUTPUT / '80-routes/routes' / slug.lower())
+        pages = set(p for base in bases for p in (base.with_suffix('.html'), base / 'index.html')
+                    if p.is_file())
+        rendered = []
+        for page in sorted(pages):
+            parser = RouteButtons()
+            parser.feed(page.read_text(encoding='utf-8'))
+            if parser.has_canvas:
+                rendered.append(page)
+                if not expected or parser.urls != expected:
+                    raise ValueError(f'Reviewed walking buttons differ: {page}: {parser.urls!r}')
+        if not rendered:
+            raise ValueError(f'Rendered route with map missing: {slug}')
+        print(f'Reviewed walking buttons: {slug}: {len(expected)}')
+
+
+class PrimaryMenuLinks(HTMLParser):
+    """Collect links from each primary menu in the rendered homepage."""
+
+    def __init__(self):
+        super().__init__()
+        self.menu = None
+        self.links = {"mobile": [], "desktop": []}
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "nav":
+            classes = (attrs.get("class") or "").split()
+            self.menu = next((mode for mode in self.links
+                              if f"primary-navigation--{mode}" in classes), None)
+        if tag == "a" and self.menu:
+            self.links[self.menu].append(attrs.get("href"))
+
+    def handle_endtag(self, tag):
+        if tag == "nav":
+            self.menu = None
+
+
+def check_route_menu():
+    menu = PrimaryMenuLinks()
+    menu.feed((ROOT / OUTPUT / "index.html").read_text(encoding="utf-8"))
+    for mode, links in menu.links.items():
+        if "./00-index/routes" not in links:
+            raise ValueError(f"The walking routes index is missing from the {mode} primary menu")
+    print("Walking routes index is linked from the mobile and desktop menus")
 
 
 def check_build():
@@ -76,6 +150,8 @@ def check_build():
         subprocess.run([*command, '--concurrency', '1'], cwd=ROOT, env=environment, check=True)
         run_cli('check-build', '--output', OUTPUT, '--base-url', f'https://{base_url}/',
                 '--draft-canary', draft, '--private-canary', private)
+        check_reviewed_route_buttons()
+    check_route_menu()
 
 
 if __name__ == '__main__':
