@@ -206,6 +206,28 @@ def check_borghese_city_guide(meta, body, lead):
             'ROUTE-0024: navigation links not approved')
 
 
+def check_testaccio_city_guide(meta, body, lead):
+    """Pin the retained R05 geometry and allow only five coordinate location links."""
+    data = meta.get('route_map')
+    require(isinstance(data, dict) and data.get('verified') is False
+            and not meta.get('route_reviewed_walking_links'),
+            'ROUTE-0025: unverified map required')
+    digest = sha256(json.dumps(data, sort_keys=True, ensure_ascii=False,
+                               separators=(',', ':')).encode()).hexdigest()
+    require(digest == '3e537ef22be10e85f5461fcfdf9497856d62c926934c2767e820122d4e705398',
+            'ROUTE-0025: retained advisory geometry or gap changed')
+    require(all(s in lead for s in ('לא הוראת ניווט', 'פערים', 'Via Romolo Gessi',
+                                   'Via Marmorata', 'Via di Porta Lavernale', 'טרם אומתה'))
+            and 'access-notice' in meta.get('tags', []),
+            'ROUTE-0025: missing access warning')
+    for stop in data['stops']:
+        url = f"https://www.google.com/maps/search/?api=1&query={stop['lat']},{stop['lon']}"
+        require(body.count(url) == 1, 'ROUTE-0025: missing or duplicate location link')
+        body = body.replace(url, '', 1)
+    require(not re.search(r'google\.[^\s/]+/maps|maps\.app\.goo\.gl|goo\.gl/maps|maps\.google\.|<iframe|<script|data-segments', body, re.I),
+            'ROUTE-0025: navigation links not approved')
+
+
 def public_catalog(root):
     """Return the effective catalog, or None on a checkout without a release manifest."""
     manifest_path = root / MANIFEST
@@ -262,6 +284,8 @@ def public_catalog(root):
                 check_caracalla_city_guide(meta, body, lead)
             elif advisory == 'borghese-city-guide':
                 check_borghese_city_guide(meta, body, lead)
+            elif advisory == 'testaccio-city-guide':
+                check_testaccio_city_guide(meta, body, lead)
             else:
                 check_squares_advisory(meta, body, lead)
         else:

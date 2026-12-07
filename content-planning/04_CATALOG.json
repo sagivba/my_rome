@@ -362,7 +362,8 @@
         "ROUTE-0014",
         "ROUTE-0022",
         "ROUTE-0023",
-        "ROUTE-0024"
+        "ROUTE-0024",
+        "ROUTE-0025"
       ]
     }
   ],
@@ -10259,6 +10260,42 @@
       "gaps": [
         "Q4 ARANCIERA: gate opening and independent raw OSM node verification pending; map gap at gate.",
         "Q4/Q5: visitor guide only; zoology sidewalk candidate; no continuous navigation."
+      ],
+      "last_verified": "2026-12-06",
+      "species_group": null,
+      "exceptional_species": false,
+      "exception_reason": null
+    },
+    {
+      "id": "ROUTE-0025",
+      "kind": "route",
+      "name_he": "טסטאצ׳ו וגבעת האוונטין",
+      "name": "Testaccio and Aventine",
+      "name_local": "Testaccio e Aventino",
+      "aliases": [],
+      "area": "Testaccio / Aventino",
+      "path": "80-Routes/routes/Testaccio-Aventine.md",
+      "priority": "high",
+      "location": null,
+      "source_refs": [
+        "SRC-CENTRAL-ROME-OSM",
+        "SRC-0054",
+        "SRC-0056",
+        "SRC-0029",
+        "SRC-0051",
+        "SRC-0050",
+        "SRC-0249",
+        "SRC-0250"
+      ],
+      "scope_id": "routes",
+      "research_status": "partial",
+      "implementation_status": "implemented",
+      "maturity": "R1",
+      "image_status": "not_searched",
+      "publication_status": "draft",
+      "gaps": [
+        "Q4 TESTACCIO: riverside crossing 1415417790 near Via Romolo Gessi and candidate exterior sightlines unverified; gap in trace.",
+        "Q4/Q5: Via Marmorata and Via di Porta Lavernale pedestrian continuity and full ascent profile unresolved; visitor guide only, no walking links."
       ],
       "last_verified": "2026-12-06",
       "species_group": null,
