@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT / 'workflow/SCRIPTS'))
 sys.path.insert(0, str(ROOT / 'scripts'))
 from release_catalog import (CATALOG, MANIFEST, effective_catalog_path, public_catalog,
                              check_city_guide, CITY_GUIDE_STOPS, CITY_GUIDE_WALKING_URLS)
-from travel_track_b.common import Invalid
+from travel_track_b.common import Invalid, frontmatter
 
 
 class ReleaseCatalogTests(unittest.TestCase):
@@ -256,6 +256,64 @@ class ReleaseCatalogTests(unittest.TestCase):
             save(text + '\n[walking](https://www.google.com/maps/dir/?api=1)\n')
             with self.assertRaisesRegex(Invalid, 'navigation links not approved'):
                 public_catalog(root)
+
+    def test_testaccio_guide_advisory_exception(self):
+        with self.fixture() as (root, catalog, manifest, _):
+            path = '80-Routes/routes/Testaccio-Aventine.md'
+            entry = dict(id='ROUTE-0025', kind='route', path=path,
+                         implementation_status='implemented', publication_status='draft',
+                         maturity='R1', gaps=['Q4 TESTACCIO: unresolved crossing and climb'])
+            catalog.write_text(json.dumps({'entries': [entry]}))
+            note = root / path
+            note.parent.mkdir(parents=True)
+            text = (ROOT / path).read_text(encoding='utf-8')
+
+            def save(value):
+                note.write_text(value, encoding='utf-8')
+                manifest.write_text(json.dumps({'schema_version': 1, 'entries': [
+                    {'id': entry['id'], 'sha256': sha256(value.encode()).hexdigest()},
+                ]}))
+
+            save(text)
+            out = public_catalog(root)['entries'][0]
+            self.assertEqual(out['publication_status'], 'published')
+            self.assertEqual(out['maturity'], 'R1')
+            self.assertEqual(out['gaps'], entry['gaps'])
+            save(text.replace('verified: false', 'verified: true'))
+            with self.assertRaisesRegex(Invalid, 'unverified map'):
+                public_catalog(root)
+            save(text.replace('41.8807953', '41.8807954', 1))
+            with self.assertRaisesRegex(Invalid, 'geometry or gap changed'):
+                public_catalog(root)
+            save(text.replace('https://www.google.com/maps/search/?api=1&query=41.8812999,12.4737316', ''))
+            with self.assertRaisesRegex(Invalid, 'missing or duplicate location link'):
+                public_catalog(root)
+            save(text + '\n[walking](https://www.google.com/maps/dir/?api=1)\n')
+            with self.assertRaisesRegex(Invalid, 'navigation links not approved'):
+                public_catalog(root)
+
+    def test_testaccio_trace_matches_evidence_with_explicit_gaps(self):
+        path = ROOT / '80-Routes/routes/Testaccio-Aventine.md'
+        meta, _ = frontmatter(path.read_text(encoding='utf-8'))
+        source = ROOT / 'content-planning/evidence/route-0025/alternative_a_geometry.json'
+        evidence = json.loads(source.read_text(encoding='utf-8'))
+        data = meta['route_map']
+        self.assertEqual([stop['page'].rsplit('/', 1)[-1] for stop in data['stops']],
+                         ['Pyramid-of-Cestius', 'Monte-Testaccio', 'Emporium',
+                          'Santa-Sabina', 'Orange-Garden'])
+        self.assertEqual([data['stops'][2][k] for k in ('lat', 'lon')], evidence['stop'])
+        self.assertEqual(len(data['segments']), 7)
+        self.assertTrue(all(segment['advisory'] for segment in data['segments']))
+        edges = [(tuple(x), tuple(y)) for segment in data['segments'][1:-1]
+                 for x, y in zip(segment['points'], segment['points'][1:])]
+        expected = [(tuple(x), tuple(y)) for leg in evidence['changed_legs']
+                    for x, y, way in zip(leg['points_lat_lon'], leg['points_lat_lon'][1:], leg['ways'])
+                    if way not in {'894251602', '973348307', '106205318'}]
+        self.assertEqual(edges, expected)
+        distance = sum(evidence['unchanged_legs_m']) + sum(
+            leg['distance_m'] for leg in evidence['changed_legs'])
+        self.assertAlmostEqual(distance, evidence['total_m'])
+        self.assertEqual(f'{distance / 1000:.2f}', '3.01')
 
     def test_missing_manifest_rejects_public_stub(self):
         with self.fixture() as (root, _, manifest, _):

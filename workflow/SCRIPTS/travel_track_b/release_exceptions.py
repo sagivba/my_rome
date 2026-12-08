@@ -71,6 +71,16 @@ def borghese_city_guide(entry):
             and any(gap.startswith('Q4 ARANCIERA:') for gap in entry.get('gaps', [])))
 
 
+def testaccio_city_guide(entry):
+    """R05 visitor guide only; never a continuous walking approval."""
+    return (entry.get('id') == 'ROUTE-0025'
+            and entry.get('kind') == 'route'
+            and entry.get('path') == '80-Routes/routes/Testaccio-Aventine.md'
+            and entry.get('implementation_status') == 'implemented'
+            and entry.get('maturity') == 'R1'
+            and any(gap.startswith('Q4 TESTACCIO:') for gap in entry.get('gaps', [])))
+
+
 def segmented_advisory(entry):
     """Do not waive normal route gates for any other catalog item."""
     if imperial_rome_advisory(entry):
@@ -87,4 +97,6 @@ def segmented_advisory(entry):
         return 'caracalla-city-guide'
     if borghese_city_guide(entry):
         return 'borghese-city-guide'
+    if testaccio_city_guide(entry):
+        return 'testaccio-city-guide'
     return None
