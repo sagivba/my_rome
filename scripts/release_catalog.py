@@ -207,17 +207,17 @@ def check_borghese_city_guide(meta, body, lead):
 
 
 def check_testaccio_city_guide(meta, body, lead):
-    """Pin the retained R05 geometry and allow only five coordinate location links."""
+    """Pin the retained R05 alternative A geometry and allow only five coordinate location links."""
     data = meta.get('route_map')
     require(isinstance(data, dict) and data.get('verified') is False
             and not meta.get('route_reviewed_walking_links'),
             'ROUTE-0025: unverified map required')
     digest = sha256(json.dumps(data, sort_keys=True, ensure_ascii=False,
                                separators=(',', ':')).encode()).hexdigest()
-    require(digest == '3e537ef22be10e85f5461fcfdf9497856d62c926934c2767e820122d4e705398',
+    require(digest == '30ad56194582539ad191d2258351e6706112ad4f5c88ed90689acd3b21e840df',
             'ROUTE-0025: retained advisory geometry or gap changed')
-    require(all(s in lead for s in ('לא הוראת ניווט', 'פערים', 'Via Romolo Gessi',
-                                   'Via Marmorata', 'Via di Porta Lavernale', 'טרם אומתה'))
+    require(all(s in lead for s in ('לא הוראת ניווט', 'פערים', 'Via Rubattino',
+                                   'Clivo dei Publicii', 'טרם אומתה'))
             and 'access-notice' in meta.get('tags', []),
             'ROUTE-0025: missing access warning')
     for stop in data['stops']:

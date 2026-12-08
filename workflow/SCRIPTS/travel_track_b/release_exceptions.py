@@ -72,7 +72,7 @@ def borghese_city_guide(entry):
 
 
 def testaccio_city_guide(entry):
-    """Proposed R05 visitor guide only; never a continuous walking approval."""
+    """R05 visitor guide only; never a continuous walking approval."""
     return (entry.get('id') == 'ROUTE-0025'
             and entry.get('kind') == 'route'
             and entry.get('path') == '80-Routes/routes/Testaccio-Aventine.md'
