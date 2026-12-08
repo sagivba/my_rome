@@ -1,5 +1,7 @@
 # Vacation Travel Guide Template
 
+[לאתר My Rome](https://sagivba.github.io/my_rome/) — מדריך בעברית למקומות, למסלולי הליכה ולטיולי יום ברומא ובסביבתה.
+
 **לפני הקמת אתר חדש:** קראו ואשרו את [מדריך התהליך V2](workflow/00_START_HERE.html). מסמכי השלבים והפרומפטים הממוספרים נמצאים בתיקיית `workflow/`.
 
 פרטי טיול אישיים נשמרים מקומית בלבד ב־`.travel-private/`, מחוץ ל־Git ולנתיבי הפרסום. `90-Reference/Trip-Facts.md` מיועד למידע ציבורי בלבד.
