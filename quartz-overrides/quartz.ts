@@ -1,10 +1,11 @@
+import { h } from "preact"
 import CityMap from "./quartz/components/CityMap"
 import { romeMap } from "./quartz/components/romeMap"
 import PlaceMapLinks from "./quartz/components/PlaceMapLinks"
 import { Explorer } from "@quartz-community/explorer/components"
 import { componentRegistry } from "./quartz/components/registry"
 import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/config-loader"
-import { FilePath, slugifyFilePath } from "./quartz/util/path"
+import { FilePath, joinSegments, pathToRoot, slugifyFilePath } from "./quartz/util/path"
 import PrimaryNavigation from "./quartz/components/PrimaryNavigation"
 import RouteMap from "./quartz/components/RouteMap"
 import VisitStatus from "./quartz/components/VisitStatus"
@@ -36,6 +37,22 @@ const config = await loadQuartzConfig({
   baseUrl: process.env.QUARTZ_BASE_URL ?? siteIdentity.baseUrl,
 })
 config.plugins.transformers.splice(1, 0, SuppressDuplicateTitle())
+
+const homeScreenResources = [
+  { rel: "manifest", file: "rome.webmanifest" },
+  { rel: "apple-touch-icon", sizes: "180x180", file: "apple-touch-icon.png" },
+  { rel: "icon", type: "image/png", sizes: "192x192", file: "rome-app-icon-192.png" },
+  { rel: "icon", type: "image/png", sizes: "512x512", file: "rome-app-icon-512.png" },
+]
+config.plugins.transformers.push({
+  name: "RomeHomeScreenIcons",
+  externalResources: ({ cfg }) => ({
+    additionalHead: homeScreenResources.map(({ file, ...attributes }) => (page) => {
+      const root = page.slug === "404" ? new URL(`https://${cfg.configuration.baseUrl}`).pathname : pathToRoot(page.slug!)
+      return h("link", { ...attributes, href: joinSegments(root, "static", file) })
+    }),
+  }),
+})
 
 const baseLayout = await loadQuartzLayout()
 const beforeBody = baseLayout.defaults.beforeBody ?? []
