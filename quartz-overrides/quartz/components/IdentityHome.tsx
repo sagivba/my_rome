@@ -65,6 +65,7 @@ export default function IdentityHome(Content: QuartzComponent): QuartzComponent 
                     <li><a class="internal" href={siteHref(slug, target)}>{label}</a></li>
                   ))}
                 </ul>
+                <a class="internal" href={siteHref(slug, "00-Index/Rome-Map")}>רומא על המפה</a>
               </section>
             )
           }
