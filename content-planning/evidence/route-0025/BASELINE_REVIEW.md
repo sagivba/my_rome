@@ -25,4 +25,4 @@ Market archaeology 12, 13, 19, 20 December; port 12, 19 December; 10:00–13:00 
 
 ## Verification status
 
-Static geometry digest matches retained handoff; five coordinate links; no walking links; scoped release guard and negative regression tests proposed. Full Quartz build, rendered index/search, mobile RTL and actual Leaflet tiles must be checked before merge. No claim of independent Q4/Q5 or full site verification. 
+Static geometry digest matches retained handoff; five coordinate links; no walking links; scoped release guard and negative regression tests proposed. Full Quartz build, rendered index/search, mobile RTL and actual Leaflet tiles must be checked before merge. No claim of independent Q4/Q5 or full site verification.
