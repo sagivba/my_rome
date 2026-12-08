@@ -17,7 +17,7 @@
 | `navigation` | מערך מסודר של `label` ו־`slug`. המערך הריק מסתיר את התפריט. | ששת הקישורים המקוריים |
 | `hiddenTopLevel` | שמות תיקיות שיישארו מוסתרות בסייר | `Templates`, ‏`assets`, ‏`90-Reference` |
 | `home.sections` | סדר הצגת `intro`, ‏`quickLinks`, ‏`statistics` ו־`content` בדף הבית. `statistics` מציג את „העיר במספרים” לפי הערכים שפורסמו ומקשר לקטלוג הידע. | `["content"]` כשלא הוגדר ערך |
-| `home.intro` | `heading` ו־`text` אופציונלי | נדרש כש־`intro` מופיע בסדר הסעיפים |
+| `home.intro` | `heading`, `text` אופציונלי ו־`photo` אופציונלי עם קובץ מקומי, טקסט חלופי, כיתוב, יוצר, מקור ורישיון | נדרש כש־`intro` מופיע בסדר הסעיפים |
 | `home.quickLinks` | `heading`, מערך `items` של קישורים ו־`style` מסוג `cards` או `list` | הצגה ככרטיסים כשמוגדר הסעיף |
 | `home.markdownPath` | Note ציבורי תחת `00-Index/` המשמש תוכן לדף הבית. ה־Note לא יגדיר `permalink`. | `00-Index/Home.md` |
 | `components` | דגלי הפעלה לרכיבים | כל הרכיבים פעילים לפי כללי הפריסה של Quartz |

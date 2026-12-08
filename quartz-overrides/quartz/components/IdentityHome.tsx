@@ -1,4 +1,5 @@
 import { QuartzComponent } from "./types"
+import { FilePath, joinSegments, pathToRoot, slugifyFilePath } from "../util/path"
 import { siteHref, siteIdentity } from "../util/siteIdentity"
 import { HomeStatistics, KnowledgeCatalog, knowledgePath } from "./TravelStatistics"
 import styles from "./styles/identityHome.scss"
@@ -23,10 +24,25 @@ export default function IdentityHome(Content: QuartzComponent): QuartzComponent 
       <div class="identity-home" dir="rtl">
         {sections.map((section) => {
           if (section === "intro" && intro) {
+            const { photo } = intro
             return (
-              <section class="identity-home__intro" aria-labelledby="identity-home-intro">
-                <h2 id="identity-home-intro">{intro.heading}</h2>
-                {intro.text && <p>{intro.text}</p>}
+              <section class={photo ? "identity-home__intro identity-home__intro--photo" : "identity-home__intro"}
+                aria-labelledby="identity-home-intro">
+                <div class="identity-home__intro-copy">
+                  <h2 id="identity-home-intro">{intro.heading}</h2>
+                  {intro.text && <p>{intro.text}</p>}
+                </div>
+                {photo && (
+                  <figure class="identity-home__photo">
+                    <img src={joinSegments(pathToRoot(slug), slugifyFilePath(photo.path as FilePath))}
+                      alt={photo.alt} fetchpriority="high" />
+                    <figcaption>
+                      <span>{photo.caption}</span>
+                      <span><a href={photo.source}><bdi>{photo.credit}</bdi></a>{" · "}
+                        <a href={photo.licenseUrl}><bdi>{photo.license}</bdi></a></span>
+                    </figcaption>
+                  </figure>
+                )}
               </section>
             )
           }

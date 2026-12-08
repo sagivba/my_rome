@@ -87,6 +87,7 @@ function validateSite() {
   }
   checkLinks(config.navigation, "site.config.json.navigation")
   if (home.quickLinks) checkLinks(home.quickLinks.items, "site.config.json.home.quickLinks.items")
+  checkAsset(home.intro?.photo?.path, "site.config.json.home.intro.photo.path")
   checkAsset(branding.logo?.path, "site.config.json.branding.logo.path")
   checkAsset(branding.favicon, "site.config.json.branding.favicon")
   return config

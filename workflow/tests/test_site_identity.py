@@ -47,7 +47,9 @@ class SiteIdentityTests(unittest.TestCase):
         full = json.loads((ROOT / 'site.config.json').read_text(encoding='utf-8'))
         self.validator.validate(full)
         branding = full.get('branding', {})
-        for file in {branding.get('logo', {}).get('path'), branding.get('favicon')} - {None}:
+        photo = full.get('home', {}).get('intro', {}).get('photo', {})
+        assets = {branding.get('logo', {}).get('path'), branding.get('favicon'), photo.get('path')}
+        for file in assets - {None}:
             target = self.root / file
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(ROOT / file, target)

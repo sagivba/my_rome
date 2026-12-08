@@ -172,6 +172,45 @@
             },
             "text": {
               "$ref": "#/$defs/text"
+            },
+            "photo": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "pattern": "^assets/images/(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_-]+\\.(?:webp|jpe?g|png|avif)$"
+                },
+                "alt": {
+                  "$ref": "#/$defs/text"
+                },
+                "caption": {
+                  "$ref": "#/$defs/text"
+                },
+                "credit": {
+                  "$ref": "#/$defs/text"
+                },
+                "license": {
+                  "$ref": "#/$defs/text"
+                },
+                "source": {
+                  "type": "string",
+                  "pattern": "^https://[^\\s]+$"
+                },
+                "licenseUrl": {
+                  "type": "string",
+                  "pattern": "^https://[^\\s]+$"
+                }
+              },
+              "required": [
+                "path",
+                "alt",
+                "caption",
+                "credit",
+                "source",
+                "license",
+                "licenseUrl"
+              ]
             }
           },
           "required": [
