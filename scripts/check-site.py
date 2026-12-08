@@ -10,6 +10,8 @@ import subprocess
 import sys
 from uuid import uuid4
 
+from check_route_locations import check_route_locations
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'workflow/SCRIPTS'))
 from release_catalog import effective_catalog_path
@@ -151,6 +153,8 @@ def check_build():
         run_cli('check-build', '--output', OUTPUT, '--base-url', f'https://{base_url}/',
                 '--draft-canary', draft, '--private-canary', private)
         check_reviewed_route_buttons()
+        if not check_route_locations(ROOT / OUTPUT):
+            raise ValueError('No stations found in the rendered Rome route maps')
     check_route_menu()
 
 
