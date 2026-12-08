@@ -76,12 +76,44 @@
   "home": {
     "sections": [
       "intro",
-      "statistics",
-      "content"
+      "quickLinks",
+      "content",
+      "statistics"
     ],
     "intro": {
       "heading": "עיר של שכבות",
-      "text": "רומא וסביבתה דרך האתרים, הרחובות והאנשים שעיצבו את העיר. היסטוריה, ארכאולוגיה, אדריכלות, הנדסה ותרבות."
+      "text": "מדריך בעברית למקומות, למסלולי הליכה ולסיפורים שמאחורי הרחובות והמבנים של רומא.",
+      "photo": {
+        "path": "assets/images/rome-brand/colosseum-at-dusk.webp",
+        "alt": "הקולוסיאום בשעת בין הערביים, ובחזיתו שתי קומות של קשתות מוארות",
+        "caption": "הקולוסיאום בין הערביים (התצלום הותאם לתצוגה)",
+        "credit": "Diliff",
+        "source": "https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome,_Italy_-_April_2007.jpg",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/"
+      }
+    },
+    "quickLinks": {
+      "heading": "לתכנון הביקור",
+      "style": "cards",
+      "items": [
+        {
+          "label": "מסלולי הליכה",
+          "slug": "00-Index/Routes"
+        },
+        {
+          "label": "מקומות ואתרים",
+          "slug": "00-Index/Destination"
+        },
+        {
+          "label": "טבע ברומא",
+          "slug": "60-Nature/nature/index"
+        },
+        {
+          "label": "מידע מעשי",
+          "slug": "00-Index/Practical-Trip-Index"
+        }
+      ]
     }
   },
   "components": {}

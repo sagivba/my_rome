@@ -16,7 +16,11 @@ type SiteIdentity = {
   }
   home: {
     sections: HomeSection[]
-    intro?: { heading: string; text?: string }
+    intro?: {
+      heading: string
+      text?: string
+      photo?: { path: string; alt: string; caption: string; credit: string; source: string; license: string; licenseUrl: string }
+    }
     quickLinks?: { heading: string; items: SiteLink[]; style: "cards" | "list" }
   }
   components: {

@@ -1,4 +1,17 @@
 images:
+- path: assets/images/rome-brand/colosseum-at-dusk.webp
+  role: homepage
+  page: 00-Index/Home.md
+  image_url: https://upload.wikimedia.org/wikipedia/commons/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg
+  source_url: https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome,_Italy_-_April_2007.jpg
+  creator: Diliff
+  license: CC BY-SA 2.5
+  license_url: https://creativecommons.org/licenses/by-sa/2.5/
+  verification_date: '2026-12-08'
+  alt: הקולוסיאום בשעת בין הערביים, ובחזיתו שתי קומות של קשתות מוארות
+  attribution: Diliff — Colosseum in Rome, Italy - April 2007 — Wikimedia Commons — CC BY-SA 2.5
+  sha256: e6ada7ff1b176f2aaa98334ba1d7bd4b547311aff8e89feb2f413617c5edda24
+  modifications: הקטנה והמרה ל־WebP, עם חיתוך בתצוגת דף הבית
 - path: assets/images/rome-brand/rome-colosseum-logo.png
   role: logo
   source: Original geometric artwork created for My Rome with OpenAI Codex. No third-party
