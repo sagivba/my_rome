@@ -2,6 +2,7 @@ import { QuartzComponent } from "./types"
 import { FilePath, joinSegments, pathToRoot, slugifyFilePath } from "../util/path"
 import { siteHref, siteIdentity } from "../util/siteIdentity"
 import { HomeStatistics, KnowledgeCatalog, knowledgePath } from "./TravelStatistics"
+import { natureCategory, NatureSpeciesList } from "./NatureSpeciesList"
 import styles from "./styles/identityHome.scss"
 
 export default function IdentityHome(Content: QuartzComponent): QuartzComponent {
@@ -13,6 +14,15 @@ export default function IdentityHome(Content: QuartzComponent): QuartzComponent 
         <>
           <Content {...props} />
           <KnowledgeCatalog current={slug} allFiles={props.allFiles} />
+        </>
+      )
+    }
+    const category = slug ? natureCategory(slug) : undefined
+    if (slug && category) {
+      return (
+        <>
+          <Content {...props} />
+          <NatureSpeciesList current={slug} allFiles={props.allFiles} category={category} />
         </>
       )
     }
