@@ -33,9 +33,16 @@ species_group: birds
 
 דררה זכר בשבי. בתצלום נראים המקור האדום וטבעת הצוואר. צילום מאת Jhwodchuck, [נחלת הכלל לפי הצהרת היוצר](https://commons.wikimedia.org/wiki/File:Psittacula_krameri_-_male_pet.jpg#Licensing). ללא שינוי. [מקור ב־Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Psittacula_krameri_-_male_pet.jpg)
 
+## פולקלור ושימושים מסורתיים
+
+### תוכי שמברך את הקיסר
+
+פליניוס הזקן תיאר תוכי ירוק מהודו, שסביב צווארו טבעת אדומה. התוכי מחקה דיבור אנושי, ולפי התיאור יכול אפילו לברך את הקיסר. המראה מזכיר דררות שאפשר לראות בפארקים של רומא. הטקסט הקדום מעיד על היכרות עם תוכי שהובא מהודו. זיהוי המין בטקסט ומועד ההתבססות של הדררות בעיר הם שאלות נפרדות.
+
 ## מקורות
 
 - [רשות פארקי לאציו – הטבע בפארק דרך אפיה](https://www.parchilazio.it/appiaantica-natura)
 - [Fulvio Fraticelli – מחקר הדררות בווילה בורגזה](https://riviste.unimi.it/index.php/avocetta/article/view/31659)
 - [World Parrot Trust – זיהוי דררה](https://parrots.org/encyclopedia/rose-ringed-parakeet/)
 - [World Parrot Trust – זיהוי, תפוצה ולינה קבוצתית](https://parrots.org/encyclopedia/monk-parakeet/)
+- [פליניוס הזקן, תולדות הטבע י׳, פרק 58 לפי Bostock ו־Riley](https://www.gutenberg.org/cache/epub/60230/pg60230-images.html)

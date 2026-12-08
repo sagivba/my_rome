@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "stage": "Q2",
+  "scope_ids": [
+    "NATURE-0011",
+    "NATURE-0010",
+    "NATURE-0006",
+    "NATURE-0007",
+    "NATURE-0008",
+    "NATURE-0009",
+    "NATURE-0004",
+    "NATURE-0046",
+    "NATURE-0003",
+    "NATURE-0016",
+    "NATURE-0021",
+    "NATURE-0044",
+    "NATURE-0005",
+    "NATURE-0017",
+    "NATURE-0001",
+    "NATURE-0047",
+    "NATURE-0002",
+    "NATURE-0043",
+    "NATURE-0045"
+  ],
+  "results": [
+    {
+      "entry_id": "NATURE-0011",
+      "status": "pass",
+      "evidence": "מיתוס, ברוש כללי, ספרות רומית. מקורות: FOLK-OVID10."
+    },
+    {
+      "entry_id": "NATURE-0010",
+      "status": "pass",
+      "evidence": "שימוש קולינרי ואמנות, צורת אצטרובל כללית בפסל, רומא והוותיקן. מקורות: FOLK-VATICAN-PINE."
+    },
+    {
+      "entry_id": "NATURE-0006",
+      "status": "pass",
+      "evidence": "אות כבוד היסטורי, אלונים, ilex מזוהה בדרך כלל עם אלון הגלעין, רומא העתיקה. מקורות: FOLK-PLINY16-CROWN."
+    },
+    {
+      "entry_id": "NATURE-0007",
+      "status": "pass",
+      "evidence": "שימוש היסטורי, מין, העולם הרומי. מקורות: FOLK-KEW-CORK, FOLK-PLINY16-CORK."
+    },
+    {
+      "entry_id": "NATURE-0008",
+      "status": "pass",
+      "evidence": "מלאכה מסורתית, מין, כיוס, יוון. מקורות: FOLK-UNESCO-MASTIC."
+    },
+    {
+      "entry_id": "NATURE-0009",
+      "status": "pass",
+      "evidence": "שימוש מסורתי בחומרי גלם, מין, מאגר הצומח של רומא. מקורות: FOLK-DRYADES-TEREBINTH."
+    },
+    {
+      "entry_id": "NATURE-0004",
+      "status": "pass",
+      "evidence": "מיתוס, אנפות כקבוצה, ארדאה, לאציו. מקורות: FOLK-OVID14-ARDEA."
+    },
+    {
+      "entry_id": "NATURE-0046",
+      "status": "pass",
+      "evidence": "מיתוס, נקרים כקבוצה, לאציו. מקורות: FOLK-OVID14-PICUS."
+    },
+    {
+      "entry_id": "NATURE-0003",
+      "status": "pass",
+      "evidence": "משל לטיני, שועל ועורב ללא זיהוי מין, ספרות רומית. מקורות: FOLK-PHAEDRUS."
+    },
+    {
+      "entry_id": "NATURE-0016",
+      "status": "pass",
+      "evidence": "אמונה באותות, עורבים כקבוצה, רומא העתיקה. מקורות: FOLK-PLINY10-CROW."
+    },
+    {
+      "entry_id": "NATURE-0021",
+      "status": "pass",
+      "evidence": "מיתוס ואמונה ביתית, יונים כקבוצה; האמונה המקומית על יוני בית, ספרות רומית ורומא. מקורות: FOLK-VIRGIL, FOLK-ZANAZZO."
+    },
+    {
+      "entry_id": "NATURE-0044",
+      "status": "pass",
+      "evidence": "הפניה למסורת קבוצתית, יונים כקבוצה, ספרות רומית. מקורות: FOLK-VIRGIL."
+    },
+    {
+      "entry_id": "NATURE-0005",
+      "status": "pass",
+      "evidence": "השערה היסטורית על המצאה, דיות כקבוצה, ספרות רומית. מקורות: FOLK-PLINY10-KITE."
+    },
+    {
+      "entry_id": "NATURE-0017",
+      "status": "pass",
+      "evidence": "אגדה עממית, שחרור, לאציו ואיטליה. מקורות: FOLK-LAZIO-MERLA, FOLK-GOMBITO-MERLA."
+    },
+    {
+      "entry_id": "NATURE-0001",
+      "status": "pass",
+      "evidence": "עדות ספרותית היסטורית, תוכי הודי הדומה לדררות; זיהוי מין פתוח, העולם הרומי. מקורות: FOLK-PLINY10-PARROT."
+    },
+    {
+      "entry_id": "NATURE-0047",
+      "status": "pass",
+      "evidence": "גידול עופות מים בעת העתיקה, ברווזים ועופות מים כקבוצה; זיהוי ברכייה פתוח, חקלאות רומית. מקורות: FOLK-COLUMELLA."
+    },
+    {
+      "entry_id": "NATURE-0002",
+      "status": "pass",
+      "evidence": "אקולוגיה מודרנית, מין, פארקים ברומא. מקורות: FOLK-MONK-PARKS."
+    },
+    {
+      "entry_id": "NATURE-0043",
+      "status": "needs_review",
+      "evidence": "חיפוש ממוקד לפי שמות המין באיטלקית, במילונים ובמקורות העוסקים במסורות ציפורים. לא נמצא מקור שמייחס מסורת איטלקית או רומית לירגזי כחול במפורש."
+    },
+    {
+      "entry_id": "NATURE-0045",
+      "status": "needs_review",
+      "evidence": "חיפוש ממוקד לפי שמות המין באיטלקית, במילונים ובמקורות העוסקים במסורות ציפורים. לא נמצא מקור שמייחס מסורת איטלקית או רומית לירגזי מצוי במפורש."
+    }
+  ],
+  "systemic_findings": [],
+  "input_sha256": "58a0b725c3a94f92522a73e0f4ef20807fa0a14b14578f3abfdd4d44fa983266"
+}

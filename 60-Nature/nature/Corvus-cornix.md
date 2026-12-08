@@ -31,9 +31,17 @@ species_group: birds
 
 עורב אפור בתצלום מסקוטלנד. צילום מאת John Haslam, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). ללא שינוי. [מקור התצלום](https://commons.wikimedia.org/wiki/File:Hooded_Crow_-_Corvus_cornix.jpg)
 
+## פולקלור ושימושים מסורתיים
+
+### כשהעורב נחשב לאות מבשר רעה
+
+פליניוס הזקן מונה את העורב בין העופות שקולם נחשב לאות מבשר רעות. החיבור מתאר כיצד קראו הרומאים סימנים בקריאות עופות. פליניוס משתמש במילה הלטינית *cornix*, ואילו במשל של פדרוס מופיעה המילה *corvus*. אין לזהות את שני השמות אוטומטית עם מין מודרני מסוים. במשל של פדרוס, שמובא בערך [[60-Nature/nature/Vulpes-vulpes|שועל מצוי]], דווקא הרצון להשמיע קול הוא שמסבך את העורב.
+
 ## מקורות
 
 - [Battisti ועמיתיו – סקר עופות מקננים בווילה דוריה פמפילי](https://www.researchgate.net/publication/406878594_Breeding_birds_in_the_largest_historical_urban_park_of_Rome_Villa_Doria_Pamphilj_community_structure_and_spatial_patterns_of_species_richness_and_occurrence)
 - [LIPU – עורב אפור באיטליה](https://www.lipu.it/uccelli/conoscerli-proteggerli/cornacchia-grigia)
 - [RSPB – סימני זיהוי של העורב האפור](https://www.rspb.org.uk/birds-and-wildlife/hooded-crow)
 - [RSPB – סימני זיהוי של הקאק](https://www.rspb.org.uk/birds-and-wildlife/jackdaw)
+- [פליניוס הזקן, תולדות הטבע י׳, פרק 14 לפי Bostock ו־Riley](https://www.gutenberg.org/cache/epub/60230/pg60230-images.html)
+- [פליניוס הזקן, תולדות הטבע י׳, פרקים 14–15, נוסח לטיני](https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/10%2A.html)

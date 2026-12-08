@@ -31,6 +31,10 @@ species_group: birds
 
 זכר בלבוש רבייה מלפנים ונקבה מאחור. צילום מאת Andreas Trepte ([avi-fauna.info](https://www.avi-fauna.info/)), [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/). ללא שינוי. [מקור התצלום](https://commons.wikimedia.org/wiki/File:Mallard_Anas_platyrhynchos.jpg)
 
+## פולקלור ושימושים מסורתיים
+
+קולומלה מתאר בספרו על החקלאות מכלאה לכמה סוגים של עופות מים. מעליה נמתחה רשת, שעצרה את העופות מלברוח והרחיקה טורפים מעופפים. פנים החומה וחוצה טויחו כדי להקשות על טורפים לטפס. זו עדות לגידול ברווזים ועופות מים בחוות רומיות, והתיאור אינו מזהה את הברכייה כמין.
+
 ## מקורות
 
 - [Battisti ועמיתיו – סקר עופות הקינון בווילה דוריה פמפילי](https://www.researchgate.net/publication/406878594_Breeding_birds_in_the_largest_historical_urban_park_of_Rome_Villa_Doria_Pamphilj_community_structure_and_spatial_patterns_of_species_richness_and_occurrence)
@@ -38,3 +42,4 @@ species_group: birds
 - [מדריך וינה – ערך המקור](https://github.com/sagivba/Vienna-2026-tour-guide/blob/d2f5d3b760d82d37c974aae205fc325c4ff4582f/60-Nature/Birds/Mallard.md)
 - [עיריית רומא – וילה דוריה פמפילי והאגם הגדול](https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF77018)
 - [RSPB – סימני זיהוי של הברכייה](https://www.rspb.org.uk/birds-and-wildlife/mallard)
+- [קולומלה, על החקלאות ח׳, 15.1–2, נוסח לטיני](https://www.latin.it/autore/columella/res_rustica/08/15.lat)
