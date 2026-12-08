@@ -62,12 +62,27 @@ if (home.sections.some((section) => section !== "content")) {
   })
 }
 
-// Quartz serializes this callback for use in the browser, where imports are unavailable.
+// Quartz serializes these callbacks for use in the browser, where imports are unavailable.
 const hiddenSlugs = ["tags", ...siteIdentity.hiddenTopLevel.map((path) =>
   slugifyFilePath(path as FilePath, true)
 )]
+const explorerFolderLabels = {
+  "00-index/index": "מפת האתר",
+  "01-destination/index": "מקומות ואתרים",
+  "02-day-trips/index": "טיולי יום",
+  "60-nature/index": "טבע",
+  "70-people/index": "אנשים",
+  "80-routes/index": "מסלולי הליכה",
+}
+
 const explorer = Explorer({
   title: siteIdentity.explorerTitle,
+  order: ["filter", "sort", "map"],
+  mapFn: new Function("node", `
+    const label = ${JSON.stringify(explorerFolderLabels)}[node.slug]
+    if (node.isFolder && label) node.displayName = label
+    return node
+  `) as (node: { slug: string; isFolder: boolean; displayName: string }) => void,
   filterFn: new Function("node", `return !${JSON.stringify(hiddenSlugs)}.includes(node.slugSegment)`) as (
     node: { slugSegment?: string },
   ) => boolean,
