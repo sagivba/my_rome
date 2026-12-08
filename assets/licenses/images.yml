@@ -1,4 +1,25 @@
 images:
+- path: quartz-overrides/quartz/static/apple-touch-icon.png
+  role: home-screen-icon
+  source: התאמה של איור הקולוסיאום המקורי של My Rome מתוך assets/images/rome-brand/rome-colosseum-logo.png
+  creator: My Rome (created with OpenAI Codex)
+  license: Original project artwork, cleared for use in My Rome.
+  verification_date: '2026-12-08'
+  sha256: 59437410d2b3c192bc485865180965b9ae3837b800b5d88875b6275d3b9389a2
+- path: quartz-overrides/quartz/static/rome-app-icon-192.png
+  role: home-screen-icon
+  source: התאמה של איור הקולוסיאום המקורי של My Rome מתוך assets/images/rome-brand/rome-colosseum-logo.png
+  creator: My Rome (created with OpenAI Codex)
+  license: Original project artwork, cleared for use in My Rome.
+  verification_date: '2026-12-08'
+  sha256: 0b3d76c6c5512fdd92df3bd40fa33556d24bed42245868cae897fc0fabe52150
+- path: quartz-overrides/quartz/static/rome-app-icon-512.png
+  role: home-screen-icon
+  source: התאמה של איור הקולוסיאום המקורי של My Rome מתוך assets/images/rome-brand/rome-colosseum-logo.png
+  creator: My Rome (created with OpenAI Codex)
+  license: Original project artwork, cleared for use in My Rome.
+  verification_date: '2026-12-08'
+  sha256: f7bee5515bdb3d6eab2a74dc6e8289cc4c2ca1f10edc8372623607854be423e0
 - path: assets/images/rome-brand/colosseum-at-dusk.webp
   role: homepage
   page: 00-Index/Home.md
