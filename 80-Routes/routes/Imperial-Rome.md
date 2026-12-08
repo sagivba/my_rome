@@ -89,12 +89,12 @@ recheck_before_visit:
 
 ## תחנות לפי סדר ההליכה
 
-1. **[[01-Destination/center/Piazza-Venezia|כיכר ונציה]]**. התחילו בשולי הכיכר הפונים לפורומים. לאורך הרחוב ניכר הפרש המפלסים בין העיר של היום לכיכרות העתיקות. [מיקום ב־Google Maps](https://www.google.com/maps/search/?api=1&query=41.8954797%2C12.4830174)
-2. **[עמוד טריאנוס](https://www.turismoroma.it/en/node/1021)**. חפשו את רצועת התבליט העולה בסליל סביב העמוד. היא מתארת את מסעות המלחמה של טריאנוס בדאקיה. [מיקום ב־Google Maps](https://www.google.com/maps/search/?api=1&query=41.8954641%2C12.4839986)
-3. **[פורום אוגוסטוס](https://www.turismoroma.it/en/places/forum-augustus)**. מהרחוב אפשר להבחין בחומה הגבוהה שמאחורי שרידי מקדש מארס הנוקם. החומה עוזרת לקרוא את גבולות הכיכר העתיקה. [מיקום ב־Google Maps](https://www.google.com/maps/search/?api=1&query=41.8936087%2C12.48675)
-4. **[[01-Destination/ancient/Basilica-of-Maxentius|תצפית לבזיליקת מקסנטיוס]]**. הביטו בקמרונות שנותרו ודמיינו את גובה האולם האזרחי שהם תמכו בו. מקסנטיוס החל בבנייה וקונסטנטינוס השלים אותה. [מיקום ב־Google Maps](https://www.google.com/maps/search/?api=1&query=41.8924757%2C12.4882486)
-5. **[הקולוסיאום מבחוץ](https://www.turismoroma.it/en/places/flavian-amphitheatre-colosseum)**. בכיכר חפשו את הקשתות החוזרות בקומות. אפשר להשוות אותן לחזית החצי־עגולה של [תיאטרון מרקלוס במדריך ויטרוביוס](https://sagivba.github.io/my_rome/static/guides/vitruvius-rome.html#marcellus). [מיקום ב־Google Maps](https://www.google.com/maps/search/?api=1&query=41.8910593%2C12.4909292)
-6. **[שער קונסטנטינוס](https://www.turismoroma.it/en/node/1025)**. התבוננו בתבליטים שמעל המעברים. לצד התבליטים מימי קונסטנטינוס שולבו בו לוחות ממונומנטים של טריאנוס, אדריאנוס ומרקוס אורליוס. [מיקום ב־Google Maps](https://www.google.com/maps/search/?api=1&query=41.8899299%2C12.4903769)
+1. **[[01-Destination/center/Piazza-Venezia|כיכר ונציה]]**. התחילו בשולי הכיכר הפונים לפורומים. לאורך הרחוב ניכר הפרש המפלסים בין העיר של היום לכיכרות העתיקות. [מיקום ב־Google Maps](https://www.google.com/maps/search/?api=1&query=41.8954797%2C12.4830174 "מיקום ב-Google Maps: כיכר ונציה")
+2. **[עמוד טריאנוס](https://www.turismoroma.it/en/node/1021)**. חפשו את רצועת התבליט העולה בסליל סביב העמוד. היא מתארת את מסעות המלחמה של טריאנוס בדאקיה. [מיקום ב־Google Maps](https://www.google.com/maps/search/?api=1&query=41.8954641%2C12.4839986 "מיקום ב-Google Maps: עמוד טריאנוס")
+3. **[פורום אוגוסטוס](https://www.turismoroma.it/en/places/forum-augustus)**. מהרחוב אפשר להבחין בחומה הגבוהה שמאחורי שרידי מקדש מארס הנוקם. החומה עוזרת לקרוא את גבולות הכיכר העתיקה. [מיקום ב־Google Maps](https://www.google.com/maps/search/?api=1&query=41.8936087%2C12.48675 "מיקום ב-Google Maps: פורום אוגוסטוס")
+4. **[[01-Destination/ancient/Basilica-of-Maxentius|תצפית לבזיליקת מקסנטיוס]]**. הביטו בקמרונות שנותרו ודמיינו את גובה האולם האזרחי שהם תמכו בו. מקסנטיוס החל בבנייה וקונסטנטינוס השלים אותה. [מיקום ב־Google Maps](https://www.google.com/maps/search/?api=1&query=41.8924757%2C12.4882486 "מיקום ב-Google Maps: תצפית לבזיליקת מקסנטיוס")
+5. **[הקולוסיאום מבחוץ](https://www.turismoroma.it/en/places/flavian-amphitheatre-colosseum)**. בכיכר חפשו את הקשתות החוזרות בקומות. אפשר להשוות אותן לחזית החצי־עגולה של [תיאטרון מרקלוס במדריך ויטרוביוס](https://sagivba.github.io/my_rome/static/guides/vitruvius-rome.html#marcellus). [מיקום ב־Google Maps](https://www.google.com/maps/search/?api=1&query=41.8910593%2C12.4909292 "מיקום ב-Google Maps: הקולוסיאום מבחוץ")
+6. **[שער קונסטנטינוס](https://www.turismoroma.it/en/node/1025)**. התבוננו בתבליטים שמעל המעברים. לצד התבליטים מימי קונסטנטינוס שולבו בו לוחות ממונומנטים של טריאנוס, אדריאנוס ומרקוס אורליוס. [מיקום ב־Google Maps](https://www.google.com/maps/search/?api=1&query=41.8899299%2C12.4903769 "מיקום ב-Google Maps: שער קונסטנטינוס")
 
 ## לפני היציאה
 
